@@ -1,82 +1,86 @@
-# Playlister MVP Kapsamı
+# Playlister MVP Kapsamı v0.3
 
-## 1. Amaç ve ürün özeti
+Son güncelleme: 4 Kasım 2026
 
-Playlister MVP, kullanıcının kendi playlist küratörlüğü için yeni YouTube set/mix videolarından talep sinyali taşıyan ve Spotify tarafında gözlemlenen rekabeti görece düşük olabilecek playlist fikirlerini önermeyi amaçlar. Kullanıcının odak alanı triphop, downtempo, techno, house, R&B, trap ve yakın türlerdir; önerilerin İngilizce ve global dinleyiciye uygun olması beklenir.
+## 1. Ürün amacı
 
-MVP bir playlist üretim veya yayınlama aracı değildir. Çıktı, insanın inceleyip seçebileceği aday fikir kartlarıdır. Haftada yaklaşık beş playlist seçilebilmesi operasyonel bir kapasite varsayımıdır; sistem her çalışmada beş aday üretmek zorunda değildir. Yeterli kanıt yoksa daha az aday, hatta hiç aday gösterilebilir.
+Playlister, yeni YouTube set/mix videolarını keşif kaynağı olarak kullanıp İngilizce dinleyicilerin yazabileceği **anlamlı playlist arama niyetleri** bulur. Amaç sadece bir DJ’i veya tek videoyu tanıyanların arayacağı adı tekrar etmek değildir. Öncelik, insanların arayabileceği bir müzik ihtiyacıyla (mood, ortam veya kullanım + tür) Spotify’da görünen güçlü alternatifleri karşılaştırmaktır. Aşırı genel tür sözcüğü de sırf yeni bir DJ adına bağlı, talep işareti olmayan dar sorgu da tek başına iyi fırsat sayılmaz.
 
-Bu belge YouTube kaynak videoları ve Spotify’daki olası hedef playlist fikri bağlamını tarif eder; belirli API, entegrasyon biçimi, otomasyon seviyesi veya izin seti sabit bir platform kararı olarak kabul edilmez. Mevcut izinler ve erişim doğrulanmadan geniş otomasyon yapılmaz.
+İki boyut ayrı değerlendirilir: (1) arama niyeti/talep için hangi somut proxy’ler var, (2) belirlenen Spotify query’sinin görünür playlist sonuçlarında ne tür alternatifler çıktı? Spotify arama hacmi, sorgu sayısı, rank yüzdesi veya aday playlist stream’i mevcutmuş gibi üretilmez. “Geniş talep + düşük rekabet” hipotezi açıklamalı ve belirsizlikleriyle sunulur; başarı veya organik büyüme vaadi değildir.
 
-## 2. Kapsam dahilinde
+Sistem yalnızca aday fikri önerir. Kullanıcı müziği dinler, playlisti kendi Spotify hesabında elle oluşturur ve yayın kararını verir. Haftada yaklaşık beş liste kapasite varsayımıdır; her çalışmada beş fikir üretme şartı değildir.
 
-MVP şu işleri yapar:
+## 2. Kullanıcı kapsamı
 
-- Yeni veya yakın zamanda yayımlanmış YouTube set/mix videolarında talep sinyali arar.
-- Set-led ve theme-led fırsatları ayırır. Set-led fırsat, belirli bir setin erken dönemde özel bir başlık fırsatı yaratabileceği hipotezidir. Theme-led fırsat, setten çıkarılan ve evergreen dinleme niyeti taşıdığı düşünülen temadır; bu yalnızca öğrenme hipotezidir.
-- Ham kaynak verisini ve kaynağın tarihini görünür tutarak adayları karşılaştırılabilir biçimde özetler.
-- Spotify’da arama hacmi veya playlist stream verisi bulunmadığını açıkça belirtir. “Sonuç yoksa rekabet yoktur” sonucunu üretmez. Rekabet değerlendirmesi yalnızca gözlemlenen exact/semantic rakipler ve bilinmeyenler üzerinden, insan incelemesine yardımcı bir sinyal olarak sunulur.
-- Her aday için İngilizce önerilen playlist adı, gerekçe, talep kanıtı, rakip gözlemleri, bilinmeyenler ve güven düzeyi sunar.
-- Kullanıcının mevcut 97 public playlist’iyle tekrar/cannibalization kontrolünü insan onayına bırakır.
+İngilizce dinleyici; başlangıç türleri trip-hop, downtempo, techno, house, R&B, trap ve yakını. Yalnız tek bir ülkeye özgü ranking iddiası yok. Kullanıcının `ROOFTOP LOUNGE - Cool Music` listesi atmosfer + daha genel dinleme ifadesi için referans örneğidir; 4 Kasım 2026 incelemesinde 15.809 saves ve 87 songs gösteriyordu. Kullanıcının listenin zamanla büyüdüğü gözlemi doğrudan Spotify arama hacmi, belli keyword sırası veya YouTube kaynağı kanıtı sayılmaz.
 
-## 3. Kapsam dışı
+Kullanıcı listeyi kendi hesabında dinleyip değerlendirir. MVP’de Spotify Premium, kullanıcı hesabı oturumu veya yazma izni kullanılması varsayılmaz; kullanıcının masaüstü cihazı gerekmez.
 
-Aşağıdakiler MVP’ye dahil değildir:
+## 3. Kapsam dahilinde
 
-- Spotify’da playlist oluşturma, güncelleme, parça ekleme/çıkarma veya yazma yetkisi.
-- Tam parça eşleştirme, otomatik tracklist çıkarma ya da tracklist’in mevcut olduğunu doğrulamadan parça listesi önerme.
-- Submission, editoryal başvuru veya başka platformlara içerik gönderimi.
-- Ödemeler, abonelikler ve ticari işlem akışları.
-- Geniş ölçekli scraping, sürekli ranking takibi veya scheduler üzerinden 7/24 çalışan ürünleşmiş operasyon.
-- İzin durumu doğrulanmadan otomatik türetilmiş momentum skoru ya da birleşik YouTube+Spotify skoru.
-- İnsan onayını otomatik başarı garantisi olarak yorumlamak.
+MVP yeni/son dönem YouTube DJ set/mix videolarını ve bunlardan çıkarılabilecek theme-led fırsatları araştırır. Her adayda hem daha geniş anlaşılır query’ler (mood/ortam/kullanım + tür) hem de gerekirse DJ/seri/exact-set query’leri olur. Theme-led ifade ana fırsat olabilir; video başlığı playlist adına otomatik kopyalanmaz. Videoda temellenmeyen başlık, seri veya kullanım amacı uydurulmaz.
 
-## 4. Aday kartı çıktısı
+MVP kaynak tarihini ve ham görünür YouTube sayaçlarını, adayın dinleme niyetini, arama query’lerini, talep proxy’lerini, Spotify playlist sonucu sınıflarını, belirsizlikleri, İngilizce önerilen adı ve insan kararını gösterir. Talep proxy’leri ile rekabet ölçümü birbirinden ayrıdır.
 
-Her öneri tekil bir aday kartı olarak üretilir ve en az şu alanları içerir:
+## 4. Query ve başlık ilkesi
 
-- Önerilen İngilizce playlist adı.
-- Fırsat tipi: `set-led` veya `theme-led`.
-- Kaynak URL’si.
-- Yayın tarihi ve ham views değeri; değer yoksa `unknown`.
-- Gözlemin yapıldığı zaman.
-- Hedef sorgular veya sorgu varyantları.
-- Talep kanıtı: ham metrik, başlık/açıklama sinyali ve gözlenen değişim; türetilmiş skor yerine açıklama.
-- Exact rakipler, semantic rakipler ve her biri için gözlem notu; bulunamadıysa bu durum ve aramanın sınırı yazılır.
-- Bilinmeyenler ve doğrulanmamış varsayımlar.
-- Tracklist’in varlığı yalnızca `var`, `yok`, `unknown` olarak belirtilir; parça eşleştirme yapılmaz.
-- İngilizce adın gerekçesi, beklenen dinleme niyeti ve olası tekrar/cannibalization notu.
-- İnsan kararı için `verdict`: `incele`, `beklet`, `reddet` veya `yetersiz kanıt`.
-- `confidence`: `low`, `medium` veya `high`; güven düzeyi kaynak kalitesi ve kanıtın açıklanabilirliğini ifade eder, başarı olasılığı değildir.
+Her adayda sınırlı bir query paketi hazırlanır: geniş tür/need baseline; iki doğal medium-tail tema query’si; gerektiğinde bir kullanım/mood alternatifi; bir DJ/seri/exact-set kontrolü. Her query `broad`, `medium_tail`, `source_identity` veya `exact` olarak işaretlenir ve neden gerçekçi olduğu yazılır. Başlık öncelikle dinleme ihtiyacını ifade eder; DJ/seri/tarih yardımcı unsur olabilir. Arama hacmi olmadığı için bu hiyerarşi gerçek volume ölçümü değil, açıkça belirtilen araştırma tasarımıdır.
 
-4 Kasım 2026 tarihli ROOFTOP LOUNGE - Cool Music örneği, 15.809 saves ve 87 songs gösteren başarılı bir referans olarak kullanılabilir. Kullanıcının yıllar içinde büyüdüğü gözlemi bağlamdır; “coolmusic/lounge ilk 5” iddiası doğrulanmış veri olarak kullanılmaz.
+İyi başlığın DJ adı çıkarıldığında da dinleyiciye ne dinleyeceğini anlatması beklenir; set-led adayda DJ/seri adının gerekli olduğu ayrıca gerekçelendirilir. Ana başlığın broad tür sözcüğü etrafında aşırı kalabalık olma ihtimali varsa, kaynakla tutarlı medium-tail context/mood ekle; anlamsız ya da uydurma uzun sözcük dizisiyle yapay düşük rekabet üretme.
 
-Kaynaklar: [Başarılı playlist](https://open.spotify.com/playlist/76z1G3i9oZJr5eTT0rQFl5) ve [profil önizlemesi](https://open.spotify.com/user/97w1e30bt9avssp4gsls5i7lr). Profildeki 97 sayısı tarihli bir gözlemdir; bütün listelerin incelendiği veya güncel envanterin hazır olduğu anlamına gelmez. Mevcut listelerle kontrol, erişilebilir veya kullanıcı tarafından sağlanan envanterin kapsamıyla sınırlıdır.
+## 5. Spotify rekabet kontrolü
 
-## 5. Aday durum akışı
+Her gerçekçi query şu UI akışıyla tek tek incelenir:
 
-Adaylar şu durumlarda ilerler: `discovered` (kaynak bulundu), `evidence-collected` (ham veri ve gözlem zamanı kaydedildi), `normalized` (öneri adı ve fırsat tipi ayrıştırıldı), `human-review` (rakipler ve mevcut 97 playlist ile insan kontrolü bekliyor), `approved` (insan incelemesiyle altın madenine alındı), `rejected` (uygunsuz veya tekrar), `insufficient-evidence` (kanıt eşiği karşılanmadı) ve `stale` (kaynak veya gözlem güncelliğini kaybetti).
+1. Spotify arama alanına sorguyu gir.
+2. Sonuçların yüklenmesini bekle.
+3. Görünür sonuç türlerinden `Playlists` sekmesine açıkça tıkla.
+4. Yalnız bu sekmedeki görünür playlist kartlarını oku; mümkünse en yakın rakibin sahip/açıklama/içerik sayfasını aç.
+5. Query, tıklama/yükleme durumu, gözlem zamanı, locale/market, oturum bağlamı ve görülen playlistleri kaydet.
 
-`approved` durumu yalnızca onaylanmış bir fikir anlamına gelir; talep, büyüme veya Spotify performansı garantisi değildir. İnsan kontrolü tamamlanmadan aday yayınlanmış fikir sayılmaz.
+`All` görünümü, filtreli URL’yi doğrudan açmak, web araması/snippet veya playlist adıyla benzer başka bir YouTube videosu bu kontrolün yerine geçmez. `Loading`, blank, consent/timeout veya sonuç/sekme yüklenememesi `access_issue` olur; “sonuç yok” ya da “rekabet yok” değildir. Oturumsuz bulut Spotify sonuçları kullanıcının hesabı/ülkesiyle aynı değildir.
 
-## 6. Politika, veri ve hata gereksinimleri
+Durum alanları tutarlı olsun: query düzeyinde `query_status=completed` yalnızca sorgu girilip sonuç yüklendikten ve `Playlists` sekmesine tıklanıp görünen kartlar (kart yoksa boş liste) kaydedildikten sonra verilir; akış tamamlanamazsa `query_status=access_issue`. Aday düzeyinde planlanan tüm sorgular tamamlandıysa `query_coverage=complete`, bazıları tamamlandıysa `partial`, hiçbiri tamamlanmadıysa `unknown` kullanılır. `completed` ve boş görünür kart listesi, yalnız o query/oturum için “görünen playlist eşleşmesi yok” demektir.
 
-Ham veri ile türetilmiş yorum ayrılmalıdır. Her metrik için kaynak, gözlem zamanı, birim ve varsa erişim/eksiklik notu tutulur. Otomatik momentum veya birleşik skorlar, ilgili izinler açıkça doğrulanana kadar gösterilmez. Manuel ve kullanıcı tetiklemeli aramalar sınırlı tutulur; geniş scraping ve aralıksız izleme yapılmaz.
+Her kart ayrı sınıflanır: `exact_same_set`, `theme_competitor`, `genre_adjacent`, `word_match_only`, `spotify_created` (`Radio`, `Mix`, `This Is` gibi) veya `unknown`. Kullanıcı tarafından hazırlanan liste ile Spotify tarafından üretilen liste karıştırılmaz. Farklı video/aynı DJ/aynı seri tek başına aynı set playlisti kanıtı değildir. “Kontrol edilen sorgularda güçlü görünür alternatif az” kapsamlı düşük rekabet iddiası değildir.
 
-Kaynak silinmişse aday `stale` durumuna alınır ve güncel öneri olarak sunulmaz. Geçici erişim hatasında veya tarih/views alanı eksikse ilgili değer `unknown` yapılır, güven seviyesi azaltılır ve eksik kanıt açıklanır. Aynı video/tema tekrar karşılaşırsa yinelenen aday birleştirilir; önceki gözlemler yalnızca geçerli veri saklama süresi içinde tutulur. Kaynak bazlı silme/yenileme kuralları uygulanır; eski gözlem yeni zaman damgasıyla yenilenmiş gibi gösterilmez. API, tarayıcı veya kota hatasında sistem veri uydurmaz; hata durumunu, etkilenen adımı ve yeniden deneme gereksinimini bildirir. Sonuç sayısı sıfırsa bu “rekabet yok” değil, “bu aramada doğrulanabilir sonuç bulunamadı” şeklinde yazılır.
+## 6. Talep ve kanıt sınırları
 
-## 7. Kabul kriterleri
+YouTube views/likes/comments, o video/kanaldaki YouTube ilgisidir; Spotify search volume değildir. Spotify’daki rakip playlist saves, rakip liste bağlamıdır; hedef query hacmi değildir. Yorumlar, title patterns veya bağımsız video tekrarları yardımcı proxy olabilir; her biri kaynağı/tarihiyle belirtilir ve nedensellik iddiası oluşturmaz. Bir YouTube sayfası “Music/Songs” paneli gösteriyorsa bu tek başına tam tracklist değildir. Üçüncü taraf tracklist, resmi Spotify playlist veya bütün parçaların Spotify’da bulunduğu anlamına gelmez.
 
-1. Sistem yalnızca kapsamda tanımlanan yeni YouTube set/mix kaynaklarından aday üretir; kaynak URL’si ve yayın tarihi her adayda bulunur veya `unknown` olarak işaretlenir.
-2. Her aday kartında ham views, gözlem zamanı, hedef sorgular, talep kanıtı, exact/semantic rakipler, gözlemler, bilinmeyenler, tracklist durumu, İngilizce ad, gerekçe, verdict ve confidence alanlarının tamamı bulunur.
-3. Her aday açıkça `set-led` veya `theme-led` olarak etiketlenir; theme-led yorumunun öğrenme hipotezi olduğu kullanıcıya gösterilir.
-4. Spotify arama hacmi ya da playlist stream verisi yoksa sistem bu alanları üretmez ve yokluğu kartta açıkça belirtir.
-5. Arama sonucu bulunmadığında sistem “rekabet yok” ifadesini kullanmaz; gözlemlenen sınırı ve bilinmeyeni yazar.
-    - **Playlist arama prosedürü:** Her sorgu Spotify arama alanına girilir; sonuçlar yüklendikten sonra arayüzde `Playlists` sekmesine tıklanır ve yalnız bu sekmedeki kartlar değerlendirilir. Sadece tam metin aramasının `All` görünümü, web arama sonucu veya doğrudan filtreli URL bu adımın yerine geçmez. Exact aynı-set playlistleri, kullanıcı listeleri, Spotify'ın oluşturduğu Radio/Mix/This Is listeleri ve genel tür eşleşmeleri ayrı sınıflanır. Sorgu, sekme seçimi, tarih/erişim bağlamı ve görülen sonuçlar kaydedilir; yüklenmeyen sonuçlar `unknown` kalır.
-6. Otomatik momentum ve birleşik YouTube+Spotify skorları, izin doğrulaması yokken çıktıda yer almaz.
-7. Tracklist yalnızca var/yok/unknown olarak raporlanır; MVP otomatik parça eşleştirme veya playlist yazma işlemi yapmaz.
-8. Mevcut 97 public playlist ile tekrar/cannibalization kararı otomatik verilmez; aday insan incelemesi durumuna alınır ve ilgili gözlem notu gösterilir.
-9. Kanıtı yetersiz adaylar beş eşiğini doldurmak için eklenmez; sonuç kümesi sıfır ile beş veya daha fazla arasında olabilir ve neden açıklanır.
-10. Kaynak veya veri erişim hatası oluştuğunda sistem uydurma değer döndürmez; ilgili alanı `unknown` yapar, hatayı görünür kılar ve adayı uygun güven/durumla işaretler.
-11. İnsan tarafından `approved` yapılan adayın başarı garantisi olmadığı açıkça görünür; onay yalnızca sonraki manuel kürasyon için önceliklendirme anlamına gelir.
-12. MVP hiçbir Spotify yazma yetkisi, ödeme, submission veya 7/24 scheduler davranışı gerektirmeden çalıştırılabilir.
+Her aday için talep değerlendirmesi `destekleyici sinyal`, `makul ama zayıf hipotez` ya da `kanıt yetersiz`; Spotify rekabeti `güçlü doğrudan alternatif görüldü`, `tema/genre alternatifi var`, `kontrol edilen görünür sonuçlarda güçlü alternatif az`, ya da `unknown` olarak ayrı verilir. Tek numeric bileşik puan yoktur.
+
+## 7. Aday kartı zorunlu alanları
+
+Her kart şunları içerir: kaynak URL’si, video tarihi/süresi ve ham views/likes/comments (kaynak + gözlem zamanıyla); hedef genre; `theme-led`/`set-led`; listening need; önerilen İngilizce isim ve gerekçesi; query listesi ve niyet seviyesi; her query için arama alanına girme, `Playlists` tıklama, yükleme durumu ve gözlem context’i; her görünür sonuç için başlık/URL/sahip/sınıf/kanıt; talep proxy’leri; Spotify volume’un mevcut olmadığı notu; tracklist durumu (`creator_provided`, `third_party`, `partial_attribution`, `unknown`); kullanıcı mevcut listeleriyle overlap (tam envanter yoksa `unknown`); bilinmeyenler; `incele`, `beklet`, `ele`, `yetersiz kanıt` kararı ve kaynak güvenini anlatan confidence.
+
+## 8. Kapsam dışı
+
+- Spotify’da playlist oluşturma, güncelleme, parça ekleme/çıkarma veya kullanıcı hesabına giriş.
+- Tam otomatik tracklist/parça eşleme veya ses indirme/tanıma.
+- Artist submission, ödeme, otomatik editoryal başvuru veya küratörlük kararı.
+- Geniş ölçekli scraping, sürekli Spotify ranking izlemesi, 7/24 scheduler veya performans dashboard’u.
+- Onaysız YouTube türetilmiş growth/momentum score, Spotify volume tahmini ya da birleşik YouTube + Spotify puanı.
+- Beş aday kotasını doldurmak için zayıf fikir uydurma.
+
+## 9. Kabul testleri
+
+1. Theme-led varsayılanında playlist adı DJ adını çıkarsak da anlaşılır bir İngilizce dinleme ihtiyacını ifade etmeli. Sadece fanların yazacağı başlık varsa medium-tail tema sorgusu gösterilmeden aday “yüksek arama potansiyelli” olamaz.
+2. Query setinde broad baseline, en az iki doğal medium-tail ve gerekliyse ayrı source/exact sorgusu bulunmalı; her query intent seviyesi ve gerekçeyle saklanmalı. Tam video başlığı varsayılan playlist adı olmamalı.
+3. Her Spotify rekabet query’sinde arama alanına girme, sonuçları bekleme ve `Playlists` sekmesine gerçekten tıklama kaydı bulunmalı. Akış tamamlanmadıysa `query_status=access_issue` olur.
+4. Yüklenmiş ve filtreye tıklanmış sayfanın boş kart listesi `query_status=completed`, `visible_results=[]` olarak kaydedilir; yalnızca kontrol edilen görünür query sonucu boş demektir, “rekabet yok” değil. Yükleme hatası `access_issue` olur.
+5. Exact set, aynı theme ihtiyacı, genre komşusu ve salt kelime eşleşmesi ayrı sınıflanmalı; Spotify `Radio/Mix/This Is` kullanıcı set playlisti diye sunulmamalı.
+6. Different YouTube video aynı Spotify direct match sayılmamalı. Direct match için video/seri/tarih/açıklama/parça bağlamından kanıt gösterilmeli.
+7. Spotify search volume, sıra yüzdesi, stream veya başarı olasılığı alanı üretilemez; bulunmayan verinin durumu görünür olmalı.
+8. Her talep metriği platform, kaynak, birim ve timestamp taşır; tek YouTube view snapshot’ından büyüme hesabı yapılmaz.
+9. `Music/Songs` paneli tam tracklist doğrulaması sayılamaz; tracklist kaynağı/sınıfı açık tutulur; otomatik parça eşleme yoktur.
+10. Kullanıcının mevcut public playlist’leri tam incelenmediyse exact/tema overlap `unknown` olur; otomatik benzersizlik sonucu verilmez.
+11. Görünür rekabet ölçümü yalnız query + locale/market + oturum kapsamını anlatır; “tüm kataloğu taradık/rekabet yok” iddiası üretmez.
+12. Adayın kanıtı yetersizse çıktı sıfır olabilir; haftada beş hedefi bu kapıları düşürmez.
+13. Onay, yalnızca kullanıcının sonraki manuel dinleme/kürasyon kararıdır; Spotify’da yazma veya başarı garantisi değildir.
+
+## 10. Kaynak ve devam
+
+Başarılı örnek: [ROOFTOP LOUNGE - Cool Music](https://open.spotify.com/playlist/76z1G3i9oZJr5eTT0rQFl5). Kullanıcı profili: [public profile](https://open.spotify.com/user/97w1e30bt9avssp4gsls5i7lr); 97 liste sayısı tarihli bir gözlemdir, tam envanter olarak kullanılmaz.
+
+Kullanıcı tercihleri [`DECISIONS.md`](DECISIONS.md), uygulama adımları [`RESEARCH_PLAYBOOK.md`](RESEARCH_PLAYBOOK.md), ilk pilot hataları [`RETROSPEKTIF_2026-11-04.md`](RETROSPEKTIF_2026-11-04.md) ve tarihsel pilot çıktısı [`reports/pilot-2026-11-04/PILOT_ONERILERI.md`](../reports/pilot-2026-11-04/PILOT_ONERILERI.md) içindedir.

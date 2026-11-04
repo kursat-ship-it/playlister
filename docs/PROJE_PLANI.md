@@ -1,8 +1,8 @@
-# Playlister — Keşif radarı planı v0.2
+# Playlister — Keşif radarı planı v0.3
 
 4 Kasım 2026 · Hazırlayan: Manus AI
 
-Playlister’ın ilk sürümü, yeni YouTube set/mix videolarından **talep işareti bulunan, Spotify’da ihtiyacı iyi karşılanmayan ve kullanıcının playlist oluşturmasına değecek fikirleri** bulacak. Sistem öneri verir; playlisti kullanıcı kendi hesabında oluşturur. Hedef haftada yaklaşık 5 iyi seçimdir, kaliteden bağımsız 5 liste üretmek değildir.
+Playlister’ın ilk sürümü, yeni YouTube set/mix videolarını keşif kaynağı olarak kullanıp **İngilizce dinleyicinin yazabileceği geniş ama anlaşılır playlist arama niyetlerini** bulacak; bu niyetlerin Spotify’da görünür güçlü karşılıklarını da kontrol edecek. DJ/set adını tek başına arama hacmi gibi kullanmayacak. Sistem öneri verir; playlisti kullanıcı kendi hesabında oluşturur. Haftada yaklaşık 5 iyi seçim kapasite hedefidir, kalite eşiğini düşürme kotası değildir.
 
 ## 1. Kesinleşen kapsam
 
@@ -26,13 +26,13 @@ Profilin herkese açık önizlemesinde **97 public playlist** ve **1.934 profil 
 
 ## 3. İki ayrı fırsat arayacağız
 
-**Sete özgü erken fırsat:** Yeni bir videonun ayırt edici DJ/seri/mekân başlığı ilgi görüyor ama aynı seti karşılayan Spotify listesi görünmüyor. Burada avantaj erken fark etmek ve doğru arama niyetini yakalamak. Video eskirse fırsatın zamanlaması zayıflayabilir.
+**Theme-led (varsayılan öncelik):** YouTube seti, bir ortamı, mood’u veya kullanım amacını ve türü görünür kılar; playlist adı ve Spotify query’si bu daha genel, gerçek dinleme ihtiyacını anlatır. DJ adı ikincil olabilir veya hiç kullanılmayabilir. Başarılı `ROOFTOP LOUNGE - Cool Music` örneği atmosfer ile daha genel ifadeyi birlikte düşünmek için hipotez sağlar; formül veya keyword başarısı kanıtlamaz.
 
-**Uzun ömürlü tema fırsatı:** Yeni set, daha genel ama yeterince belirgin bir dinleme ihtiyacını görünür kılıyor. Dinleyici videonun tam adı yerine atmosferi veya bağlamı arayabilir. Başarılı Rooftop örneği bu ikinci yolun da test edilmeye değer olduğunu düşündürüyor. Bu yaklaşım YouTube set keşfinin yerine geçmeyecek; onun içinden çıkan ayrı bir öneri türü olacak.
+**Set-led (destekleyici yol):** Belirli DJ, seri veya seti bilen dinleyicinin arayabileceği exact/markalı ifade kontrol edilir. Bu sorgu doğrudan aynı-set playlistini bulmaya yarar, fakat kendi başına geniş talep kanıtı değildir. Çok dar başlık yalnızca fanların arayacağı izlenimi veriyorsa ana fırsat olarak önerilmez.
 
-Örneğin `rooftop lounge` bir bağlamdır, `house music` ise çok geniş bir türdür. Dar olmak tek başına iyi değildir: hiç aranmayan tuhaf bir başlıkta rakip az olabilir. Aradığımız şey **anlaşılır ve hatırlanabilir ihtiyaç + ilgi kanıtı + zayıf karşılık** birlikteliği.
+Her adayda broad baseline ve doğal medium-tail sorguları birlikte sınanır. `house music` gibi aşırı genel terim rekabetli olabilir; `DJ X October 2026` gibi exact ifade çok dar kalabilir. Aranan orta alan **doğal ve anlaşılır ihtiyaç + destekleyici talep proxy’si + query düzeyinde sınırlı görünür güçlü karşılık** birlikteliğidir.
 
-İlk pilotta iki fırsat tipi ayrı etiketlenecek. Hangisinin daha iyi çalıştığını geçmiş tek bir başarılı listeye bakarak peşinen seçmeyeceğiz.
+Bu iki yol ayrı `theme-led`/`set-led` etiketleriyle saklanır. Tek başarılı örnekten nedensellik veya tüm türlere uygulanabilir başlık kuralı çıkarılmaz.
 
 ## 4. YouTube keşfi
 
@@ -58,13 +58,13 @@ Talep değerlendirmesi “destekleyici kanıt var”, “makul ama zayıf hipote
 
 ## 6. Rekabeti nasıl kontrol edeceğiz?
 
-Her aday için birkaç gerçekçi İngilizce sorgu seçilir: tam anlamlı başlık, DJ + seri/mekân ve ayırt edici tema + tür. İnsanların yazmayacağı çözünürlük ve tanıtım ibareleri ayıklanır. Aşırı uzun başlığın tamamına birebir arama yapıp sonuç bulamamak “boş pazar” sayılmaz.
+Her aday için küçük, gerçekçi İngilizce query paketi seçilir: bir broad baseline, iki anlaşılır medium-tail (`mood/ortam/kullanım + tür`) ifadesi, gerekirse bir yakın kullanım varyantı ve destekleyici bir DJ/seri/exact set query’si. İlk playlist adı medium-tail dinleme ihtiyacını anlatır; ay, DJ, venue ve promosyon ibareleri yalnızca gerçek arama niyetine katkı veriyorsa eklenir. İnsanların yazmayacağı çözünürlük/tanıtım ibareti veya kaynağın desteklemediği konsept eklenmez. Aşırı uzun exact video başlığında sonuç bulamamak “boş pazar” sayılmaz.
 
 Kontrolde üç rakip türü ayrılır: aynı seti karşılayan liste, aynı dinleme ihtiyacına güçlü alternatif sunan liste ve yalnızca kelimeleri benzeyen ama farklı içerik olan liste. DJ/kanalın kendi Spotify playlisti varsa açıkça gösterilir. Kullanıcının mevcut listesi zaten ihtiyacı karşılıyorsa yeni liste açmak yerine mevcut listeyi koruma veya farklılaştırma seçeneği önerilir.
 
-**Manuel Spotify aramasında zorunlu akış:** Spotify arama alanına gerçekçi bir sorgu yazılır; arama sonuçlarının yüklenmesi beklenir; sonra sonuç kategorilerinden `Playlists` sekmesine tıklanır. Yalnız bu filtre görünümündeki playlist kartları rekabet için değerlendirilir; varsayılan `All` görünümünden tek başına sonuç çıkarılmaz. Doğrudan `/playlists` URL'si, web indeksi veya snippet tek başına UI kontrolünün yerine geçmez. Görünür playlistin başlığı yanında sahibi, açıklaması ve gerekiyorsa parça içeriği açılarak aynı set olup olmadığı ayırt edilir. Spotify tarafından oluşturulan `Radio`, `Mix` ve `This Is` listeleri, kullanıcı kürasyonlu aynı-set listeleriyle karıştırılmaz. Her arama için kullanılan sorgu, `Playlists` sekmesinin gerçekten tıklandığı, tarih, erişim/market bağlamı ve gözlenen kartlar kaydedilir. Sekme veya kartlar yüklenmezse rekabet sonucu `unknown` kalır.
+**Manuel Spotify aramasında zorunlu akış:** Spotify arama alanına gerçekçi bir sorgu yazılır; arama sonuçlarının yüklenmesi beklenir; sonra sonuç kategorilerinden `Playlists` sekmesine tıklanır. Yalnız bu filtre görünümündeki playlist kartları rekabet için değerlendirilir; varsayılan `All` görünümünden tek başına sonuç çıkarılmaz. Doğrudan `/playlists` URL'si, web indeksi veya snippet tek başına UI kontrolünün yerine geçmez. Görünür playlistin başlığı yanında sahibi, açıklaması ve gerekiyorsa parça içeriği açılarak aynı set olup olmadığı ayırt edilir. Spotify tarafından oluşturulan `Radio`, `Mix` ve `This Is` listeleri, kullanıcı kürasyonlu aynı-set listeleriyle karıştırılmaz. Her arama için kullanılan sorgu, `Playlists` sekmesinin gerçekten tıklandığı, tarih, erişim/market bağlamı ve gözlenen kartlar kaydedilir. Sekme veya sonuçlar yüklenmezse rekabet sonucu `unknown/access_issue` kalır.
 
-Arama, sınırlı ve kullanıcı tetiklemeli bir API sorgusu veya sandbox’taki herkese açık Spotify arayüzünde manuel inceleme olarak yapılabilir. Güncel API belgelerinde arama üst sayfa boyutu 10; bu sonuç kümesi bütün rakiplerin envanteri değildir. Başka kullanıcıların playlist içeriği API’den tam erişilebilir olmayabilir. [6] [7]
+MVP’de **rekabet kararı için** Spotify UI akışı tek zorunlu kanıttır. İzinli bir API veya başka indeks ileride ek bağlam verebilir; arama alanına girip `Playlists` sekmesine tıklamanın ve görülen kartları kaydetmenin yerine geçmez. Herhangi bir API erişimi/güncelliği, sonuç kapsamı ve izinler geliştirme başlamadan önce yeniden doğrulanmalıdır. Bir API sonucu da tüm playlist envanteri varsayılmaz. [6] [7] [11]
 
 Her sonuçta sorgu, kontrol tarihi ve erişim bağlamı belirtilir. Oturum açılmamış bulut tarayıcısı, kullanıcının hesabıyla aynı kişiselleştirmeyi ve ülke bağlamını vermeyebilir. “Global İngilizce kitlede kesin ilk 5” gibi bir sonuç çıkarılmaz.
 
@@ -72,19 +72,19 @@ Karar dili: “güçlü doğrudan alternatif bulundu”, “rekabet belirsiz” 
 
 ## 7. Hangi aday önerilecek?
 
-Adayı önermek için şu koşullar birlikte değerlendirilir: hedef tür/kitleye uygunluk, yeni set veya anlamlı erken fırsat, anlaşılır arama niyeti, destekleyici talep işareti, güçlü doğrudan alternatif bulunmaması ya da iyi bir farklılaşma gerekçesi ve playlisti kullanıcının makul çabayla hazırlayabilmesi.
+Adayı önermek için şu koşullar birlikte değerlendirilir: hedef tür/kitleye uygunluk, insanın yazabileceği anlaşılır broad/medium-tail dinleme niyeti, bunu destekleyen talep proxy’si, ilgili Spotify playlist query’lerinde tema düzeyindeki alternatiflerin incelenmesi, gerçek bir farklılaşma gerekçesi ve kullanıcının playlisti makul çabayla hazırlayabilmesi. Exact DJ/set eşleşmesi bulamamak tek başına yeterli değildir; çok az rakip görünen ama anlamsız veya talep desteği olmayan query de fırsat değildir.
 
 Parça çıkarımı bu sürümde yapılmayacak. Yalnızca açıklamada tracklist bulunup bulunmadığı, bir resmi playlist bağlantısı olup olmadığı veya hazırlamanın belirsiz olacağı not edilir. “Tracklist mevcut” ile “bütün parçalar Spotify’da doğrulandı” ayrı şeylerdir.
 
-İyi adayın neden iyi olduğu bir paragrafta açıklanabilmeli. Sistem üç karar sunar: **incelemeye değer**, **izlemeye al** ve **ele**. “Gold mine adayı” fırsat etiketi olabilir; kesin büyüme veya gelir vaadi değildir. Sayısal tek puan yerine kanıt ve belirsizlik görünür tutulur.
+İyi adayın neden iyi olduğu bir paragrafta açıklanabilmeli: hangi broad/medium-tail phrase dinleyici ihtiyacını karşılıyor, bunun talep işareti ne ve aynı Spotify Playlist sorgularında ne tür güçlü alternatifler var? Sistem karar olarak **incelemeye değer**, **izlemeye al**, **ele** veya **yetersiz kanıt** sunar. “Gold mine” kesin büyüme, Spotify sıra veya gelir vaadi değildir. Talep ile görünür rekabet ayrı anlatılır; sayısal tek puan üretilmez.
 
 Haftalık hedef yaklaşık 5 seçim. Yeterince güçlü aday bulunmazsa liste sayısı düşer. Zayıf fikirler yalnızca kotayı doldurmak için önerilmez. Kullanıcı, aynı tür veya ihtiyaca çok yakın öneriler arasından seçim yapar; tür dağılımı ilk pilotta keşfe açık bırakılır.
 
 ## 8. Öneri kartının içeriği
 
-Her kartta kaynak video ve kanal bağlantısı, yayın tarihi, ilk/son gözlem zamanı ve görülen ham sayaçlar bulunur. Bunun yanında fırsat tipi, hedef tür, önerilen İngilizce playlist adı ve alternatif ad yer alır. Bunlar YouTube’ın resmi metrikleri veya Spotify onaylı isimler diye sunulmaz.
+Her kartta kaynak video ve kanal bağlantısı, yayın tarihi, ilk/son gözlem zamanı ve ham sayaçlar bulunur. Ayrıca opportunity type, listening need, intent/query tier, önerilen İngilizce playlist adı, alternatif ad ve adın neden sadece DJ hayranlarına hitap etmediği açıklanır. Bunlar YouTube’ın resmi metrikleri veya Spotify onaylı isimler diye sunulmaz.
 
-Kart ayrıca şu soruları yanıtlar: Dinleyici Spotify’da ne yazabilir? Talep düşündüren somut işaret nedir? Hangi sorgular kontrol edildi? Hangi doğrudan rakipler görüldü? Kullanıcının mevcut listeleriyle çakışıyor mu? Tracklist için görünür başlangıç noktası var mı? Karar neden “incele”, “izle” veya “ele”? Hangi bilgi eksik?
+Kart ayrıca şu soruları yanıtlar: Dinleyici Spotify’da hangi anlaşılır theme/genre query’sini yazabilir? Neden bu ifade makul, talep proxy’si nedir? Broad mı medium-tail mi? Her aramada kutuya hangi sorgu girildi ve `Playlists` sekmesine tıklandı mı? Hangi exact, theme veya genre rakipleri görüldü; hangileri Spotify-created? Kullanıcının listeleriyle overlap biliniyor mu? Tracklist kaynağı nedir? Karar neden “incele”, “beklet”, “ele” veya “yetersiz kanıt”? Hangi bilgi eksik?
 
 Kanıt bulunamadığında kart boşluğu dürüstçe gösterir. Tahmini arama hacmi, uydurma 24 saatlik büyüme, doğrulanmamış rakip takipçi sayısı veya bütün parçalara erişilmiş izlenimi eklenmez.
 
@@ -112,7 +112,7 @@ Başlangıç sıklığı önerisi kaynak kanalları günde birkaç kez, yeni kan
 
 ## 11. Pilot ve öğrenme döngüsü
 
-Öneri formatı küçük bir manuel pilotla test edildi. 4 Kasım 2026’da dokuz farklı video incelendi; Spotify kontrol yöntemi kullanıcı geri bildirimiyle netleştirildikten sonra TONI BA, DJ Luane ve Brandan Duke sorguları görünür `Playlists` sekmesi seçilerek ayrıca tekrar kontrol edildi. Güncel pilot kararı ve erişim sınırlamaları [pilot raporunda](../reports/pilot-2026-11-04/PILOT_ONERILERI.md) bulunur. Bu tek tur haftalık üretim veya başarı kanıtı değildir. Sonraki denemede kullanıcıya kanıtı yeterli bir kısa liste sunulur; yaklaşık 5 seçim hedeflenebilir veya daha azı kabul edilir.
+Öneri formatı küçük bir manuel pilotla test edildi. 4 Kasım 2026’da dokuz farklı video incelendi; ilk tur DJ/set-led başlıklara fazla dar odaklandı ve kullanıcı daha genel, aranabilir niyetleri öncelememiz gerektiğini belirtti. TONI BA ve DJ Luane yeni theme-led query’lerle kontrol edilmiş kazanan fırsatlar değildir. Spotify kontrol yöntemi düzeltildikten sonra üç UI query’si ayrıca tekrarlandı. Güncel kapsam, pilot hataları ve erişim sınırlamaları [retrospektifte](RETROSPEKTIF_2026-11-04.md) ve [pilot raporunda](../reports/pilot-2026-11-04/PILOT_ONERILERI.md) bulunur. Bu tek tur haftalık üretim veya başarı kanıtı değildir. Sonraki denemede kanıtı yeterli theme-led ve query-first kısa liste sunulur; yaklaşık 5 seçim hedeflenebilir veya daha azı kabul edilir.
 
 Kullanıcının geri bildirimi “seçtim / seçmedim” ve kısa gerekçeden oluşur: talep zayıf, resmi rakip var, müzik uygun değil, isim fazla genel, mevcut listeme benziyor, hazırlaması zor veya zamanlama kaçtı. Bunlar ilk kuralların iyileştirilmesinde kullanılabilir; tek başarılı örnekten öğrenilmiş model veya doğrulanmış genre ağırlıkları varmış gibi davranılmaz.
 

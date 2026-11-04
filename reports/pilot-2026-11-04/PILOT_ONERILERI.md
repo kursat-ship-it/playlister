@@ -2,9 +2,11 @@
 
 4 Kasım 2026 · Manus AI
 
-**İlk inceleme tercihim TONI BA. DJ Luane ise koşullu ikinci aday.** Beş liste hedefini dolduracak kadar güçlü kanıt çıkmadı. Yeni bir video bulmak ile talebi ve zayıf Spotify karşılığını birlikte göstermek aynı şey değil; bu pilotta adayları bu nedenle ayırıyorum.
+**Kapsam uyarısı (kullanıcının 4 Kasım 11:50 geri bildirimi):** Bu ilk pilot DJ/set başlığına ve aynı set için Spotify playlisti aramaya fazla dar odaklandı. İnsanların yazabileceği daha geniş ama anlamlı tema + tür/kullanım query’lerinin talebi ve playlist rekabeti birlikte test edilmedi. Bu nedenle aşağıdaki TONI BA ve DJ Luane adları güncel hedefe göre onaylı playlist önerileri değildir; broad/medium-tail search intent ayrıca incelenmelidir. Brandan Duke için aynı sete bağlı kullanıcı playlisti görülmüştür; düşük rekabetli fırsat olarak ele alınmamalıdır. Dokuz videoluk pilotun hataları ve yeni iş akışı [`retrospektifte`](../../docs/RETROSPEKTIF_2026-11-04.md) ve [`araştırma playbook’unda`](../../docs/RESEARCH_PLAYBOOK.md) belgelenmiştir.
 
-## 1. TONI BA — Öncelikli incele
+## Tarihsel set-led pilot adayları — güncel geniş arama hedefi doğrulanmamıştır
+
+### 1. TONI BA — Set-led pilot örneği; theme query doğrulanmadı
 
 **Kaynak video:** [TONI BA | Techno DJ Set | SECTION. | October 2026](https://www.youtube.com/watch?v=JtI-kxSZs7k).
 
@@ -24,23 +26,23 @@ Setlist.ID’de bu videoya bağlı **21 tanımlanmış parça** kaydı bulundu. 
 
 Bilinen “HARD TECHNO”, “Warsaw Dark Dub Techno” ve “Wasteland Drive” listelerinle tür yakınlığı var. Fakat TONI BA/SECTION. arama niyeti daha özel. Profilindeki bütün listeleri incelemediğimiz için aynı seti zaten listelemediğinden son kez emin olmalısın.
 
-**Kararım:** Önce bu seti dinle. Müzikal olarak uygun bulursan parça kaydından yararlanarak playlist hazırlama aşamasına geçmek için pilotun en iyi adayı bu. Henüz büyüme veya Spotify arama hacmi doğrulanmış değil; öneri, tarihli YouTube ilgisi ve kontrol edilen sorgulardaki karşılık boşluğuna dayanıyor.
+**Tarihsel pilot kararı (11:50 kapsam düzeltmesinden önce):** Bu set o turdaki en iyi set-led inceleme adayı olarak işaretlenmişti. Bu karar, DJ’den bağımsız broad/medium-tail theme query talebini ve rekabetini doğrulamaz. Yeni hedef için ayrı sorgu araştırması yapılmadan playlist adı onaylı sayılmaz.
 
-## 2. DJ Luane — Koşullu ikinci aday
+### 2. DJ Luane — Tarihsel set-led örnek; geniş query doğrulanmadı
 
 **Kaynak video:** [Best tech and bass house October 2026 by DJ Luane](https://www.youtube.com/watch?v=o2eVMxbAhrM).
 
 Video 18 Ekim 2026’da yayımlanmış. Aynı sabahki gözlemde **11.710 görüntülenme, 56 beğeni ve 27 yorum**, ayrıca **1:00:00** video süresi görüldü. 1001Tracklists’te aynı sete bağlı **27 giriş** var. Parça kaynağının oynatıcısı süreyi 1:00:01 gösteriyor; raporda YouTube’un 1:00:00 değeri korunuyor. [8] [9]
 
-Önerilen İngilizce ad: **`DJ Luane — Tech & Bass House | October 2026`**. Alternatif: `Best Tech and Bass House October 2026 — DJ Luane`. Bu isimler videodaki DJ, türler ve ay/yıl kimliğini koruyor; tamamen yeni bir “Radar” veya “Afterhours” konsepti önermiyorum.
+İlk pilotta düşünülmüş set-led İngilizce ad **`DJ Luane — Tech & Bass House | October 2026`** idi. Bu isim DJ/tür/ay kimliğini korur ama arama niyetini büyük ölçüde bu DJ’i veya seti bilenlere bırakır; bu nedenle yeni broad/medium-tail hedef için onaylı başlık değildir.
 
 ### Rekabet neden hâlâ koşullu?
 
-İlk turdaki dar exact-title ve DJ + tür aramalarında aynı seti karşılayan bir playlist görülmedi. Son kontrolde `bass house October 2026` playlist araması sonuç verdi, fakat `DJ Luane` ve `DJ Luane October` sayfaları beklemeye rağmen görünür playlist kartı üretmedi. Bu iki yükleme sorunu sonuç yokluğu sayılamaz. [10] [11] [12] [13] [14]
+Önceki turdaki dar exact-title ve DJ + tür kontrolleri tümüyle UI tıklamasıyla doğrulanmamıştı. O turda `DJ Luane` ve `DJ Luane October` sayfalarının kart göstermemesi erişim/yükleme belirsizliğiydi, sıfır sonuç kanıtı değildi. Sonraki manual UI tekrarında temel `DJ Luane` query’si kart üretti; tam `DJ Luane October` query’si bu prosedürle tekrar çalıştırılmış değil. `bass house October 2026` ayrı playlist query’si olarak görünür sonuç verdi. [10] [11] [12] [13] [14] [29]
 
-“This Is DJ Luane” adlı, sahibi Dj Luane görünen bir playlist mevcut; bu aynı Ekim seti olarak doğrulanmadı ama DJ adını arayan kişiye alternatif oluşturabilir. Daha geniş tür aramasında ise 120.504 kaydetme gösteren “Bass House 2026” gibi yerleşik bir liste var. Dolayısıyla genel “bass house” aramasında boşluk bulduğumuzu iddia etmiyoruz; fırsat varsa **DJ Luane’nin belirli Ekim seti** tarafında. [15] [16]
+UI tekrar kontrolünde `DJ Luane` → `Playlists` araması `This Is DJ Luane`, `DJ Luane Mix` ve `DJ Luane Radio` gibi Spotify-created kartlar da gösterdi; bunlar kullanıcı tarafından oluşturulmuş Ekim-set kopyası değildir. Görünen kartlarda October 2026 setinin aynısı yoktu, ancak geniş theme query’leri bu eski pilotta sınanmadı. Daha geniş `Bass House 2026` gibi playlistler tür komşusu olabilir; eski rapordaki save sayısı query hacmi değildir. [16] [29]
 
-**Kararım:** Müzik ve hazırlanabilirlik açısından iyi ikinci seçenek, fakat düşük rekabet koşulu TONI BA kadar net değil. DJ adına bağlı eksik sonuçlar görülmeden bu listeyi açmaya öncelik vermem. Gerçek Spotify sorgu talebi de ölçülmedi.
+**Tarihsel pilot kararı:** Önceki turda koşullu inceleme adayıydı. Güncel ürün hedefinde broad/medium-tail araması ayrıca doğrulanmadı; şu an kullanıcıya playlist açma önerisi değildir.
 
 ## Neden diğerlerini ilk önerilere almadım?
 
@@ -60,7 +62,7 @@ Trip-hop/downtempo tarafında bu turda yeterince güçlü ve güncel aday çıkm
 
 İkinci ders, isim önerisinin videonun hatırlanabilir kimliğini koruması. Sete özgü fırsatta yaratıcı ama yeni bir playlist adı, tam da yakalamaya çalıştığımız arama niyetinden uzaklaştırabilir.
 
-Üçüncü ders, yüklenmeyen Spotify sorgusunu “rekabet yok” diye kaydetmemek. Sonraki prototipte **kontrol edildi**, **kısmen kontrol edildi** ve **erişim nedeniyle kontrol edilemedi** durumları ayrı olacak. Genel tür listeleri ile aynı video/seti eşleyen doğrudan rakipler de ayrı tutulacak.
+Üçüncü ders, yüklenmeyen Spotify sorgusunu “rekabet yok” diye kaydetmemek. Güncel schema’da query status `completed` (Playlists görünümü yüklü, kartlar kaydedildi; boş liste olabilir) veya `access_issue`; aday düzeyindeki `query_coverage` ise `complete`, `partial` ya da `unknown` olur. Genel tema/genre listeleri ve aynı video/seti eşleyen doğrudan rakipler ayrı tutulur.
 
 Bu pilotta playlist oluşturulmadı, hesapta değişiklik yapılmadı ve periyodik tarama kurulmadı. Sonuçlar 4 Kasım 2026 tarihli araştırma gözlemleridir; takipçi ve dinleyici getirisi garantisi değildir.
 
@@ -103,7 +105,7 @@ Kullanıcının düzeltmesi üzerine rekabet kontrolü arayüz akışıyla tekra
 - **`DJ Luane` → `Playlists`:** Görünen kartlar arasında Spotify’ın `This Is DJ Luane`, `DJ Luane Mix` ve `DJ Luane Radio` listeleri; ayrıca `Home in Havaianas: Vol. 2 by DJ Luane` vardı. Bunların hiçbiri Ekim 2026 tech/bass-house setinin başlığı veya aynı-set karşılığı olarak görünmedi. Daha önce bu temel sorgu için görülen yükleme belirsizliği bu manuel kontrolde giderildi; ancak bu sonuç `DJ Luane October 2026` veya tam video başlığını da kontrol etmiş sayılmaz. Spotify tarafından oluşturulan Mix/Radio/This Is kartları bağımsız kullanıcı set kopyasıyla karıştırılmamalıdır. [29]
 - **`BRANDAN DUKE PLAYGRND` → `Playlists`:** İlk sonuç `PARTY ANTHEMS : BRANDAN DUKE PLYGRND` adlı, Sydney Gael sahibindeki kullanıcı playlistiydi. Önceki playlist sayfası incelemesinde açıklamanın 15 Ekim 2026 PLAYGRND Brandan Duke setini izlediği görülmüştü; bu nedenle aynı-set doğrudan rakip sonucu teyit edildi. Aynı sonuç kümesindeki `HIP-HOP, POP, DANCEHALL ... | PLAYGRND SERIES | BRANDAN DUKE` ise farklı içerik/başlıkta ayrı bir playlist; aynı sete ait olduğuna dair kanıt yok ve doğrudan rakip sayılmamalı. [30] [18]
 
-Bu tekrar, **DJ Luane'nin temel aramasındaki** erişim belirsizliğini daraltıyor, TONI BA için bir gerçek playlist sekmesi sonucu sağlıyor ve Brandan Duke doğrudan rakip gözlemini aynı UI prosedürüyle doğruluyor. Eski rapordaki bütün sorgular baştan tıklamalı yöntemle yeniden yürütülmüş değildir; doğrudan kontrol edilmeyen exact başlık/tür sorguları ve tam katalog hâlâ belirsizdir. Bundan sonraki MVP ve pilotlarda her rekabet sorgusu için sırayla **arama alanına sorguyu gir → sonuçları yükle → `Playlists` sekmesine tıkla → görünen kartları kaydet → exact/semantik/uyuşmayan ve Spotify üretimi/user playlisti ayrımını yap** adımları zorunlu uygulanacaktır. Sekme yüklenmezse veya kartlar görünmezse `unknown` yazılacaktır.
+Bu tekrar, **DJ Luane'nin temel aramasındaki** erişim belirsizliğini daraltıyor, TONI BA için bir gerçek playlist sekmesi sonucu sağlıyor ve Brandan Duke doğrudan rakip gözlemini aynı UI prosedürüyle doğruluyor. Eski rapordaki bütün sorgular baştan tıklamalı yöntemle yeniden yürütülmüş değildir; doğrudan kontrol edilmeyen exact başlık/tür sorguları ve tam katalog hâlâ belirsizdir. Bundan sonraki MVP ve pilotlarda her rekabet sorgusu için sırayla **arama alanına sorguyu gir → sonuçları yükle → `Playlists` sekmesine tıkla → görünen kartları kaydet → exact/semantik/uyuşmayan ve Spotify üretimi/user playlisti ayrımını yap** adımları zorunlu uygulanacaktır. Sonuçlar yüklenip Playlists sekmesi açılmış ama görünür playlist kartı yoksa query `completed` ve `visible_results=[]` olur; sonuç/sekme yüklenemediyse `access_issue` olur. İkisi de tüm katalogda “rekabet yok” anlamına gelmez.
 
 [28]: https://open.spotify.com/search/TONI%20BA%20SECTION/playlists "Spotify UI — TONI BA SECTION, Playlists filtresi"
 [29]: https://open.spotify.com/search/DJ%20Luane/playlists "Spotify UI — DJ Luane, Playlists filtresi"
