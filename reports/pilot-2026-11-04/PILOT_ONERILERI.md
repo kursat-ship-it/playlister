@@ -93,3 +93,18 @@ Bu pilotta playlist oluşturulmadı, hesapta değişiklik yapılmadı ve periyod
 [25]: https://www.youtube.com/watch?v=U2moQYha1Xo "Jimi Falconer — Plethora Muzik seti"
 [26]: https://www.youtube.com/watch?v=42Z5taLxYiw "Jay Bling — Clean Afrohouse ve R&B mixi"
 [27]: https://www.youtube.com/watch?v=Ms7Om_mPo3o "Tohrchu — Off-Piste Trax Episode 10"
+
+
+## Spotify arama yöntemi — UI tekrar kontrolü (4 Kasım 2026)
+
+Kullanıcının düzeltmesi üzerine rekabet kontrolü arayüz akışıyla tekrar uygulandı: Spotify arama alanına sorgu yazıldı, sonuçların yüklenmesi beklendi ve görünür `Playlists` sekmesine tıklandı. Yalnız bu sekmedeki playlist kartları sayıldı. Bu not, önceki pilotta bazı sorguların filtreli URL üzerinden açılmış olabileceği ve bütün kontrollerde sekme tıklamasının kanıtlanmadığı sınırlamasını giderir; aşağıdaki üç tekrar gözlemini ise yalnız dar ve misafir oturumu kapsamı için doğrular. Aramalar kullanıcı Spotify hesabıyla yapılmadı; sayfa oturumsuz bulut tarayıcısındaydı ve arayüz `sg-en` bölge/locale bağlamı gösterdi. Bu, kullanıcının Spotify Premium hesabının kişiselleştirmesini veya İngilizce konuşan bütün pazarları temsil etmez.
+
+- **`TONI BA SECTION` → `Playlists`:** Görünen üst playlist kartları `TONY BAKER COLLECTION`, `Got Money — Lil Wayne ft. T-Pain…`, `Toni Basil — Street Beat`, `Toni Lixx collection` ve Toni Braxton koleksiyonlarıydı. Bu görünür kartların hiçbiri TONI BA + SECTION. techno setiyle eşleşmiyor. Bu sorguda aynı set eşleşmesi görülmedi; tüm Spotify kataloğunda hiç yoktur sonucu çıkarılmaz. [28]
+- **`DJ Luane` → `Playlists`:** Görünen kartlar arasında Spotify’ın `This Is DJ Luane`, `DJ Luane Mix` ve `DJ Luane Radio` listeleri; ayrıca `Home in Havaianas: Vol. 2 by DJ Luane` vardı. Bunların hiçbiri Ekim 2026 tech/bass-house setinin başlığı veya aynı-set karşılığı olarak görünmedi. Daha önce bu temel sorgu için görülen yükleme belirsizliği bu manuel kontrolde giderildi; ancak bu sonuç `DJ Luane October 2026` veya tam video başlığını da kontrol etmiş sayılmaz. Spotify tarafından oluşturulan Mix/Radio/This Is kartları bağımsız kullanıcı set kopyasıyla karıştırılmamalıdır. [29]
+- **`BRANDAN DUKE PLAYGRND` → `Playlists`:** İlk sonuç `PARTY ANTHEMS : BRANDAN DUKE PLYGRND` adlı, Sydney Gael sahibindeki kullanıcı playlistiydi. Önceki playlist sayfası incelemesinde açıklamanın 15 Ekim 2026 PLAYGRND Brandan Duke setini izlediği görülmüştü; bu nedenle aynı-set doğrudan rakip sonucu teyit edildi. Aynı sonuç kümesindeki `HIP-HOP, POP, DANCEHALL ... | PLAYGRND SERIES | BRANDAN DUKE` ise farklı içerik/başlıkta ayrı bir playlist; aynı sete ait olduğuna dair kanıt yok ve doğrudan rakip sayılmamalı. [30] [18]
+
+Bu tekrar, **DJ Luane'nin temel aramasındaki** erişim belirsizliğini daraltıyor, TONI BA için bir gerçek playlist sekmesi sonucu sağlıyor ve Brandan Duke doğrudan rakip gözlemini aynı UI prosedürüyle doğruluyor. Eski rapordaki bütün sorgular baştan tıklamalı yöntemle yeniden yürütülmüş değildir; doğrudan kontrol edilmeyen exact başlık/tür sorguları ve tam katalog hâlâ belirsizdir. Bundan sonraki MVP ve pilotlarda her rekabet sorgusu için sırayla **arama alanına sorguyu gir → sonuçları yükle → `Playlists` sekmesine tıkla → görünen kartları kaydet → exact/semantik/uyuşmayan ve Spotify üretimi/user playlisti ayrımını yap** adımları zorunlu uygulanacaktır. Sekme yüklenmezse veya kartlar görünmezse `unknown` yazılacaktır.
+
+[28]: https://open.spotify.com/search/TONI%20BA%20SECTION/playlists "Spotify UI — TONI BA SECTION, Playlists filtresi"
+[29]: https://open.spotify.com/search/DJ%20Luane/playlists "Spotify UI — DJ Luane, Playlists filtresi"
+[30]: https://open.spotify.com/search/BRANDAN%20DUKE%20PLAYGRND/playlists "Spotify UI — BRANDAN DUKE PLAYGRND, Playlists filtresi"

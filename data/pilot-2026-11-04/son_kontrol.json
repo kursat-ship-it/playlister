@@ -304,6 +304,55 @@
   "data_notes": [
     "Ham araştırma gözlemleri tarihli ve sınırlı kapsamdadır; final_decisions bu pilotun son kullanıcı önerisini belirtir.",
     "native_checks_completed yüklenip gözlenen sorguları sayar; sadece denenmiş sorgular tamamlandı sayılmaz.",
-    "Kaynak verisinin kullanım ve saklama koşulları sonraki otomasyon geliştirmesinde uygulanmalıdır."
-  ]
+    "Kaynak verisinin kullanım ve saklama koşulları sonraki otomasyon geliştirmesinde uygulanmalıdır.",
+    "Kullanıcı arayüz düzeltmesi sonrası manual UI playlist-tab recheck gözlemleri spotify_ui_rechecks alanına kaydedildi; eski kontrollerin tümünü doğruladığı varsayılmamalıdır."
+  ],
+  "spotify_ui_rechecks": {
+    "method": "Spotify arama alanına query yaz → sonuçlar yüklenince UI üzerinden Playlists sekmesine tıkla → sadece görünür playlist kartlarını ayır. Oturumsuz bulut tarayıcı; locale sg-en.",
+    "observed_at": "2026-11-04T11:37–11:45+03:00",
+    "searches": [
+      {
+        "query": "TONI BA SECTION",
+        "playlist_tab_clicked": true,
+        "visible_results": [
+          "TONY BAKER COLLECTION",
+          "Got Money — Lil Wayne ft. T-Pain…",
+          "Toni Basil — Street Beat",
+          "Toni Lixx collection",
+          "Toni Braxton collections"
+        ],
+        "exact_same_set_observed": false,
+        "interpretation": "Görünür ilk kartlar bu sete uymuyor; tüm kataloğun yokluk kanıtı değil.",
+        "url": "https://open.spotify.com/search/TONI%20BA%20SECTION/playlists"
+      },
+      {
+        "query": "DJ Luane",
+        "playlist_tab_clicked": true,
+        "visible_results": [
+          "This Is DJ Luane (By Spotify)",
+          "Home in Havaianas: Vol. 2 by DJ Luane (By Havaianas Philippines)",
+          "DJ Luane Mix (By Spotify)",
+          "DJ Luane Radio (By Spotify)",
+          "diğer DJ Luane/DJ Luane benzer adlı playlistler"
+        ],
+        "exact_october_2026_set_observed": false,
+        "interpretation": "Broad artist query loaded; same October 2026 set did not appear among observed cards. Editorial/radio/mix results are not exact user-curated set competitors. Tam başlık/October query manually repeated değil.",
+        "url": "https://open.spotify.com/search/DJ%20Luane/playlists"
+      },
+      {
+        "query": "BRANDAN DUKE PLAYGRND",
+        "playlist_tab_clicked": true,
+        "visible_results": [
+          "PARTY ANTHEMS : BRANDAN DUKE PLYGRND — Sydney Gael",
+          "HIP-HOP, POP, DANCEHALL ... | PLAYGRND SERIES | BRANDAN DUKE — Only Raw Records",
+          "PLAYGRND SERIES — @vyrtxn",
+          "PLAYGRND SERIES Set — Daira Chala C"
+        ],
+        "exact_same_set_observed": true,
+        "interpretation": "İlk kart playlist açıklamasında aynı 15 Ekim 2026 Brandan Duke setiyle eşleştirilmişti; doğrudan rakip teyit edildi. Only Raw Records farklı video başlığıdır, aynı set olarak sayılmaz.",
+        "url": "https://open.spotify.com/search/BRANDAN%20DUKE%20PLAYGRND/playlists"
+      }
+    ],
+    "scope_note": "Bu üç son-kontrol sorgusu arama alanı ve Playlists sekmesi etkileşimiyle tekrar yürütüldü. Eski pilotun tüm diğer Spotify sorguları geriye dönük olarak bu yöntemle yeniden çalıştırılmış sayılmaz. Görünür sekmede sonuç olmaması tüm katalog yokluğunu kanıtlamaz."
+  }
 }

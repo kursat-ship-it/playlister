@@ -62,6 +62,8 @@ Her aday için birkaç gerçekçi İngilizce sorgu seçilir: tam anlamlı başl�
 
 Kontrolde üç rakip türü ayrılır: aynı seti karşılayan liste, aynı dinleme ihtiyacına güçlü alternatif sunan liste ve yalnızca kelimeleri benzeyen ama farklı içerik olan liste. DJ/kanalın kendi Spotify playlisti varsa açıkça gösterilir. Kullanıcının mevcut listesi zaten ihtiyacı karşılıyorsa yeni liste açmak yerine mevcut listeyi koruma veya farklılaştırma seçeneği önerilir.
 
+**Manuel Spotify aramasında zorunlu akış:** Spotify arama alanına gerçekçi bir sorgu yazılır; arama sonuçlarının yüklenmesi beklenir; sonra sonuç kategorilerinden `Playlists` sekmesine tıklanır. Yalnız bu filtre görünümündeki playlist kartları rekabet için değerlendirilir; varsayılan `All` görünümünden tek başına sonuç çıkarılmaz. Doğrudan `/playlists` URL'si, web indeksi veya snippet tek başına UI kontrolünün yerine geçmez. Görünür playlistin başlığı yanında sahibi, açıklaması ve gerekiyorsa parça içeriği açılarak aynı set olup olmadığı ayırt edilir. Spotify tarafından oluşturulan `Radio`, `Mix` ve `This Is` listeleri, kullanıcı kürasyonlu aynı-set listeleriyle karıştırılmaz. Her arama için kullanılan sorgu, `Playlists` sekmesinin gerçekten tıklandığı, tarih, erişim/market bağlamı ve gözlenen kartlar kaydedilir. Sekme veya kartlar yüklenmezse rekabet sonucu `unknown` kalır.
+
 Arama, sınırlı ve kullanıcı tetiklemeli bir API sorgusu veya sandbox’taki herkese açık Spotify arayüzünde manuel inceleme olarak yapılabilir. Güncel API belgelerinde arama üst sayfa boyutu 10; bu sonuç kümesi bütün rakiplerin envanteri değildir. Başka kullanıcıların playlist içeriği API’den tam erişilebilir olmayabilir. [6] [7]
 
 Her sonuçta sorgu, kontrol tarihi ve erişim bağlamı belirtilir. Oturum açılmamış bulut tarayıcısı, kullanıcının hesabıyla aynı kişiselleştirmeyi ve ülke bağlamını vermeyebilir. “Global İngilizce kitlede kesin ilk 5” gibi bir sonuç çıkarılmaz.
@@ -110,7 +112,7 @@ Başlangıç sıklığı önerisi kaynak kanalları günde birkaç kez, yeni kan
 
 ## 11. Pilot ve öğrenme döngüsü
 
-Önce küçük bir manuel pilotla öneri formatını test ederiz. Bir haftalık denemede kullanıcıya yeterli kanıtı olan bir kısa liste sunulur; kullanıcı yaklaşık 5 tanesini seçebilir veya daha azını kabul edebilir. Bu görevde gerçek yeni aday taraması henüz yapılmadı; burada ürün kapsamı ve ölçütler netleştirildi.
+Öneri formatı küçük bir manuel pilotla test edildi. 4 Kasım 2026’da dokuz farklı video incelendi; Spotify kontrol yöntemi kullanıcı geri bildirimiyle netleştirildikten sonra TONI BA, DJ Luane ve Brandan Duke sorguları görünür `Playlists` sekmesi seçilerek ayrıca tekrar kontrol edildi. Güncel pilot kararı ve erişim sınırlamaları [pilot raporunda](../reports/pilot-2026-11-04/PILOT_ONERILERI.md) bulunur. Bu tek tur haftalık üretim veya başarı kanıtı değildir. Sonraki denemede kullanıcıya kanıtı yeterli bir kısa liste sunulur; yaklaşık 5 seçim hedeflenebilir veya daha azı kabul edilir.
 
 Kullanıcının geri bildirimi “seçtim / seçmedim” ve kısa gerekçeden oluşur: talep zayıf, resmi rakip var, müzik uygun değil, isim fazla genel, mevcut listeme benziyor, hazırlaması zor veya zamanlama kaçtı. Bunlar ilk kuralların iyileştirilmesinde kullanılabilir; tek başarılı örnekten öğrenilmiş model veya doğrulanmış genre ağırlıkları varmış gibi davranılmaz.
 

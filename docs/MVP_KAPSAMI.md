@@ -72,6 +72,7 @@ Kaynak silinmişse aday `stale` durumuna alınır ve güncel öneri olarak sunul
 3. Her aday açıkça `set-led` veya `theme-led` olarak etiketlenir; theme-led yorumunun öğrenme hipotezi olduğu kullanıcıya gösterilir.
 4. Spotify arama hacmi ya da playlist stream verisi yoksa sistem bu alanları üretmez ve yokluğu kartta açıkça belirtir.
 5. Arama sonucu bulunmadığında sistem “rekabet yok” ifadesini kullanmaz; gözlemlenen sınırı ve bilinmeyeni yazar.
+    - **Playlist arama prosedürü:** Her sorgu Spotify arama alanına girilir; sonuçlar yüklendikten sonra arayüzde `Playlists` sekmesine tıklanır ve yalnız bu sekmedeki kartlar değerlendirilir. Sadece tam metin aramasının `All` görünümü, web arama sonucu veya doğrudan filtreli URL bu adımın yerine geçmez. Exact aynı-set playlistleri, kullanıcı listeleri, Spotify'ın oluşturduğu Radio/Mix/This Is listeleri ve genel tür eşleşmeleri ayrı sınıflanır. Sorgu, sekme seçimi, tarih/erişim bağlamı ve görülen sonuçlar kaydedilir; yüklenmeyen sonuçlar `unknown` kalır.
 6. Otomatik momentum ve birleşik YouTube+Spotify skorları, izin doğrulaması yokken çıktıda yer almaz.
 7. Tracklist yalnızca var/yok/unknown olarak raporlanır; MVP otomatik parça eşleştirme veya playlist yazma işlemi yapmaz.
 8. Mevcut 97 public playlist ile tekrar/cannibalization kararı otomatik verilmez; aday insan incelemesi durumuna alınır ve ilgili gözlem notu gösterilir.
