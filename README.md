@@ -35,3 +35,8 @@ Sadece bir DJ’i tanıyanların arayacağı video başlıklarını playlist ad�
 ## Proje durumu — 4 Kasım 2026
 
 Repo şu an planlama ve araştırma belgeleri içerir; çalışan uygulama veya periyodik radar yoktur. Dokuz videoluk ilk pilot **set/DJ kimliklerine fazla yaslandı**; geniş, insanın arayabileceği tema sorgularında düşük rekabetli bir fırsat doğrulamadı. TONI BA ve DJ Luane, eski pilotun set-odaklı inceleme örnekleridir; yeni hedef için onaylanmış playlist adı değildir. Brandan Duke seti için aynı sete bağlı Spotify playlisti görülmüştür; düşük rekabetli aday değildir. Sonraki ajanın başlayacağı somut görev [`theme-led araştırma pilotu`](docs/NEXT_RESEARCH_TASK.md) dosyasında.
+
+
+## En son araştırma — 4 Kasım 2026
+
+Downtempo/benzer türler pilotinin kısmi Spotify UI sonuçları [`SPOTIFY_SCREENING.md`](reports/downtempo-2026-11-04/SPOTIFY_SCREENING.md), yapılandırılmış arama kayıtları ise [`spotify_ui_checks.json`](data/downtempo-2026-11-04/spotify_ui_checks.json) içindedir. Şu ana kadar doğrulanmış düşük-rekabetli bir “gold mine” yok; sonuçlar giriş yapılmamış İngilizce-Hindistan locale’li arayüzle sınırlıdır ve aday query coverage’ı tamamlanmamıştır.

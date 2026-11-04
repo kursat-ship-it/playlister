@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "study_date": "2026-11-04",
+  "last_completed_check_at": "2026-11-04T12:35:28+03:00",
+  "platform": "Spotify public web search UI",
+  "session_context": {
+    "browser": "Manus sandbox browser",
+    "login_state": "signed_out; Log in button was visible",
+    "language": "English",
+    "market_indication": "India-English locale indicated by /in-en/ links and /popular-in/in footer link",
+    "user_account_market": "unknown",
+    "query_volume_available": false
+  },
+  "measurement_limits": [
+    "Spotify search volume, query impressions, ranking percentile, playlist saves and conversion were not available in this public UI check.",
+    "Each result snapshot returned 30 playlist cards in the extracted result section; Spotify did not display a total result count. This is not a claim that the catalogue contains only 30 matches.",
+    "Only card titles and displayed owners were reviewed. Playlist detail pages, descriptions, track contents, saves and followers were not inspected.",
+    "User-playlist competitors below are provisional title-level matches unless specifically noted; they are not verified as exact-set copies.",
+    "A signed-out India-English sandbox result page may not match the user's personalized Spotify search results or market."
+  ],
+  "query_runs": [
+    {
+      "candidate_id": "2CGKMFHQptI",
+      "query": "downtempo hip hop mix",
+      "intent_tier": "broad",
+      "query_status": "completed",
+      "procedure": "Entered query in Spotify search field, waited for All results to load, then clicked the visible Playlists tab.",
+      "observed_at": "2026-11-04T12:31:01+03:00",
+      "result_url": "https://open.spotify.com/search/downtempo%20hip%20hop%20mix/playlists",
+      "returned_card_count": 30,
+      "relevant_cards": [
+        {"title": "Downtempo Hip Hop Mix", "owner": "Spotify", "url": "https://open.spotify.com/playlist/37i9dQZF1EIerUwnjINDVi", "class": "spotify_created", "evidence": "Displayed as a Spotify Mix."},
+        {"title": "Downtempo Mix", "owner": "Spotify", "url": "https://open.spotify.com/playlist/37i9dQZF1EIetaOvb0yaXt", "class": "spotify_created", "evidence": "Displayed as a Spotify Mix."},
+        {"title": "Trip Hop 2026: Downtempo Trip Hip Hop Music", "owner": "Prisma Music Group", "url": "https://open.spotify.com/playlist/3lotN1GHUfDBlePVHAMA83", "class": "theme_competitor", "evidence": "Title closely matches the downtempo/trip-hop/hip-hop theme; contents not inspected."},
+        {"title": "Downtempo Instrumental Hip Hop Lo-Fi Beats Mix", "owner": "Spotify", "url": "https://open.spotify.com/playlist/37i9dQZF1EIecI2XAZ4UZc", "class": "spotify_created", "evidence": "Displayed as a Spotify Mix."},
+        {"title": "Downtempo Trip Hop Mix", "owner": "Spotify", "url": "https://open.spotify.com/playlist/37i9dQZF1EIerw1AiQfOZF", "class": "spotify_created", "evidence": "Displayed as a Spotify Mix."},
+        {"title": "Chill Hip Hop Downtempo Mix", "owner": "Spotify", "url": "https://open.spotify.com/playlist/37i9dQZF1EIcC9UWl88dcj", "class": "spotify_created", "evidence": "Displayed as a Spotify Mix."},
+        {"title": "Downtempo Hip Hop & Instrumentals", "owner": "travis", "url": "https://open.spotify.com/playlist/2OzDjkqnBSzb1fsKh1f6tJ", "class": "theme_competitor", "evidence": "Title closely matches the genre theme; contents not inspected."},
+        {"title": "Mellowave - Lo-Fi Hip Hop - Super Secret - Study Beats - Chill Beats - lofi beats", "owner": "DJ Lonely", "url": "https://open.spotify.com/playlist/4VX1OvDxy293D67rA6hhCh", "class": "genre_adjacent", "evidence": "Title overlaps on lo-fi/chill/study hip-hop; contents not inspected."},
+        {"title": "Downtempo Hip-Hop", "owner": "Tracy Toler", "url": "https://open.spotify.com/playlist/1cQIP8QjypGvx5QkHWkUzv", "class": "theme_competitor", "evidence": "Direct title-level genre match; contents not inspected."},
+        {"title": "Best of Trip-hop & Downtempo & Lofi & Hip-Hop Vol. 3", "owner": "Anatália Felipe", "url": "https://open.spotify.com/playlist/49sxOGF9VVVs2N578xTVUQ", "class": "theme_competitor", "evidence": "Title closely matches the downtempo/trip-hop/hip-hop theme; contents not inspected."},
+        {"title": "instrumental trip hop - downtempo - idm for you", "owner": "tpagaremos", "url": "https://open.spotify.com/playlist/1nbCpyt0oPLUaSJk5JB2B0", "class": "theme_competitor", "evidence": "Title closely matches the genre cluster; contents not inspected."},
+        {"title": "Trip-Hop | Downtempo | Nujazz", "owner": "Mad Lex", "url": "https://open.spotify.com/playlist/7IpXQoOZjZVsCxcTzCZIEI", "class": "theme_competitor", "evidence": "Title closely matches the genre cluster; contents not inspected."}
+      ],
+      "competition_read": "High visible density of Spotify-created Mixes and user playlists with direct downtempo/trip-hop/hip-hop wording in this snapshot. This is not a demand estimate."
+    },
+    {
+      "candidate_id": "2CGKMFHQptI",
+      "query": "downtempo hip hop for relaxed work",
+      "intent_tier": "medium_tail",
+      "query_status": "completed",
+      "procedure": "Re-ran from Spotify search, entered query in the search field, waited for All results, then explicitly clicked the visible Playlists tab.",
+      "observed_at": "2026-11-04T12:33:34+03:00",
+      "result_url": "https://open.spotify.com/search/downtempo%20hip%20hop%20for%20relaxed%20work/playlists",
+      "returned_card_count": 30,
+      "relevant_cards": [
+        {"title": "Lo Fi Hip Hop", "owner": "Lo Fi Hip Hop Studio", "url": "https://open.spotify.com/playlist/2uDVS1t0HqMnczrWgA1xcJ", "class": "genre_adjacent", "evidence": "Title-level adjacent result; contents not inspected."},
+        {"title": "Downtempo Hip Hop & Instrumentals", "owner": "travis", "url": "https://open.spotify.com/playlist/2OzDjkqnBSzb1fsKh1f6tJ", "class": "theme_competitor", "evidence": "Direct downtempo/hip-hop title match; contents not inspected."},
+        {"title": "Downtempo/Trip Hop/Chill Hip Hop", "owner": "vinny.860", "url": "https://open.spotify.com/playlist/2I8FsmqgdL6Vnp8KKpqbbo", "class": "theme_competitor", "evidence": "Direct genre-cluster title match; contents not inspected."},
+        {"title": "lofi hip hop to relax/work/study to", "owner": "11:11", "url": "https://open.spotify.com/playlist/5Rw5J4Cb7MpIsiGG1oWi85", "class": "theme_competitor", "evidence": "Direct title-level match for relaxed-work listening; contents not inspected."},
+        {"title": "Downtempo Hip-Hop", "owner": "Tracy Toler", "url": "https://open.spotify.com/playlist/1cQIP8QjypGvx5QkHWkUzv", "class": "theme_competitor", "evidence": "Direct genre title match; contents not inspected."},
+        {"title": "Best of Trip Hop & Downtempo & Lofi & Hip Hop Instrumental Vol 3 (WP)", "owner": "Nanel", "url": "https://open.spotify.com/playlist/3w668oqi5BI1pvUBUYrJ2U", "class": "theme_competitor", "evidence": "Direct title-level genre match; contents not inspected."},
+        {"title": "instrumental trip hop - downtempo - idm for you", "owner": "tpagaremos", "url": "https://open.spotify.com/playlist/1nbCpyt0oPLUaSJk5JB2B0", "class": "theme_competitor", "evidence": "Direct title-level genre match; contents not inspected."},
+        {"title": "Best of Trip-hop & Downtempo & Lofi & Hip-Hop Vol. 3", "owner": "Anatália Felipe", "url": "https://open.spotify.com/playlist/49sxOGF9VVVs2N578xTVUQ", "class": "theme_competitor", "evidence": "Direct title-level genre match; contents not inspected."},
+        {"title": "Trip Hop, Lo-fi, Instrumental Hip Hop, Downtempo, Chillout, Jazz Hop, Electronica", "owner": "Imaginary Friends", "url": "https://open.spotify.com/playlist/54RBac5LZEsEqYSZA48Mbq", "class": "theme_competitor", "evidence": "Title matches several parts of the theme; contents not inspected."},
+        {"title": "Low Key Hip Hop Frequencies", "owner": "Jawad Soomro", "url": "https://open.spotify.com/playlist/1c0fbD6kHztxTTbebdTobg", "class": "genre_adjacent", "evidence": "Title-level adjacent low-key hip-hop result; contents not inspected."},
+        {"title": "ambient downtempo electronic chillout slow beats atmospheric focus study music", "owner": "Calm Tide Playlists", "url": "https://open.spotify.com/playlist/5ZX3YLtXmNVgsr34RxVddL", "class": "genre_adjacent", "evidence": "Title matches background/focus use case and adjacent genres; contents not inspected."},
+        {"title": "Work Flow Hip Hop & RnB", "owner": "ag5793", "url": "https://open.spotify.com/playlist/0ihHrMl9VGnBqOYpZAg0CT", "class": "genre_adjacent", "evidence": "Title-level work/hip-hop overlap; contents not inspected."},
+        {"title": "Downtempo, Trip-Hop, Smooth Electronica", "owner": "Pablo Bolivar", "url": "https://open.spotify.com/playlist/0R9KP9cmidukJPHevFVwrP", "class": "theme_competitor", "evidence": "Title-level downtempo/trip-hop match; contents not inspected."}
+      ],
+      "competition_read": "High visible density of direct theme alternatives and adjacent work/relax playlists. The medium-tail did not visibly isolate a low-competition pocket."
+    },
+    {
+      "candidate_id": "2CGKMFHQptI",
+      "query": "late night mellow downtempo hip hop",
+      "intent_tier": "medium_tail",
+      "query_status": "completed",
+      "procedure": "Entered query in the search field on the Spotify All results page, waited for the new results, then explicitly clicked the visible Playlists tab.",
+      "observed_at": "2026-11-04T12:34:31+03:00",
+      "result_url": "https://open.spotify.com/search/late%20night%20mellow%20downtempo%20hip%20hop/playlists",
+      "returned_card_count": 30,
+      "relevant_cards": [
+        {"title": "Late Night Beats", "owner": "Spotify", "url": "https://open.spotify.com/playlist/37i9dQZF1DXdipfKDeMPTE", "class": "spotify_created", "evidence": "Displayed as a Spotify playlist; not a user-created exact-set copy."},
+        {"title": "Late-night alternative R&B + melodic hip-hop", "owner": "L.A.", "url": "https://open.spotify.com/playlist/19Zom2fA5PALzkUVozlFzC", "class": "theme_competitor", "evidence": "Title-level late-night hip-hop/R&B alternative; contents not inspected."},
+        {"title": "Mellow Bars", "owner": "Spotify", "url": "https://open.spotify.com/playlist/37i9dQZF1DWT6MhXz0jw61", "class": "spotify_created", "evidence": "Displayed as a Spotify playlist; not a user-created exact-set copy."},
+        {"title": "Melodic Hip Hop & RnB", "owner": "Vibe Agency - Asia", "url": "https://open.spotify.com/playlist/3IVDC1uVsVT8JU7nmdNNid", "class": "genre_adjacent", "evidence": "Title-level melodic hip-hop/R&B alternative; contents not inspected."},
+        {"title": "Mellow Hip Hop", "owner": "Cee", "url": "https://open.spotify.com/playlist/7b9AmhMjIgx9KDtPrl2WsR", "class": "theme_competitor", "evidence": "Title-level mellow hip-hop alternative; contents not inspected."},
+        {"title": "Lowkey Late Nights", "owner": "That Melophile Guy", "url": "https://open.spotify.com/playlist/5iA1D3Ml9G6goJTMcTyuk2", "class": "theme_competitor", "evidence": "Title-level late-night mood alternative; contents not inspected."},
+        {"title": "Downtempo Mellow Jams", "owner": "@Corysyoga", "url": "https://open.spotify.com/playlist/4ZjPSuBTRjBauxNJqYb7iT", "class": "theme_competitor", "evidence": "Title-level downtempo/mellow alternative; contents not inspected."},
+        {"title": "Low Key Hip Hop Frequencies", "owner": "Jawad Soomro", "url": "https://open.spotify.com/playlist/1c0fbD6kHztxTTbebdTobg", "class": "genre_adjacent", "evidence": "Title-level low-key hip-hop alternative; contents not inspected."},
+        {"title": "Late Night Trip Hop v2", "owner": "Torresricardo", "url": "https://open.spotify.com/playlist/1O5Xi2PltxqZhprKHxbBrP", "class": "theme_competitor", "evidence": "Title-level late-night/trip-hop match; contents not inspected."},
+        {"title": "Downtempo Hip Hop & Instrumentals", "owner": "travis", "url": "https://open.spotify.com/playlist/2OzDjkqnBSzb1fsKh1f6tJ", "class": "theme_competitor", "evidence": "Direct genre-title match; contents not inspected."},
+        {"title": "Downtempo/Trip Hop/Chill Hip Hop", "owner": "vinny.860", "url": "https://open.spotify.com/playlist/2I8FsmqgdL6Vnp8KKpqbbo", "class": "theme_competitor", "evidence": "Direct genre-title match; contents not inspected."},
+        {"title": "Dark Jazz & Late Night Trip-Hop // Atmospheric Music After Midnight", "owner": "Nightest", "url": "https://open.spotify.com/playlist/3RIEurBSxSoqxRX7nYuVUx", "class": "theme_competitor", "evidence": "Title-level late-night/trip-hop alternative; contents not inspected."}
+      ],
+      "competition_read": "High visible density of mellow/late-night and downtempo/trip-hop user playlists, alongside Spotify playlists. No low-competition opening was apparent in this result snapshot."
+    },
+    {
+      "candidate_id": "eujzQGJMmwQ",
+      "query": "organic house mix",
+      "intent_tier": "broad",
+      "query_status": "completed",
+      "procedure": "Entered query in the Spotify search field, waited for All results, then explicitly clicked the visible Playlists tab.",
+      "observed_at": "2026-11-04T12:35:28+03:00",
+      "result_url": "https://open.spotify.com/search/organic%20house%20mix/playlists",
+      "returned_card_count": 30,
+      "relevant_cards": [
+        {"title": "Organic House Mix", "owner": "Spotify", "url": "https://open.spotify.com/playlist/37i9dQZF1EIfDmaeED4FQB", "class": "spotify_created", "evidence": "Displayed as a Spotify Mix."},
+        {"title": "ARABIC ORGANIC HOUSE 2026 - NIGHT ENERGY - NON STOP MIX PLAYLIST FOR CLUB AND FESTIVAL", "owner": "Chakra Records", "url": "https://open.spotify.com/playlist/6gtxfML7oON1onyPeE52er", "class": "theme_competitor", "evidence": "Title-level organic-house mix alternative; contents not inspected."},
+        {"title": "Chill Organic House Mix", "owner": "Spotify", "url": "https://open.spotify.com/playlist/37i9dQZF1EId2iKfwCHvMY", "class": "spotify_created", "evidence": "Displayed as a Spotify Mix."},
+        {"title": "IBIZA BEACH LOUNGE - SUMMER MIX 2026 - Deep House, Afro House, Organic House, Chill House", "owner": "Cafe De Anatolia", "url": "https://open.spotify.com/playlist/4A7egYM6Ptn7tvWss8Q3TQ", "class": "theme_competitor", "evidence": "Title-level lounge/organic-house alternative; contents not inspected."},
+        {"title": "Organic House", "owner": "Spotify Editorial", "url": "https://open.spotify.com/playlist/46bJ2P3Z1Oqyi8LjNlRiRN", "class": "spotify_editorial", "evidence": "Displayed as Spotify Editorial, separate from user-created playlists."},
+        {"title": "organic deep house", "owner": "Lucia Lanfranchi", "url": "https://open.spotify.com/playlist/3dcoxV7IqqSstGZVcWgyms", "class": "theme_competitor", "evidence": "Title-level organic/deep-house alternative; contents not inspected."},
+        {"title": "IBIZA SUMMER MIX 2026 - Afro House - Melodic House - Beach Club - Sunset Vibes - Chillout", "owner": "VIROL MUSIC", "url": "https://open.spotify.com/playlist/7CKkF2TJa8B9REwjbAQ9MR", "class": "theme_competitor", "evidence": "Title-level sunset/beach/lounge house alternative; contents not inspected."},
+        {"title": "Black Coffe - Live Mixes 2026 (Tulum, Ibiza, Madrid, Cape Town)", "owner": "VETRIA", "url": "https://open.spotify.com/playlist/3zG1hSsbacGo9ZjOgZr0uB", "class": "genre_adjacent", "evidence": "Title-level live-mix and destination-house alternative; contents not inspected."},
+        {"title": "ROOFTOP LOUNGE - Cool Music", "owner": "@kok0u", "url": "https://open.spotify.com/playlist/76z1G3i9oZJr5eTT0rQFl5", "class": "known_user_playlist_match", "evidence": "Spotify result ID exactly matches the playlist URL supplied by the user; appeared in the organic house mix Playlists results."},
+        {"title": "Progressive House Mix", "owner": "Spotify", "url": "https://open.spotify.com/playlist/37i9dQZF1EIfwlfJi9BTMY", "class": "spotify_created", "evidence": "Displayed as a Spotify Mix."},
+        {"title": "Deep Feelings Mix 2026 - Deep House, Vocal House, Nu Disco, Chillout Mix", "owner": "HOULU", "url": "https://open.spotify.com/playlist/1VPzlyYzxTABBwVauj2wG2", "class": "genre_adjacent", "evidence": "Title-level deep/chill house alternative; contents not inspected."},
+        {"title": "Afro House Sunset Mix 2025 | Miami Vibes | Maldo", "owner": "Maldo", "url": "https://open.spotify.com/playlist/4OOlJDOE16nNqvA3m1iBil", "class": "theme_competitor", "evidence": "Title-level sunset-house alternative; contents not inspected."},
+        {"title": "Lucid Dream: Deep/Organic House 2026", "owner": "Rick in the Disco", "url": "https://open.spotify.com/playlist/071XidOIlKuTCfxtZ89xSU", "class": "theme_competitor", "evidence": "Title-level deep/organic-house alternative; contents not inspected."},
+        {"title": "SUMMER SUNSET | BEACH BAR 2026", "owner": "Dance Planet", "url": "https://open.spotify.com/playlist/2tADTWeLSarHV9gmokldpp", "class": "genre_adjacent", "evidence": "Title-level sunset/beach-house adjacent alternative; contents not inspected."},
+        {"title": "Organic House", "owner": "Humble Beats Records", "url": "https://open.spotify.com/playlist/1rMAJa2GTDK32wAIYTLPbS", "class": "theme_competitor", "evidence": "Direct title-level organic-house match; contents not inspected."}
+      ],
+      "competition_read": "High visible density of Spotify Mix/editorial results and user playlists whose titles cover organic/deep house, sunset, Ibiza, lounge, and beach-club listening.",
+      "portfolio_overlap": "The user's already-known ROOFTOP LOUNGE - Cool Music playlist appeared in these results by exact Spotify playlist ID. This indicates an existing portfolio match for the query, not independent proof of demand or ranking causality."
+    }
+  ],
+  "candidate_coverage": {
+    "2CGKMFHQptI": {
+      "completed_queries": 3,
+      "required_query_package": 4,
+      "query_coverage": "partial",
+      "missing": ["source_identity"]
+    },
+    "eujzQGJMmwQ": {
+      "completed_queries": 1,
+      "required_query_package": 4,
+      "query_coverage": "partial",
+      "missing": ["warm organic house sunset mix", "melodic progressive house dinner background music", "source_identity"]
+    },
+    "95J7b55Irxk": {
+      "completed_queries": 0,
+      "required_query_package": 4,
+      "query_coverage": "unknown",
+      "missing": ["ambient electronic music", "experimental ambient electronic mix", "ambient music for deep listening and late night focus", "source_identity"]
+    }
+  },
+  "quality_notes": [
+    "An initial attempt to change the relaxed-work query while the prior Playlists filter was active was not counted: the filter persisted and no fresh explicit Playlists-tab click followed that input. The query was re-run from a fresh Spotify search page, results were allowed to load, and Playlists was explicitly clicked; only the corrected run is included above.",
+    "During one navigation to Spotify /search, the browser briefly showed about:blank. No result was interpreted from that state; the search page was re-opened and the query completed normally.",
+    "The original query packs omitted the required source_identity check. This is a planning gap; candidate coverage remains partial until that search is actually run."
+  ],
+  "decision_boundary": "These are limited, signed-out UI snapshots from one indicated locale. No gold-mine, low-competition, search-volume, organic-ranking or success claim is established."
+}

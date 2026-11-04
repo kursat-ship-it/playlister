@@ -1,0 +1,103 @@
+{
+  "date_window": "2026-10-05 through 2026-11-04 inclusive",
+  "candidates": [
+    {
+      "id": "3uqk_wfTH2w",
+      "video_title": "Chestnut with Essi | Microwave | Ambient, Dub Techno & Trip-hop | 01.11.2026",
+      "video_url": "https://www.youtube.com/watch?v=3uqk_wfTH2w",
+      "channel": "Microwave Radio",
+      "published_date": "2026-11-02",
+      "duration": "1:29:47",
+      "genre_cluster": "trip-hop / ambient / leftfield",
+      "view_count_at_discovery": "93",
+      "listening_context_hypothesis": "A long, headphone-friendly late-night or focused-listening session: the official channel feed labels it ambient, dub techno, trip-hop and acid jazz, while the finite 1:29:47 watch-page length supports an immersive continuous set rather than a short clip.",
+      "discovery_sources": [
+        "https://www.youtube.com/watch?v=3uqk_wfTH2w",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCHSQS2eFSwLjHDVHTREc93Q"
+      ]
+    },
+    {
+      "id": "2CGKMFHQptI",
+      "video_title": "jamzazz | Microwave | downtempo, hip hop mix | 25.10.2026",
+      "video_url": "https://www.youtube.com/watch?v=2CGKMFHQptI",
+      "channel": "Microwave Radio",
+      "published_date": "2026-10-31",
+      "duration": "1:07:15",
+      "genre_cluster": "downtempo / downbeat hip-hop",
+      "view_count_at_discovery": "510",
+      "listening_context_hypothesis": "A low-key studio session for commuting, casual evening listening or relaxed work: the watch page describes it as live from the Microwave studio in Brussels and explicitly gives the keywords downtempo and hip hop.",
+      "discovery_sources": [
+        "https://www.youtube.com/watch?v=2CGKMFHQptI",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCHSQS2eFSwLjHDVHTREc93Q"
+      ]
+    },
+    {
+      "id": "95J7b55Irxk",
+      "video_title": "Ambient & Experimental Mix 2026 — Deep Listening · Fourth World — Oct 2026 — Dub Ninja",
+      "video_url": "https://www.youtube.com/watch?v=95J7b55Irxk",
+      "channel": "Nikita Cano",
+      "published_date": "2026-10-19",
+      "duration": "1:09:23",
+      "genre_cluster": "ambient / leftfield",
+      "view_count_at_discovery": "113",
+      "listening_context_hypothesis": "Designed for deep listening, headphones and late-night concentration: the watch-page description calls it ambient and experimental deep listening, says it is beat-matched into one continuous hour, and its tracklist includes Biosphere, Four Tet, Gidge and Max Cooper.",
+      "discovery_sources": [
+        "https://www.youtube.com/watch?v=95J7b55Irxk",
+        "https://www.youtube.com/@nikitacano",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCjh0rFZtP4LOuVfwzYirfdw"
+      ]
+    },
+    {
+      "id": "ODgs2-RcNuM",
+      "video_title": "Deepression Sessions 027 | Organic House Mix | Autumn 2026",
+      "video_url": "https://www.youtube.com/watch?v=ODgs2-RcNuM",
+      "channel": "andromedA",
+      "published_date": "2026-10-23",
+      "duration": "1:16:30",
+      "genre_cluster": "slow / organic house",
+      "view_count_at_discovery": "410",
+      "listening_context_hypothesis": "A seasonal sunset-to-evening journey: the description frames it around late summer and early autumn, starting with a chilled melancholic atmosphere before gradually building into stronger grooves and more melodic passages.",
+      "discovery_sources": [
+        "https://www.youtube.com/watch?v=ODgs2-RcNuM",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCM-QP9iMkhKO4H8f7I_6n6Q"
+      ]
+    },
+    {
+      "id": "eujzQGJMmwQ",
+      "video_title": "E.F.G. Sound #164 | Organic & Progressive House Mix | October 2026 🍂",
+      "video_url": "https://www.youtube.com/watch?v=eujzQGJMmwQ",
+      "channel": "E.F.G.",
+      "published_date": "2026-10-19",
+      "duration": "59:57",
+      "genre_cluster": "slow / organic house",
+      "view_count_at_discovery": "245",
+      "listening_context_hypothesis": "A warm, atmospheric background set for sunset, dinner or unhurried evening listening: the watch-page description explicitly promises organic, progressive and melodic house with warm textures, hypnotic grooves and deep atmospheric melodies.",
+      "discovery_sources": [
+        "https://www.youtube.com/watch?v=eujzQGJMmwQ",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCKWg_KIK6vJkMnQq53scbZg"
+      ]
+    },
+    {
+      "id": "TU0gCVCMPf4",
+      "video_title": "Deep Flow #04 🌊 Chill & Melodic House DJ Mix with Stunning 4K Views",
+      "video_url": "https://www.youtube.com/watch?v=TU0gCVCMPf4",
+      "channel": "Nomad Sessions",
+      "published_date": "2026-10-26",
+      "duration": "1:40:27",
+      "genre_cluster": "chillout / slow organic house",
+      "view_count_at_discovery": "214",
+      "listening_context_hypothesis": "A relaxation, unwinding or work-friendly chillout set: the watch page describes a live mix by a tropical waterfall in the Philippines, tags it chill, melodic, deep and organic house, and says it is perfect for relaxing, working or getting lost in the music.",
+      "discovery_sources": [
+        "https://www.youtube.com/watch?v=TU0gCVCMPf4",
+        "https://www.youtube.com/channel/UCM33D-NKHLrlen3PGtFB6Lg"
+      ]
+    }
+  ],
+  "notes": [
+    "All six entries are finite public watch-page uploads longer than 20 minutes and were checked against the 2026-10-05 to 2026-11-04 inclusive window; none is a Short or a 24/7 live stream.",
+    "Microwave Radio appears twice because one entry is explicitly downtempo hip-hop and the other is explicitly ambient, dub techno and trip-hop; the other four entries are from distinct channels.",
+    "The Dub Ninja item references a separate live 24/7 signal in its description, but the selected record is a standalone 1:09:23 watch-page upload with its own title, tracklist and publication date.",
+    "Several plausible search leads were excluded when they were outside the window, under 20 minutes, ambiguous re-uploads, or lacked source text supporting a downtempo/adjacent-style fit."
+  ],
+  "discovery_path": "/home/ubuntu/playlister/data/downtempo-2026-11-04/discovery.json"
+}
