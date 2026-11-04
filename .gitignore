@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.secrets/
+credentials*.json
+token*.json
+
+# Local state and raw platform data
+.local/
+data/raw/
+*.db
+*.sqlite
+*.sqlite3
+
+# Dependency and build outputs
+node_modules/
+dist/
+__pycache__/
+.venv/
+
+# Logs and OS metadata
+*.log
+.DS_Store
