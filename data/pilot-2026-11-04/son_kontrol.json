@@ -1,0 +1,309 @@
+{
+  "report_date": "2026-11-04",
+  "source": "Yalnızca adaylar.json ve verilen son-kontrol sonuçları; yeniden araştırma, yeniden hesaplama veya git işlemi yapılmadı.",
+  "successful": [
+    {
+      "competition_status": "Dar native Spotify kapsamındaki üç playlist aramasında doğrudan TONI BA + SECTION + October techno DJ set rakibi teyit edilmedi; yalnızca iki semantik/generic techno playlist incelendi. Bu, rekabet yok demek değildir: web-index-only sonuçlar ve snippetler native Spotify kanıtı sayılmadı, tam Spotify kataloğu taranmadı.",
+      "date_verified": true,
+      "demand_assessment": "25,898 views ve 549 likes, 17 Ekim–4 Kasım aralığında anlamlı bir YouTube ilgi sinyali veriyor; ancak views, yenilik veya beğeni tek başına viral ya da kalıcı talep garantisi değildir. Spotify ilgisi doğrudan ölçülmedi. Native artist filtresinde exact TONI BA resmi sanatçı kartı görünmedi; bu nedenle creator tanınabilirliği ve resmi Spotify kataloğu doğrulanmış sayılmıyor. Yine de video başlığındaki creator + seri + ay + genre arama niyeti ve dar native rekabetin zayıf görünmesi, güvenli bir öncelikli inceleme adayı oluşturuyor.",
+      "duration": "1:04:34",
+      "id": "JtI-kxSZs7k",
+      "limitations": [
+        "YouTube metadata yeniden araştırılmadı; tarih, süre, views ve likes önceki tam doğrulanmış pilot snapshotından aynen alındı.",
+        "Native Spotify kontrolü yalnızca TONI BA SECTION, TONI BA Techno ve TONI BA dar sorguları ile görünür kartlara ve iki semantik playlist sayfasına dayandı; tam Spotify katalog garantisi yoktur.",
+        "Spotify sayfaları bazı ilk yüklemelerde boş/about:blank göründü; yeniden bekleme ve yeniden yükleme yapıldı. Bu erişim davranışı sonuç yokluğu olarak yorumlanmadı.",
+        "Login, script/network endpoint reverse engineering ve geniş scraping yapılmadı.",
+        "Native artist filtresinde exact TONI BA görünmemesi creatorın Spotify'da hiç bulunmadığını kanıtlamaz; resmi creator kataloğu doğrulanmamış/unknown durumundadır.",
+        "Web-index-only sonuçlar ve arama snippetleri native Spotify rekabet kanıtı olarak kullanılmadı; farklı YouTube videoları Spotify direct rakibi sayılmadı.",
+        "Spotify ilgisi doğrudan ölçülmedi; views veya yenilik tek başına viral/talep garantisi değildir."
+      ],
+      "native_checks_completed": 3,
+      "observed_at": "2026-11-04 11:06–11:11 TRT (Türkiye snapshot; önceki pilot doğrulaması)",
+      "published_date": "17 Ekim 2026",
+      "queries_checked": [
+        "TONI BA SECTION",
+        "TONI BA Techno",
+        "TONI BA"
+      ],
+      "reason": "Önceki pilotta doğrulanmış 17 Ekim 2026 tarihi, 1:04:34 süre, 25,898 views, 549 likes ve Setlist.ID exact 21 identified track sinyali var. Önerilen ad video arama niyetini aynen koruyor: TONI BA, Techno DJ Set, SECTION. ve October 2026. Üç dar native Spotify playlist aramasında exact creator/seri/ay eşleşmeli doğrudan rakip çıkmadı; incelenen iki sonuç generic veya uyumsuz kaldı. Bu düşük doğrudan rekabet sinyali yeterli talep göstergesiyle birlikte öncelikli incelemeyi destekler, fakat Spotify talebi ve resmi TONI BA artist kataloğu doğrulanmadığı için garanti değildir.",
+      "recommended_name": "TONI BA | Techno DJ Set | SECTION. | October 2026",
+      "rivals": [
+        {
+          "name": "Tonis Banger (No Techno)",
+          "observation": "Native Spotify playlist sayfası açıldı. Creator 🎧🎺🐈‍⬛TONI🐈‍⬛🎺🎧; 31 şarkı ve yaklaşık 1 saat 45 dakika. Görünür liste pop/rock ağırlıklı; TONI BA SECTION techno DJ setine doğrudan rakip değil.",
+          "relevance": "Düşük; TONI creator adı ve techno sorgusu nedeniyle semantik eşleşme var, fakat başlık açıkça No Techno diyor.",
+          "url": "https://open.spotify.com/playlist/1PQh2Ff8nUUDu72iayddHN"
+        },
+        {
+          "name": "techno [neakej bass yo",
+          "observation": "Native Spotify playlist sayfası açıldı. Creator ig 𝑬𝒎𝒖𝒔𝒆𝒆._.; 35 şarkı ve yaklaşık 2 saat. Görünür tracklist hardcore, jumpstyle ve bass yönelimli; video creatorı veya serisiyle doğrudan örtüşmüyor.",
+          "relevance": "Orta-düşük; generic techno/hard-techno semantik sonucu, fakat creator TONI BA değil ve SECTION/October bağlamı yok.",
+          "url": "https://open.spotify.com/playlist/4y0jBWG5DrXlIu709Xp2m5"
+        }
+      ],
+      "sources": [
+        {
+          "supports": "Video kimliği, başlığı ve önceki pilotta doğrulanıp yeniden kullanılmasına izin verilen aday bağlamı.",
+          "url": "https://www.youtube.com/watch?v=JtI-kxSZs7k"
+        },
+        {
+          "supports": "Native Spotify TONI BA SECTION playlist sonuç kartları; exact SECTION/TONI BA eşleşmeli playlist görünmedi.",
+          "url": "https://open.spotify.com/search/TONI%20BA%20SECTION/playlists"
+        },
+        {
+          "supports": "Native Spotify TONI BA Techno playlist kartları; Tonis Banger (No Techno), generic techno ve benzeri sonuçların görünür sıralaması.",
+          "url": "https://open.spotify.com/search/TONI%20BA%20Techno/playlists"
+        },
+        {
+          "supports": "Native Spotify TONI BA playlist kartları; exact TONI BA creator/seri/genre eşleşmesi yerine alakasız veya generic sonuçlar görüldü.",
+          "url": "https://open.spotify.com/search/TONI%20BA/playlists"
+        },
+        {
+          "supports": "Native Spotify artist filtresi; görünür sonuçlarda Toni Braxton, Toni Barella, Toni Basil ve diğer benzer adlar vardı, exact TONI BA artist kartı görünmedi.",
+          "url": "https://open.spotify.com/search/TONI%20BA/artists"
+        },
+        {
+          "supports": "Tonis Banger (No Techno) playlist başlığı, creatorı ve görünür 31 parçalık liste.",
+          "url": "https://open.spotify.com/playlist/1PQh2Ff8nUUDu72iayddHN"
+        },
+        {
+          "supports": "techno [neakej bass yo playlist başlığı, creatorı ve görünür 35 parçalık techno/hardcore yönelimi.",
+          "url": "https://open.spotify.com/playlist/4y0jBWG5DrXlIu709Xp2m5"
+        }
+      ],
+      "tracklist_note": "Setlist.ID üzerinde exact 21 identified track doğrulaması önceki pilotta mevcut. MusicN songs paneli tam tracklist kanıtı olarak kullanılmadı; görülen atıflar yalnızca partial attribution sayılabilir.",
+      "verdict": "öncelikli incele",
+      "video_title": "TONI BA | Techno DJ Set | SECTION. | October 2026",
+      "video_url": "https://www.youtube.com/watch?v=JtI-kxSZs7k",
+      "views_observed": "25,898 views; 549 likes",
+      "native_queries_attempted": 3
+    },
+    {
+      "competition_status": "Dar scope'ta exact Spotify set rekabeti doğrulanmadı. bass house October 2026 native sayfası görünür biçimde yüklendi ve en yakın kartlar genel/semantik playlistlerdi; DJ Luane ve DJ Luane October native sayfalarında bekleme sonrasında görünür playlist kartı oluşmadı. Bu son iki sorgu için sonuç yokluğu iddia edilmiyor; durum unknown/visible-loading belirsizliği olarak tutuldu.",
+      "date_verified": true,
+      "demand_assessment": "Spotify ilgisi bu kontrolde doğrudan ölçülmedi. Önceden doğrulanmış 11,710 view, 56 like ve 27 comment; ayrıca creator adının resmi YouTube kanalındaki görünür seri/playlist kullanımı, dar bir talep sinyali ve tanınabilirlik sağlıyor. Bu sinyal öncelikli incelemeyi destekler; views veya yeni olma tek başına viralite ya da Spotify talebi garantisi değildir.",
+      "duration": "1:00:00",
+      "id": "o2eVMxbAhrM",
+      "limitations": [
+        "İlk iki native Spotify sayfasında yükleme sonrası görünür playlist kartı oluşmadı; bu nedenle DJ Luane ve DJ Luane October exact native sonucunu unknown tutuyorum, sonuç yokluğu demiyorum.",
+        "bass house October 2026 native sayfasındaki görünen yakın sonuçlar genel veya semantik playlistlerdir; generic genre rakipleri direct exact-set sayılmadı.",
+        "Spotify için doğrudan ilgi ölçümü yok; rakip playlist save sayıları hedef playlist talebinin ölçümü değildir ve tüm katalog garantisi verilmez.",
+        "1001Tracklists 27 girişlik kayıt Spotify exact playlist eşleşmesi değildir; Music/Songs paneli tam tracklist kanıtı değildir.",
+        "YouTube metadata tekrar araştırılmadı; yayın tarihi, süre ve views kullanıcının önceki doğrulanmış 4 Kasım TRT snapshot'ından aynen alındı."
+      ],
+      "native_checks_completed": 1,
+      "observed_at": "2026-11-04 11:06–11:11 TRT önceki doğrulama snapshot'ı",
+      "published_date": "2026-10-18",
+      "queries_checked": [
+        "DJ Luane — Spotify native playlist araması",
+        "DJ Luane October — Spotify native playlist araması",
+        "bass house October 2026 — Spotify native playlist araması",
+        "DJ Luane Spotify playlist — web index",
+        "DJ Luane October Spotify playlist — web index",
+        "bass house October 2026 Spotify playlist — web index"
+      ],
+      "reason": "Exact DJ Luane October 2026 Spotify playlisti görünür native sonuçlarda doğrulanmadı; mevcut Spotify rakipleri ya creator-name branded ya da genel/semantik genre playlistleri. Creator adı tanınabilir ve YouTube/1001Tracklists bağlamında Tech House + Bass House + October niyeti net olduğu için güvenli dar rekabet scope'unda öncelikli inceleme mantıklı. Önerilen ad video arama niyetini, DJ adını, genre'ı ve ay/yılı koruyor; bu yalnızca inceleme önceliğidir, hesap/yayın/submission işlemi değildir.",
+      "recommended_name": "DJ Luane — Tech & Bass House | October 2026",
+      "rivals": [
+        {
+          "name": "This Is DJ Luane",
+          "observation": "Spotify sayfası playlisti 'This Is DJ Luane' olarak gösteriyor; sahibi Dj Luane, 63 saves ve 1 saat 33 dakika. Creator markasının Spotify'da mevcut olduğunu gösterir, fakat creator resmi katalog kanıtı veya hedef set eşleşmesi değildir.",
+          "relevance": "Doğrudan creator-name rakibi; exact October 2026 tech/bass set değil.",
+          "url": "https://open.spotify.com/playlist/3rVKBMuXhjYl0rIEd2FaML"
+        },
+        {
+          "name": "Bass House 2026",
+          "observation": "Bass House Music tarafından kürate edilmiş, 'best Bass House tracks of 2026' açıklamalı ve 120,504 saves görünen geniş katalog. Hedefteki DJ Luane/October 2026 adlandırmasını taşımıyor.",
+          "relevance": "Genel genre rakibi; direct exact-set değildir.",
+          "url": "https://open.spotify.com/playlist/6ViSThD6IjBMKBnmtzDipB"
+        },
+        {
+          "name": "Tech House B2B Bass House Set (Mixed EDM Playlist)",
+          "observation": "Chris Gonza sahibi; 161 saves. Açıklama weekly mixes ve tech/bass house sanatçı kapsamını belirtiyor, ancak DJ Luane veya October 2026 exact niyeti yok.",
+          "relevance": "Tech house + bass house semantik rakibi; direct exact-set değildir.",
+          "url": "https://open.spotify.com/playlist/5x822iCBdQ8LQmdMFW0dtH"
+        }
+      ],
+      "sources": [
+        {
+          "supports": "Hedef video kimliği, başlığı ve önceki doğrulanmış snapshot verisinin kaynağı; YouTube metadata yeniden araştırılmadı.",
+          "url": "https://www.youtube.com/watch?v=o2eVMxbAhrM"
+        },
+        {
+          "supports": "18 Ekim 2026 set tarihi, Tech House/Bass House türü, 27 giriş ve 1:00:01 tracklist-player bağlamı.",
+          "url": "https://www.1001tracklists.com/tracklist/22s75wq1/dj-luane-best-tech-and-bass-house-tracks-october-2026-10-18.html"
+        },
+        {
+          "supports": "Creator resmi playlist sekmesi: 32 videolu LIVE MIXTAPES/RADIO MIXES BY DJ LUANE listesi hedef videoyu içeriyor; ayrıca Original Music - Bass house listesi var.",
+          "url": "https://www.youtube.com/@djluane/playlists"
+        },
+        {
+          "supports": "DJ Luane native Spotify playlist sorgusu; bekleme sonrası görünür sonuç kartı oluşmadı, exact yokluk sonucu olarak kullanılmadı.",
+          "url": "https://open.spotify.com/search/DJ%20Luane/playlists"
+        },
+        {
+          "supports": "DJ Luane October native Spotify playlist sorgusu; bekleme sonrası görünür sonuç kartı oluşmadı, exact yokluk sonucu olarak kullanılmadı.",
+          "url": "https://open.spotify.com/search/DJ%20Luane%20October/playlists"
+        },
+        {
+          "supports": "Yüklenmiş native Spotify playlist sonuçları; genel/semantik kartların görünür olduğunu ve exact DJ Luane setinin görünmediğini destekler.",
+          "url": "https://open.spotify.com/search/bass%20house%20October%202026/playlists"
+        },
+        {
+          "supports": "This Is DJ Luane: sahibi Dj Luane, 63 saves, 1 saat 33 dakika.",
+          "url": "https://open.spotify.com/playlist/3rVKBMuXhjYl0rIEd2FaML"
+        },
+        {
+          "supports": "Bass House 2026: Bass House Music, 120,504 saves ve geniş genre açıklaması.",
+          "url": "https://open.spotify.com/playlist/6ViSThD6IjBMKBnmtzDipB"
+        },
+        {
+          "supports": "Tech House B2B Bass House Set: Chris Gonza, 161 saves ve weekly tech/bass house mix açıklaması.",
+          "url": "https://open.spotify.com/playlist/5x822iCBdQ8LQmdMFW0dtH"
+        }
+      ],
+      "tracklist_note": "1001Tracklists kaydı 18 Ekim 2026 tarihini, Tech House/Bass House türlerini, 1:00:01 player süresini ve 27 girişlik tracklist bağlamını gösteriyor. Bu, Spotify'da exact playlist bulunduğunu kanıtlamaz. Music/Songs paneli tam tracklist kanıtı değildir; burada yalnızca partial attribution/tracklist bağlamı olarak kullanıldı ve tam Spotify eşleşmesi doğrulanmadı.",
+      "verdict": "koşullu incele",
+      "video_title": "Best tech and bass house October 2026 by DJ Luane",
+      "video_url": "https://www.youtube.com/watch?v=o2eVMxbAhrM",
+      "views_observed": "11,710",
+      "native_queries_attempted": 3
+    },
+    {
+      "competition_status": "yüksek doğrudan rekabet (aynı YouTube setini Spotify’da eşleyen bir playlist mevcut)",
+      "date_verified": true,
+      "demand_assessment": "Öncelikli inceleme için yeterli talep sinyali var: primary YouTube fetch exact 219,599 views ve 15 Ekim 2026 tarihini doğruluyor; PLAYGRND SERIES creator/markası tanınabilir ve kanal browser’da yaklaşık 548K aboneyle görünüyor. Daha önemlisi, native Spotify Playlist aramasında aynı Brandan Duke PLAYGRND setini eşleyen bir kullanıcı playlisti bulundu. Bu, Spotify ilgisinin doğrudan ölçümü değildir ve views/yeni olma tek başına viral ya da talep garantisi değildir; ancak mevcut kullanıcı-kürasyon sinyali güvenilir dar rekabet kapsamını hak ediyor.",
+      "duration": "unknown (YouTube player lengthSeconds metadata bot/playability engeli nedeniyle alınamadı; açıklamadaki son tracklist zaman damgası 57:47 toplam video süresi olarak kullanılmadı)",
+      "id": "SkGpb7CnjwQ",
+      "limitations": [
+        "YouTube browser UI bu kontrolde 254K gibi yuvarlatılmış 2w gösterirken primary fetch/önceki doğrulanmış snapshot 219,599 exact verdi; cache/ölçüm anı farkı çözülmedi ve exact primary değeri korundu.",
+        "YouTube player bot/playability engeli nedeniyle duration/lengthSeconds alınamadı; supplied data-api input dizininde discover.mjs/call.mjs bundled scriptleri yoktu, bu yüzden duration unknown bırakıldı.",
+        "Açıklamadaki son chapter 57:47 olsa da bu toplam süre değildir; süre bundan türetilmedi.",
+        "Spotify’da native olarak yalnız üç dar sorgu ve her sorgunun en fazla üç ilgili/semantik kartı değerlendirildi; tüm Spotify kataloğu garanti edilmez.",
+        "Spotify ilgisi doğrudan ölçülmedi; native arama kartları ve mevcut playlistler yalnız rekabet/aranabilirlik sinyalidir.",
+        "Exact-set Spotify rakibi creator resmi değil, Sydney Gael kullanıcı playlistidir. Brandan Duke Radio Spotify otomatik Radio’sudur; büyük DJ/seri için varsayılan resmi playlist kabul edilmedi.",
+        "Music & Songs paneli tam tracklist kanıtı olarak kullanılmadı; tracklist değerlendirmesi YouTube açıklamasındaki timestamp’lere dayanıyor."
+      ],
+      "native_checks_completed": 3,
+      "observed_at": "2026-11-04 11:06–11:11 TRT (önceki tam doğrulanmış primary snapshot; hedefli tekrar kontrol 11:18–11:29 TRT)",
+      "published_date": "2026-10-15",
+      "queries_checked": [
+        "BRANDAN DUKE PLAYGRND",
+        "PLAYGRND hip hop",
+        "Brandan Duke mix"
+      ],
+      "reason": "Aday eleme eşiğini geçiyor: exact title/date/views/creator primary fetch ile doğrulanıyor, açıklamada kapsamlı zaman damgalı tracklist bulunuyor ve Brandan Duke adı ile PLAYGRND SERIES markası belirgin. Native üç dar Spotify sorgusunda exact-set uyarlamasını taşıyan PARTY ANTHEMS playlistinin zaten 78 şarkı/5 saatlik kullanıcı kopyası bulunması rekabeti yüksek yapıyor, fakat bu aynı zamanda Spotify’da aranabilir bir içerik talebi olduğunu gösteriyor. Creator’ın kendi resmi Spotify playlisti bulunamadı; Spotify Radio resmi creator listesi değildir. Native sonuçlarda görünen farklı video başlıklı Brandan Duke playlisti (Only Raw Records) ayrı bir YouTube setine ait olduğu için doğrudan rakip sayılmadı. İsim, arama niyetini koruyacak şekilde DJ + seri + ay + genre bileşenlerini taşımalı; yeni hayali seri/konsept uydurulmamalı.",
+      "recommended_name": "Brandan Duke | PLAYGRND Series | October 2026 Hip-Hop, R&B & Dancehall",
+      "rivals": [
+        {
+          "name": "PARTY ANTHEMS : BRANDAN DUKE PLYGRND",
+          "observation": "Native Spotify Playlist sonucu ve doğrudan playlist sayfası: Sydney Gael tarafından oluşturulmuş public playlist. Açıklaması, PLAYGRND SERIES Brandan Duke setinin 15 Ekim 2026 YouTube sırasını izlediğini söylüyor; 78 şarkı ve yaklaşık 5 saat. Aday fikrin en güçlü mevcut Spotify rakibidir; creator-resmi playlist değildir.",
+          "relevance": "doğrudan",
+          "url": "https://open.spotify.com/playlist/1ZBP4z9jOa029HNciYwKKo"
+        },
+        {
+          "name": "PLAYGRND SERIES",
+          "observation": "Native BRANDAN DUKE PLAYGRND ve PLAYGRND HIP HOP sonuçlarında @vyrtxn sahibiyle görünen genel PLAYGRND SERIES playlisti. Adayın exact seti olduğuna dair kanıt yok; aynı seri/genre niyeti nedeniyle semantik rekabet olarak tutuldu, creator resmi kataloğu sayılmadı.",
+          "relevance": "semantik",
+          "url": "https://open.spotify.com/playlist/7MyYixJC9ErD9biDRRq8r0"
+        },
+        {
+          "name": "PlayGrnd Series Oldskool R&B Hip-Hop",
+          "observation": "Native PLAYGRND HIP HOP Playlist sonucunda Mare sahibiyle görünen genel oldskool R&B/Hip-Hop playlisti. Exact Brandan Duke seti değil; tür ve seri arama niyeti bakımından zayıf/semantik rakip.",
+          "relevance": "semantik",
+          "url": "https://open.spotify.com/playlist/1aeklsBnmLiMblkVRtNatj"
+        },
+        {
+          "name": "Brandan Duke Radio",
+          "observation": "Native Spotify sayfası bunu Spotify sahibiyle 50 şarkı ve yaklaşık 2 saat 15 dakikalık Radio playlisti olarak gösteriyor. Brandan Duke creator’ının resmi playlisti değildir; algoritmik Spotify Radio olduğu için creator resmi katalog veya exact-set direct rakip olarak sayılmadı.",
+          "relevance": "dolaylı; doğrudan rakip sayılmadı",
+          "url": "https://open.spotify.com/playlist/37i9dQZF1E4zI77Xm5Di0a"
+        }
+      ],
+      "sources": [
+        {
+          "supports": "Primary YouTube title, PLAYGRND SERIES creator, exact 219,599 views, 15 Ekim 2026 yayın tarihi ve açıklamadaki zaman damgalı tracklist.",
+          "url": "https://www.youtube.com/watch?v=SkGpb7CnjwQ"
+        },
+        {
+          "supports": "PLAYGRND SERIES creator/kanal kimliği.",
+          "url": "https://www.youtube.com/@PLAYGRNDSERIES"
+        },
+        {
+          "supports": "Native Spotify Playlist filtresi: PARTY ANTHEMS, farklı Brandan Duke seti playlisti ve PLAYGRND SERIES kartları.",
+          "url": "https://open.spotify.com/search/BRANDAN%20DUKE%20PLAYGRND/playlists"
+        },
+        {
+          "supports": "Native Spotify Playlist filtresi: PlayGrnd Series Oldskool R&B Hip-Hop, Baby Vaye ve diğer semantik PLAYGRND kartları.",
+          "url": "https://open.spotify.com/search/PLAYGRND%20HIP%20HOP/playlists"
+        },
+        {
+          "supports": "Native Spotify Playlist filtresi: PARTY ANTHEMS ve genel/algorithmic mix sonuçları.",
+          "url": "https://open.spotify.com/search/Brandan%20Duke%20mix/playlists"
+        },
+        {
+          "supports": "Exact-set Spotify playlistinin native başlığı, Sydney Gael sahibi, Brandan Duke/15 Ekim 2026 açıklaması, 78 şarkı ve yaklaşık 5 saatlik kapsamı.",
+          "url": "https://open.spotify.com/playlist/1ZBP4z9jOa029HNciYwKKo"
+        },
+        {
+          "supports": "Brandan Duke Radio’nun Spotify tarafından oluşturulan Radio playlisti olduğunu ve creator-resmi playlist olmadığını gösterir.",
+          "url": "https://open.spotify.com/playlist/37i9dQZF1E4zI77Xm5Di0a"
+        },
+        {
+          "supports": "Farklı Brandan Duke YouTube setinin Only Raw Records playlisti; farklı video olduğu için direct rival kapsamından çıkarıldı.",
+          "url": "https://open.spotify.com/playlist/3mPpXaJES9UIrARvqPcS3X"
+        }
+      ],
+      "tracklist_note": "YouTube açıklamasında Music & Songs panelinden bağımsız, açık ve zaman damgalı TRACK LIST var: 0:00’dan 57:47’ye kadar onlarca parça; Drake, Lil Wayne, Rihanna, Sean Paul, Dancehall/Soca ve DJ editleri ayrıştırılmış. Bu nedenle açıklama tabanlı tracklist kanıtı güçlüdür. Music & Songs paneli tam tracklist kanıtı olarak kullanılmadı; 57:47 son görülen chapter’dır, toplam video süresi değildir.",
+      "verdict": "ele",
+      "video_title": "HIP-HOP, R&B, DANCEHALL (DRAKE, LIL WAYNE, RIHANNA, SEAN PAUL) | PLAYGRND SERIES | BRANDAN DUKE",
+      "video_url": "https://www.youtube.com/watch?v=SkGpb7CnjwQ",
+      "views_observed": "219,599 (primary YouTube fetch ve önceki tam doğrulanmış 4 Kasım 2026 11:06–11:11 TRT snapshotı); bu kontrolde browser UI yalnız yuvarlatılmış 254K gösterdi",
+      "native_queries_attempted": 3,
+      "decision_note": "Doğrudan aynı set playlisti mevcut; düşük rekabet odaklı pilot tercihi gereği öneriden çıkarıldı. Rakibin takipçi gücü ölçülmedi."
+    }
+  ],
+  "failures": [],
+  "summary": {
+    "main_candidates": 3,
+    "top_names": [
+      "TONI BA | Techno DJ Set | SECTION. | October 2026",
+      "DJ Luane — Tech & Bass House | October 2026",
+      "Brandan Duke | PLAYGRND Series | October 2026 Hip-Hop, R&B & Dancehall"
+    ],
+    "decision": "Üç aday öncelikli son-kontrol incelemesine taşındı. TONI BA ve DJ Luane için dar native scope açıklandı ancak tam katalog/Spotify talebi doğrulanmadı; Brandan Duke için aynı seti izleyen kullanıcı playlisti nedeniyle yüksek doğrudan rekabet kaydedildi. Hiçbiri doğrulanmış düşük rekabetli goldmine veya garanti değildir.",
+    "trip_hop_downtempo": "Güçlü, gerçek DJ/set olarak doğrulanmış trip-hop/downtempo adayı bulunamadı.",
+    "numeric_scoring": false,
+    "playlist_creation": false
+  },
+  "stage": "targeted_followup_with_final_curator_decisions",
+  "final_decisions": [
+    {
+      "id": "JtI-kxSZs7k",
+      "decision": "öncelikli incele",
+      "spotify_check": "3 dar native playlist sorgusu tamamlandı; exact set rakibi teyit edilmedi",
+      "recommended_name": "TONI BA | Techno DJ Set | SECTION. | October 2026"
+    },
+    {
+      "id": "o2eVMxbAhrM",
+      "decision": "koşullu incele",
+      "spotify_check": "Son turda 3 sorgudan 1 sonuçlandı; önceki turdan ek sınırlı gözlemler var. Creator sorgularında erişim belirsizliği sürüyor.",
+      "recommended_name": "DJ Luane — Tech & Bass House | October 2026"
+    },
+    {
+      "id": "SkGpb7CnjwQ",
+      "decision": "bu pilotta ele",
+      "spotify_check": "Aynı seti karşılayan doğrudan kullanıcı playlisti bulundu; erken boşluk fırsatı olarak önerilmiyor."
+    },
+    {
+      "id": "dgs6F8ffBJ8",
+      "decision": "izle",
+      "tracklist_check": "Music 8 songs tam tracklist değil; kısmi müzik atfı. Tam liste unknown."
+    }
+  ],
+  "data_notes": [
+    "Ham araştırma gözlemleri tarihli ve sınırlı kapsamdadır; final_decisions bu pilotun son kullanıcı önerisini belirtir.",
+    "native_checks_completed yüklenip gözlenen sorguları sayar; sadece denenmiş sorgular tamamlandı sayılmaz.",
+    "Kaynak verisinin kullanım ve saklama koşulları sonraki otomasyon geliştirmesinde uygulanmalıdır."
+  ]
+}

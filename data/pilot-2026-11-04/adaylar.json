@@ -1,0 +1,622 @@
+{
+  "report_date": "2026-11-04",
+  "scope": {
+    "source": "Yalnızca verilen pilot item sonuçları; yeniden web araştırması yapılmadı.",
+    "target": "Yeni YouTube setlerinden İngilizce kitle için playlist fırsatı önerileri; hesap, yayın veya submission işlemi yok.",
+    "date_window": "2026-10-05 through 2026-11-04",
+    "spotify_data_api_used": false,
+    "search_volume_or_stream_guarantee": false,
+    "numeric_scoring": false
+  },
+  "successful": [
+    {
+      "alternate_name": "TONI BA — Hypnotic Berlin Techno",
+      "channel": "SECTION.",
+      "competition_status": "belirsiz: Spotify native search yalnızca ilk sorguda tam sonuç verdi; exact TONI BA/SECTION. kaydı görünmedi, diğer iki sorgu boş sekme/consent duvarı nedeniyle tam doğrulanamadı. YouTube tarafında direct SECTION. rakipleri gözlendi.",
+      "confidence": "medium",
+      "date_verified": true,
+      "demand_evidence": [
+        "YouTube primary watch page 25,898 ham görüntülenme ve 549 beğeniyi gösteriyor; 17 Ekim yüklemesinden yaklaşık 18 gün sonra bu, yeni-video ilgisi için doğrudan YouTube kanıtıdır, Spotify arama hacmi değildir.",
+        "Başlık artist + format + seri + ay içeriyor; resmi açıklama TONI BA'yı Berlin'den sunuyor ve Berlin gece kulübü bağlamını belirtiyor.",
+        "Görünür dinleyici yorumları yeni keşif ve tracklist ilgisi sinyali veriyor; Setlist.ID exact video kaydını 21 identified tracks / yaklaşık 1 saat 5 dakika olarak tutuyor."
+      ],
+      "duration": "1:04:34",
+      "genre": "techno",
+      "id": "JtI-kxSZs7k",
+      "observed_at": "2026-11-04T11:11:45+03:00",
+      "opportunity_type": "set-led",
+      "own_playlist_overlap": "Kısmi olası overlap: HARD TECHNO 175BPM | Bioluminescent Deep Sea Abyss Industrial, Warsaw Dark Dub Techno Set ve Wasteland Drive — Post-Industrial Dark Techno Mix ile techno/uzun set alanı yakın. 97 public listenin tam envanteri incelenmedi; exact overlap unknown.",
+      "playlist_name": "Berlin Hypnosis: TONI BA | SECTION. October 2026",
+      "published_date": "2026-10-17",
+      "queries_checked": [
+        "TONI BA Techno",
+        "SECTION Techno DJ Set",
+        "TONI BA Berlin"
+      ],
+      "reason": "Tarih, süre ve YouTube ilgisi güçlü; ancak Spotify native exact competition kapsamı eksik ve aynı SECTION. serisinden direct YouTube rakipleri var. Bu nedenle beklet; düşük rekabet iddiası kurma.",
+      "rivals": [
+        {
+          "name": "VEL | Techno DJ Set | SECTION. | October 2026",
+          "observation": "YouTube recommendation card: 1:00:07, SECTION., 33K views, 2w ago.",
+          "relevance": "direct rival — aynı SECTION. techno set serisi",
+          "url": "https://www.youtube.com/watch?v=EdF4PxyQIRU"
+        },
+        {
+          "name": "KUSS | Techno DJ Set | SECTION. | September 2026",
+          "observation": "YouTube recommendation card: 1:01:44, SECTION., 50K views, 1mo ago.",
+          "relevance": "direct rival — aynı SECTION. serisi ve uzun-form format",
+          "url": "https://www.youtube.com/watch?v=47EMl3szczM"
+        },
+        {
+          "name": "Cinematic Techno",
+          "observation": "Spotify native TONI BA Techno aramasında görülen public playlist; Romain, exact artist/series match değil.",
+          "relevance": "semantic rival",
+          "url": "https://open.spotify.com/playlist/5c1hKxWsZO8OhsSEn8xAYE"
+        }
+      ],
+      "sources": [
+        {
+          "supports": "Primary YouTube page: title, SECTION. channel, 25,898 views, Oct 17 2026 date, 549 likes, Berlin description and listener comments.",
+          "url": "https://www.youtube.com/watch?v=JtI-kxSZs7k"
+        },
+        {
+          "supports": "Official YouTube search result: exact 1:04:34 duration.",
+          "url": "https://www.youtube.com/results?search_query=JtI-kxSZs7k"
+        },
+        {
+          "supports": "Exact third-party set record: 21 identified tracks, 1 h 5 min, Techno/SECTION. classification and published 17 Oct 2026.",
+          "url": "https://setlist.id/tracklist/youtube/JtI-kxSZs7k"
+        },
+        {
+          "supports": "Spotify native first search and two incomplete direct searches; exact competition incomplete.",
+          "url": "https://open.spotify.com/search/TONI%20BA%20Techno"
+        },
+        {
+          "supports": "Direct rival VEL.",
+          "url": "https://www.youtube.com/watch?v=EdF4PxyQIRU"
+        },
+        {
+          "supports": "Direct rival KUSS.",
+          "url": "https://www.youtube.com/watch?v=47EMl3szczM"
+        }
+      ],
+      "tracklist_status": "var",
+      "unknowns": [
+        "Spotify native exact competition incomplete.",
+        "Creator-provided official Spotify playlist not found; Setlist.ID is third-party.",
+        "YouTube views/likes are not Spotify demand.",
+        "97 public playlists were not fully inventoried."
+      ],
+      "verdict": "beklet",
+      "video_title": "TONI BA | Techno DJ Set | SECTION. | October 2026",
+      "video_url": "https://www.youtube.com/watch?v=JtI-kxSZs7k",
+      "views_observed": "25,898 views (YouTube watch page; captured 2026-11-04T11:06:51+03:00)"
+    },
+    {
+      "alternate_name": "HOMODROP Afterhours: Acid House & Breaks",
+      "channel": "SECTION.",
+      "competition_status": "Gözlenen üç Spotify native sorgusunda aynı SECTION. tam setine veya aynı adla bir set playlistine doğrudan rakip görünmedi; CHERIII artist kataloğu ve erotik/afterhours semantic rakipler var. Bu yalnızca üç sorguluk gözlemdir; rekabet yok anlamına gelmez.",
+      "confidence": "medium",
+      "date_verified": true,
+      "demand_evidence": [
+        "YouTube primary page 26 Ekim 2026 yüklemesinde 3,105 görüntülenme, 52 beğeni ve 11 yorum gösteriyor.",
+        "Creator açıklaması Cheriii'yi Lyon/Berlin ve HOMODROP bağlantısıyla tanımlıyor; set high-energy house, breaks ve acid queer dancefloor formatında.",
+        "Spotify native Cheriii araması Cheriii/CHERIII artist eşleşmeleri, Cheriii Homo Erotic araması gerçek CHERIII kataloğu gösterdi; bu keşfedilebilirlik kanıtıdır, listener/search-volume kanıtı değildir."
+      ],
+      "duration": "56:21",
+      "genre": "house",
+      "id": "dgs6F8ffBJ8",
+      "observed_at": "2026-11-04T11:07:22+03:00",
+      "opportunity_type": "set-led",
+      "own_playlist_overlap": "Bilinen altı listeden AFRO HOUSE SUNSET MIX 2026 ile yalnız geniş house/club komşuluğu var; 97 public listenin tam envanteri incelenmedi, exact overlap unknown.",
+      "playlist_name": "Cheriii: Queer Acid House & Breaks",
+      "published_date": "2026-10-26",
+      "queries_checked": [
+        "Cheriii",
+        "SECTION Cheriii",
+        "Cheriii Homo Erotic"
+      ],
+      "reason": "Tarih, süre ve gerçek set sinyali güçlü; native Spotify gözleminde aynı set görünmedi ancak tarama dar. İncele seviyesinde tutulmalı, düşük rekabet diye sunulmamalı.",
+      "rivals": [
+        {
+          "name": "Direct-set match — none observed (limited native check)",
+          "observation": "Native sonuçlarda adayın tam video başlığına veya SECTION. set playlistine bağlı sonuç görünmedi; yokluk kanıtı değildir.",
+          "relevance": "Doğrudan rakip sınıfı; kontrol kapsamı sınırlı",
+          "url": "https://open.spotify.com/search/SECTION%20Cheriii"
+        },
+        {
+          "name": "CHERIII — Homo Erotic",
+          "observation": "Spotify album, CHERIII, 2025, 1 song/5:07.",
+          "relevance": "artist-name direct-recall rakibi; aynı DJ seti değil",
+          "url": "https://open.spotify.com/album/1WH9Eo0DKEYVYD2lPSLXIh"
+        },
+        {
+          "name": "Woman - Erotic Sounds",
+          "observation": "Spotify playlist by moi moist, 65 saves.",
+          "relevance": "semantic erotic/afterhours rakibi",
+          "url": "https://open.spotify.com/playlist/6wxhHGCWNE36aOC6qT4fFG"
+        }
+      ],
+      "sources": [
+        {
+          "supports": "Primary YouTube watch page: title, channel, 56:21, 3,105 views, Oct 26 2026 date, 52 likes, 11 comments, description and Music 8 songs panel.",
+          "url": "https://www.youtube.com/watch?v=dgs6F8ffBJ8"
+        },
+        {
+          "supports": "Native Cheriii search.",
+          "url": "https://open.spotify.com/search/Cheriii"
+        },
+        {
+          "supports": "Native SECTION Cheriii search.",
+          "url": "https://open.spotify.com/search/SECTION%20Cheriii"
+        },
+        {
+          "supports": "Native Cheriii Homo Erotic search.",
+          "url": "https://open.spotify.com/search/Cheriii%20Homo%20Erotic"
+        },
+        {
+          "supports": "CHERIII direct-recall catalog.",
+          "url": "https://open.spotify.com/album/1WH9Eo0DKEYVYD2lPSLXIh"
+        },
+        {
+          "supports": "Semantic rival.",
+          "url": "https://open.spotify.com/playlist/6wxhHGCWNE36aOC6qT4fFG"
+        }
+      ],
+      "tracklist_status": "unknown",
+      "unknowns": [
+        "Spotify search volume and listener request unknown.",
+        "Music 8 songs is not confirmed creator-provided official Spotify list.",
+        "Native competition scan limited to three queries.",
+        "97 public playlists not fully inventoried."
+      ],
+      "verdict": "incele",
+      "video_title": "Cheriii | House DJ Set | SECTION. | October 2026",
+      "video_url": "https://www.youtube.com/watch?v=dgs6F8ffBJ8",
+      "views_observed": "3,105 (YouTube primary watch page; captured 2026-11-04T11:07:22+03:00)",
+      "tracklist_correction": "YouTube Music/Songs paneli kısmi atıf gösterir; tam tracklist varlığını tek başına doğrulamaz."
+    },
+    {
+      "alternate_name": "Bass House Afterdark: October 2026",
+      "channel": "DJ Luane",
+      "competition_status": "Sınırlı native Spotify gözleminde exact başlık eşleşen playlist görülmedi; iki yakın tech/bass-house ve bir daha geniş 2026 deep-house semantic rakibi görüldü. Üçüncü sorgu Loading kaldı; rekabet yok anlamına gelmez.",
+      "confidence": "medium",
+      "date_verified": true,
+      "demand_evidence": [
+        "Primary YouTube page 11,710 views, 56 likes ve 27 comments gösterdi; bu ham YouTube ilgisidir.",
+        "Başlık İngilizce ve tür + ay/yıl + DJ adı içeriyor.",
+        "1001Tracklists aynı DJ Luane 18 Oct 2026 setini 27 girişle listeliyor; Spotify resmi artist profili 15,472 monthly listeners ve 2026 Bass Detected yayınları gösteriyor."
+      ],
+      "duration": "1:00:00",
+      "genre": "tech house / bass house",
+      "id": "o2eVMxbAhrM",
+      "observed_at": "2026-11-04T11:07:09+03:00",
+      "opportunity_type": "set-led",
+      "own_playlist_overlap": "Bilinen altı listede doğrudan tech/bass-house set başlığı yok; AFRO HOUSE SUNSET MIX 2026 yalnız house komşuluğu. 97 public listenin tam envanteri incelenmedi.",
+      "playlist_name": "October 2026 Tech & Bass House Radar",
+      "published_date": "2026-10-18",
+      "queries_checked": [
+        "Best tech and bass house October 2026",
+        "DJ Luane tech house",
+        "October 2026 bass house mix"
+      ],
+      "reason": "Kesin tarih, tam saat süre, 1001Tracklists doğrulaması ve YouTube ilgisi güçlü; ancak native Spotify taraması eksik. İncele, fakat düşük rekabetli diye sunma.",
+      "rivals": [
+        {
+          "name": "Tech House B2B Bass House Set (Mixed EDM Playlist)",
+          "observation": "Spotify public playlist by Chris Gonza, 161 saves, NEW MIXES WEEKLY.",
+          "relevance": "direct format/genre rival",
+          "url": "https://open.spotify.com/playlist/5x822iCBdQ8LQmdMFW0dtH"
+        },
+        {
+          "name": "Best of Tech House, House, Bass House, Techno, Big Room, Progressive, Future Rave, and etc.",
+          "observation": "Spotify public playlist by Pat Gwozdz, 68 saves.",
+          "relevance": "broader genre-semantic rival",
+          "url": "https://open.spotify.com/playlist/2Mc35DuKUsWw5PnKO2Rpk6"
+        },
+        {
+          "name": "Best of Deep House [2026] | Melodic House & Progressive Flow | NAVTUNE",
+          "observation": "Spotify public playlist, 8,301 saves.",
+          "relevance": "year + genre semantic benchmark",
+          "url": "https://open.spotify.com/playlist/4DPGLgGRyzXEXdsL4pJhg0"
+        }
+      ],
+      "sources": [
+        {
+          "supports": "Primary YouTube page: title, channel, Oct 18 2026, 1:00:00, 11,710 views, 56 likes, 27 comments.",
+          "url": "https://www.youtube.com/watch?v=o2eVMxbAhrM"
+        },
+        {
+          "supports": "Same set, 27 tracklist entries.",
+          "url": "https://www.1001tracklists.com/tracklist/22s75wq1/dj-luane-best-tech-and-bass-house-tracks-october-2026-10-18.html"
+        },
+        {
+          "supports": "Native exact-title search.",
+          "url": "https://open.spotify.com/search/Best%20tech%20and%20bass%20house%20October%202026"
+        },
+        {
+          "supports": "Native DJ Luane search.",
+          "url": "https://open.spotify.com/search/DJ%20Luane%20tech%20house"
+        },
+        {
+          "supports": "Third native query remained Loading.",
+          "url": "https://open.spotify.com/search/October%202026%20bass%20house%20mix"
+        },
+        {
+          "supports": "Official DJ Luane Spotify profile.",
+          "url": "https://open.spotify.com/artist/5RGxTYi33Z6C62FdoWvlyU"
+        }
+      ],
+      "tracklist_status": "var",
+      "unknowns": [
+        "Third native query incomplete.",
+        "Spotify request/save for exact candidate not observed.",
+        "97 public playlists not fully inventoried.",
+        "YouTube metrics are not Spotify demand."
+      ],
+      "verdict": "incele",
+      "video_title": "Best tech and bass house October 2026 by DJ Luane",
+      "video_url": "https://www.youtube.com/watch?v=o2eVMxbAhrM",
+      "views_observed": "11,710 (YouTube primary page; captured 2026-11-04T11:07:09+03:00)"
+    },
+    {
+      "alternate_name": "The Session Mix: October 2026 — Peak-Time Melodic Techno",
+      "channel": "Dj Molteni",
+      "competition_status": "belirsiz: sınırlı native Spotify kontrolünde doğrudan eşleşme doğrulanamadı; iki sorgu kullanılabilir sonuç vermedi, bir sorgu alakasız sonuç verdi.",
+      "confidence": "medium",
+      "date_verified": true,
+      "demand_evidence": [
+        "Primary YouTube page 267 views ve 5 likes gösterdi; bu yeni-video ilgisidir, Spotify arama hacmi değildir.",
+        "Açıklama aylık The Session Mix, peak-time melodic techno, late-night drives, intense focus ve dark dancefloors bağlamını verir.",
+        "Başlık creator + seri + ay/yıl + tür bileşenlerini taşır; Spotify talebi gözlenmedi."
+      ],
+      "duration": "55:12",
+      "genre": "melodic techno / progressive house",
+      "id": "l1x0-6pfb58",
+      "observed_at": "2026-11-04T11:10:19+03:00",
+      "opportunity_type": "set-led",
+      "own_playlist_overlap": "Bilinen 6 listeyle doğrudan aynı seri/ad yok; techno-adjacent ve house komşulukları var. 97 public listenin tam envanteri incelenmedi.",
+      "playlist_name": "October Night Drive: Melodic Techno Session",
+      "published_date": "2026-10-06",
+      "queries_checked": [
+        "Dj Molteni The Session Mix October 2026",
+        "The Session Mix melodic techno October",
+        "Dj Molteni melodic techno"
+      ],
+      "reason": "Birincil YouTube metadata'sı ve 10-song Music bölümü doğrulandı; fakat Spotify native sonuçları başarısız/kısıtlı ve talep sinyali düşük. Beklet.",
+      "rivals": [
+        {
+          "name": "MELODIC TECHNO 2026 — widerberg",
+          "observation": "Spotify public playlist, 259,171 saves.",
+          "relevance": "semantic melodic-techno rival",
+          "url": "https://open.spotify.com/playlist/0aUHXLjLoyw0cfDTayFVg9"
+        },
+        {
+          "name": "Melodic Techno 2026 — unique playlists",
+          "observation": "Spotify public playlist, 80,488 saves.",
+          "relevance": "semantic melodic-techno/progressive rival",
+          "url": "https://open.spotify.com/playlist/3trwmrgLd7b5Clh3YwuILu"
+        },
+        {
+          "name": "Melodic Techno Focus — Kennedy One",
+          "observation": "Spotify public playlist, 65,110 saves.",
+          "relevance": "semantic/use-case rival",
+          "url": "https://open.spotify.com/playlist/2VlLp3kSxzfEPlRxUSgcxQ"
+        }
+      ],
+      "sources": [
+        {
+          "supports": "Primary video metadata and Music 10 songs.",
+          "url": "https://www.youtube.com/watch?v=l1x0-6pfb58"
+        },
+        {
+          "supports": "Official series playlist.",
+          "url": "https://www.youtube.com/playlist?list=PL78LCSGK6hP0uq-Np8tIEor4QW-wk85yN"
+        }
+      ],
+      "tracklist_status": "unknown",
+      "unknowns": [
+        "Spotify exact/direct competition not verified.",
+        "Spotify request/save unknown.",
+        "97 public playlists not fully inventoried."
+      ],
+      "verdict": "yetersiz kanıt",
+      "video_title": "Dj Molteni - The Session Mix - October 2026 [Melodic Techno]",
+      "video_url": "https://www.youtube.com/watch?v=l1x0-6pfb58",
+      "views_observed": "267 views (primary YouTube page; captured 2026-11-04T11:10:19+03:00)",
+      "tracklist_correction": "YouTube Music/Songs paneli kısmi atıf gösterir; tam tracklist varlığını tek başına doğrulamaz."
+    },
+    {
+      "alternate_name": "Afrohouse & R&B Flow — Clean Mixes",
+      "channel": "Jay Bling",
+      "competition_status": "belirsiz: Spotify native search sayfası boş kaldı ve sonuç DOM'u üretmedi; direct-rival kapsamı kontrol edilemedi.",
+      "confidence": "low",
+      "date_verified": true,
+      "demand_evidence": [
+        "Primary YouTube page 4,561 views ve 79 likes gösterdi; bu YouTube ilgisidir.",
+        "Açıklama clean Afro House + smooth R&B, positive vibes/storytelling ve seamless transitions sunuyor.",
+        "İki semantic Spotify sayfasında 2,430 ve 3,343 saves görüldü; bunlar adayın Spotify talebi değildir."
+      ],
+      "duration": "unknown",
+      "genre": "Afrohouse / R&B",
+      "id": "42Z5taLxYiw",
+      "observed_at": "2026-11-04T11:07:05+03:00",
+      "opportunity_type": "set-led",
+      "own_playlist_overlap": "AFRO HOUSE SUNSET MIX 2026 ile güçlü tür/format overlap; ROOFTOP LOUNGE-Cool Music ile geniş lounge overlap olabilir. 97 public listenin tam envanteri incelenmedi.",
+      "playlist_name": "Clean Afrohouse x R&B: Positive Vibes",
+      "published_date": "2026-10-23",
+      "queries_checked": [
+        "DJ JAY BLING CLEAN MIX AFROHOUSE 2026",
+        "Jay Bling Afrohouse R&B Spotify playlist",
+        "Afro House R&B DJ mix Spotify playlist"
+      ],
+      "reason": "Süre 20 dakikadan uzun doğrulanamadı; native Spotify search boş kaldı ve tracklist görünür değil. Beklet.",
+      "rivals": [
+        {
+          "name": "Afro House Party 2026",
+          "observation": "Spotify semantic playlist, 2,430 saves.",
+          "relevance": "semantic Afrohouse rival",
+          "url": "https://open.spotify.com/playlist/3x8ibT0lnV2OmTDUEMcisj"
+        },
+        {
+          "name": "Afro House",
+          "observation": "Spotify semantic playlist, 3,343 saves.",
+          "relevance": "semantic Afrohouse/Afro-Tech rival",
+          "url": "https://open.spotify.com/playlist/73DrYWvQn2PPR6bSMSa7wS"
+        }
+      ],
+      "sources": [
+        {
+          "supports": "Primary candidate page.",
+          "url": "https://www.youtube.com/watch?v=42Z5taLxYiw"
+        },
+        {
+          "supports": "Native exact-title search remained blank.",
+          "url": "https://open.spotify.com/search/DJ%20JAY%20BLING%20CLEAN%20MIX%20AFROHOUSE%202026%20R%26B"
+        }
+      ],
+      "tracklist_status": "yok",
+      "unknowns": [
+        "Total duration unknown; 20+ minutes unverified.",
+        "Native search result set unknown.",
+        "No visible tracklist or listener request.",
+        "97 public playlists not fully inventoried."
+      ],
+      "verdict": "beklet",
+      "video_title": "DJ JAY BLING CLEAN MIX AFROHOUSE 2026| R&B",
+      "video_url": "https://www.youtube.com/watch?v=42Z5taLxYiw",
+      "views_observed": "4,561 views, 79 likes (captured 2026-11-04T11:07:05+03:00)"
+    },
+    {
+      "alternate_name": "Jimi Falconer — 23 Oct 2026 at Plethora Muzik",
+      "channel": "Hard™",
+      "competition_status": "belirsiz: Spotify native search about:blank ile engellendi; exact set match doğrulanmadı, yalnız semantic rakipler görüldü.",
+      "confidence": "low",
+      "date_verified": true,
+      "demand_evidence": [
+        "Primary YouTube page 48 views gösterdi; bu yalnız recency/availability evidence'dir.",
+        "Başlık exact event date ve Plethora Muzik hook'ı verir; görünür numbered tracklist var.",
+        "0 comments; semantic Spotify pages broad melodic-techno interest gösteriyor, exact set talebi değil."
+      ],
+      "duration": "unknown",
+      "genre": "melodic techno",
+      "id": "U2moQYha1Xo",
+      "observed_at": "2026-11-04T11:07:55+03:00",
+      "opportunity_type": "set-led",
+      "own_playlist_overlap": "HARD TECHNO 175BPM, Warsaw Dark Dub Techno Set ve Wasteland Drive ile techno-adjacent komşuluk; 97 public listenin tam envanteri incelenmedi.",
+      "playlist_name": "Plethora Muzik Afterhours — Jimi Falconer (Melodic Techno)",
+      "published_date": "2026-10-23",
+      "queries_checked": [
+        "Jimi Falconer Plethora Muzik Spotify",
+        "Jimi Falconer melodic techno mix Spotify",
+        "Plethora Muzik melodic techno set Spotify"
+      ],
+      "reason": "Süre doğrulanamadı, 48 görüntülenme düşük ve native Spotify araması engellendi. Beklet.",
+      "rivals": [
+        {
+          "name": "MELODIC TECHNO 2026",
+          "observation": "Spotify semantic playlist, 259,171 saves.",
+          "relevance": "semantic melodic-techno rival",
+          "url": "https://open.spotify.com/playlist/0aUHXLjLoyw0cfDTayFVg9"
+        },
+        {
+          "name": "Melodic House & Techno Mix 2027",
+          "observation": "Spotify semantic playlist, 10,491 saves.",
+          "relevance": "semantic adjacent rival",
+          "url": "https://open.spotify.com/playlist/6vcnm2ksrLpEGKMk9Kzuyp"
+        }
+      ],
+      "sources": [
+        {
+          "supports": "Primary video page.",
+          "url": "https://www.youtube.com/watch?v=U2moQYha1Xo"
+        },
+        {
+          "supports": "Native route about:blank limitation.",
+          "url": "https://open.spotify.com/search/Jimi%20Falconer%20Plethora%20Muzik"
+        }
+      ],
+      "tracklist_status": "var",
+      "unknowns": [
+        "Duration not independently read; supplied 1:00:00 remained unverified.",
+        "Spotify native result set unavailable.",
+        "No creator-provided official Spotify list found.",
+        "97 public playlists not fully inventoried."
+      ],
+      "verdict": "beklet",
+      "video_title": "Jimi Falconer - 23-Oct-2026 Plethora Muzik",
+      "video_url": "https://www.youtube.com/watch?v=U2moQYha1Xo",
+      "views_observed": "48 (primary YouTube page; captured 2026-11-04T11:07:55+03:00)"
+    },
+    {
+      "alternate_name": "October 2026 Progressive Trance Live Mixes",
+      "channel": "Aphelion Music",
+      "competition_status": "direct_same_set gözlenmedi; creator/official Spotify listesi üç dar native sorguda gözlenmedi; semantic trance/progressive rakipler görüldü.",
+      "confidence": "medium",
+      "date_verified": false,
+      "demand_evidence": [
+        "Primary page 262 views, 11 likes ve 7 comments gösterdi.",
+        "Açıklama aylık Off-Piste Trax radyo şovu ve trance/progressive formatını verir.",
+        "Spotify native sorguları general trance/EDM sonuçları verdi; listener request gözlenmedi."
+      ],
+      "duration": "1:06:29",
+      "genre": "trance / progressive",
+      "id": "Ms7Om_mPo3o",
+      "observed_at": "2026-11-04T11:06:29+03:00",
+      "opportunity_type": "set-led",
+      "own_playlist_overlap": "Bilinen listelerde doğrudan overlap görünmüyor; profilin 97 listesi tam incelenmedi.",
+      "playlist_name": "Off-Piste Trance & Progressive — October 2026",
+      "published_date": "unknown (page only showed approximately 2 weeks ago)",
+      "queries_checked": [
+        "Tohrchu Off-Piste Trax Episode 10",
+        "Aphelion Music Tohrchu Off-Piste Trax",
+        "October 2026 trance progressive live DJ mix"
+      ],
+      "reason": "Kesin yayın tarihi doğrulanmadı ve trance/progressive kullanıcı hedef türlerinin dışında. Bu nedenle reddet; native aramada direct match görülmemesi olumlu rekabet kanıtı değildir.",
+      "rivals": [
+        {
+          "name": "Trance Sound Check",
+          "observation": "Spotify public playlist, 310 saves.",
+          "relevance": "semantic trance rival",
+          "url": "https://open.spotify.com/playlist/65m9nxC9Q4WtbY6hSaYTRP"
+        },
+        {
+          "name": "Psycho Trance",
+          "observation": "Spotify public playlist, 33,307 saves.",
+          "relevance": "semantic trance rival",
+          "url": "https://open.spotify.com/playlist/2YxMkm7yfg250iLuZcdZgW"
+        }
+      ],
+      "sources": [
+        {
+          "supports": "Primary YouTube page and Off-Piste Trax context.",
+          "url": "https://www.youtube.com/watch?v=Ms7Om_mPo3o"
+        },
+        {
+          "supports": "Native query 1.",
+          "url": "https://open.spotify.com/search/Tohrchu%20Off-Piste%20Trax%20Episode%2010"
+        },
+        {
+          "supports": "Native query 2.",
+          "url": "https://open.spotify.com/search/Aphelion%20Music%20Tohrchu%20Off-Piste%20Trax"
+        },
+        {
+          "supports": "Native query 3.",
+          "url": "https://open.spotify.com/search/October%202026%20trance%20progressive%20live%20DJ%20mix"
+        }
+      ],
+      "tracklist_status": "unknown",
+      "unknowns": [
+        "Exact publish date unknown.",
+        "Comprehensive tracklist/Spotify link not verified.",
+        "Native scan limited.",
+        "97 public playlists not fully inventoried."
+      ],
+      "verdict": "reddet",
+      "video_title": "Tohrchu pres. Off-Piste Trax - Episode 10 - October 2026 (1 Hour Trance & Progressive Live DJ Mix)",
+      "video_url": "https://www.youtube.com/watch?v=Ms7Om_mPo3o",
+      "views_observed": "262 views (captured 2026-11-04T11:06:29+03:00)"
+    },
+    {
+      "alternate_name": "Hip-Hop & Trap Club Sets",
+      "channel": "jacksy and Meltdown",
+      "competition_status": "Düşük direct competition gözlendi fakat üçüncü native sorgu blank/about:blank oldu; bu dar kontrol kapsamı dışında rekabet unknown.",
+      "confidence": "medium",
+      "date_verified": true,
+      "demand_evidence": [
+        "Official @jacksy_music channel list 724 views gösterdi.",
+        "Original title HIPHOP/TRAP, Meltdown ve Jacksy ifadelerini içeriyor; süre 1:15:03.",
+        "14 Ekim 2026 creator Instagram paylaşımı hiphop/trap hits, transitions ve full-set YouTube yönlendirmesi veriyor."
+      ],
+      "duration": "1:15:03",
+      "genre": "hip-hop / trap",
+      "id": "a8_CMGrHKoE",
+      "observed_at": "2026-11-04T08:13:47Z",
+      "opportunity_type": "set-led",
+      "own_playlist_overlap": "Verilen 6 listede doğrudan hip-hop/trap seti yok; AFRO HOUSE SUNSET MIX 2026 yalnız genre-adjacent. 97 public playlist tam incelenmedi.",
+      "playlist_name": "Meltdown Afterhours: Hip-Hop & Trap",
+      "published_date": "2026-10-14T16:00:03Z",
+      "queries_checked": [
+        "HIPHOP/TRAP DJ SET I Meltdown I Jacksy",
+        "JACKSY Meltdown",
+        "Meltdown Slovenia DJ set"
+      ],
+      "reason": "Tarih/süre ve YouTube kanal sinyali iyi; ancak tracklist unknown, Spotify native tarama kısmi ve listener request yok. Bu nedenle incele, düşük rekabet garantisi verme.",
+      "rivals": [
+        {
+          "name": "HIP-HOP PARTY I MELTDOWN (CHRISTMAS EDITION) I JACKSY",
+          "observation": "YouTube, 1:23:43, 6 Jan 2026, 1.4K views.",
+          "relevance": "direct series/venue rival",
+          "url": "https://www.youtube.com/watch?v=9rJ72Q7Dm-A"
+        },
+        {
+          "name": "PLAYGRND SERIES",
+          "observation": "YouTube, 15 Oct 2026, 219,599 views.",
+          "relevance": "semantic hip-hop/R&B/dancehall rival",
+          "url": "https://www.youtube.com/watch?v=SkGpb7CnjwQ"
+        },
+        {
+          "name": "New Music Hip Hop Pregame Mix",
+          "observation": "YouTube title indicates Oct 26 and 1:00:01 format.",
+          "relevance": "semantic date-tagged hip-hop mix",
+          "url": "https://www.youtube.com/watch?v=CjCRhyaqwI0"
+        }
+      ],
+      "sources": [
+        {
+          "supports": "YouTube oEmbed.",
+          "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Da8_CMGrHKoE&format=json"
+        },
+        {
+          "supports": "Official channel list and 724 views.",
+          "url": "https://www.youtube.com/@jacksy_music"
+        },
+        {
+          "supports": "Official RSS exact published timestamp.",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcrOpAw4NRYnor9nBtyU0UA"
+        },
+        {
+          "supports": "Creator Instagram context.",
+          "url": "https://www.instagram.com/p/Dee5iyjDiyx/"
+        },
+        {
+          "supports": "Native exact-title search.",
+          "url": "https://open.spotify.com/search/HIPHOP%2FTRAP%20DJ%20SET%20I%20Meltdown%20I%20Jacksy"
+        },
+        {
+          "supports": "Native artist/venue search.",
+          "url": "https://open.spotify.com/search/JACKSY%20Meltdown"
+        }
+      ],
+      "tracklist_status": "unknown",
+      "unknowns": [
+        "Watch page did not expose views; 724 is official channel list value.",
+        "Watch page/channel duration differs by one second.",
+        "Tracklist not independently verified.",
+        "Third native query blank/about:blank.",
+        "97 public playlists not fully inventoried."
+      ],
+      "verdict": "incele",
+      "video_title": "HIPHOP/TRAP DJ SET I Meltdown I Jacksy",
+      "video_url": "https://www.youtube.com/watch?v=a8_CMGrHKoE",
+      "views_observed": "724 (official @jacksy_music channel list; captured 2026-11-04T08:13:47Z)"
+    }
+  ],
+  "coverage_notes": [
+    "Keşif search ile yapıldı; adaylar doğrudan YouTube fetch/browser sayfalarıyla kontrol edildi. Kesin gün yalnızca sayfanın açıkça verdiği yerde yazıldı; göreli tarihler unknown bırakıldı.",
+    "5 Ekim–4 Kasım 2026 penceresinde trip-hop/downtempo için güvenle gerçek DJ/set olarak doğrulanabilen güçlü aday bulunamadı; 24/7, ambient ve music-intelligence içerikleri dışarıda bırakıldı.",
+    "Native Spotify search doğrulanamayan rekabet hiçbir yerde düşük rekabet olarak yorumlanmamalıdır.",
+    "Bilinen altı playlist ile overlap karşılaştırması yapıldı; 97 public playlistin tam envanteri incelenmedi.",
+    "Bu dosya ilk turu gösterir; son kararlar son_kontrol.json ve PILOT_ONERILERI.md içindedir."
+  ],
+  "failures": [],
+  "summary": {
+    "strong_review_candidates": 3,
+    "watch_candidates": 4,
+    "rejected_candidates": 1,
+    "fully_verified_low_competition_candidates": 0,
+    "message": "Henüz doğrulanmış düşük rekabetli aday yok; üç aday yalnızca kontrollü inceleme için öne çıkarıldı."
+  },
+  "stage": "initial_pass_superseded_by_targeted_followup",
+  "followup_file": "son_kontrol.json"
+}
