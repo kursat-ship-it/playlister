@@ -1,19 +1,23 @@
 # Playlister
 
-Yeni yükselen YouTube DJ/set/lounge videolarını erken keşfetmek, Spotify’da aynı seti arayan dinleyiciler için henüz karşılanmamış ihtiyacı değerlendirmek ve doğru parça listeleri hazırlamak için küratör yardımcısı.
+Yeni YouTube set/mix videolarından, İngilizce kitleye yönelik talep işareti bulunan ve Spotify’da güçlü karşılığı görülmeyen playlist fikirleri bulmak için küratör keşif radarı.
 
 ## Mevcut durum
 
-Proje planlama aşamasında. Henüz uygulama, çalışan tarama otomasyonu veya Spotify hesap entegrasyonu yok.
+Planlama aşamasında. Henüz çalışan uygulama, periyodik tarama veya Spotify hesap entegrasyonu yok. Çalışma Manus’ın kendi bulut/sandbox ortamında yürütülür; kullanıcının masaüstü cihazı gerekmez.
 
-[Proje planı v0.1](docs/PROJE_PLANI.md), aday seçimini, Spotify rekabet kontrolünü, parça eşleştirmeyi, platform kuralları ve API erişim sınırlarını, pilot deneyi ve geliştirme sırasını anlatır.
+[Proje planı v0.2](docs/PROJE_PLANI.md), kullanıcı tarafından netleştirilen kapsamı, mevcut playlist gözlemlerini, talep/rekabet değerlendirmesini ve geliştirme sırasını anlatır.
 
-İlk sürüm önerisi tek küratöre yönelik, insan incelemeli keşif ve kullanıcı onaylı liste hazırlamadır. Otomatik yayın ve türetilmiş büyüme skorları, gerekli erişim ve kullanım uygunluğu doğrulanmadan açılmayacak. Spotify arama sırası, takipçi, stream veya gelir garantisi verilmez.
+[MVP kapsamı ve kabul kriterleri](docs/MVP_KAPSAMI.md), ilk sürümün test edilebilir gereksinimlerini tanımlar.
 
-## Önce netleştirilecekler
+## İlk sürüm
 
-Başarılı geçmiş playlist/set örnekleri, hedef müzik türleri ve pazar, mevcut submission platformları ve ödeme modeli, ilk sürümün kapsamı, haftalık kapasite ve bütçe.
+Başlangıç türleri triphop, downtempo, techno, house, R&B, trap ve yakın türler. Hedef İngilizce kitle; kullanıcı haftada yaklaşık 5 iyi aday seçebilir. Daha az kaliteli aday varsa sırf bu hedefi doldurmak için zayıf öneri verilmez.
+
+Radar, kaynak video, tarihli ham gözlem, gerçekçi İngilizce sorgular, talep gerekçesi, kontrol edilen rakipler, önerilen playlist adı ve belirsizlikleri birlikte sunar. İlk aşamada tek birleşik büyüme skoru yerine insan incelemesi ve gerekçeli karar kullanılır.
+
+Otomatik playlist oluşturma/güncelleme, tam parça eşleştirme, submission yönetimi ve ödemeler kapsam dışındadır. Kullanıcı müzik ve yayın kararını kendisi verir. Spotify arama sırası, takipçi, stream veya gelir garantisi verilmez.
 
 ## Güvenlik ve veri sınırları
 
-API anahtarları, OAuth tokenları ve ham hesap verileri repoya konulmaz. YouTube ve Spotify politikalarına uygun erişim, kaynak ayrımı, veri silme/yenileme ve kullanıcı onayı geliştirme ön koşullarıdır.
+API anahtarları ve tokenlar repoya konulmaz; Spotify yazma scope’ları istenmez. Desteklenen erişim, kaynak ayrımı, veri silme/yenileme ve gerekli politika uygunluğu geliştirme ön koşullarıdır. Sandbox’ta dosya bulunması 24/7 çalışan sistem kurulmuş olduğu anlamına gelmez.

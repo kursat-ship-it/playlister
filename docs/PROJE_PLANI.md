@@ -1,178 +1,148 @@
-# Playlister — Proje planı v0.1
+# Playlister — Keşif radarı planı v0.2
 
 4 Kasım 2026 · Hazırlayan: Manus AI
 
-Playlister’ın ilk hedefi, yeni yüklenmiş YouTube setleri arasından **Spotify’da karşılığı aranabilecek, henüz güçlü rakip listeler oluşmamış ve doğru parça listesi hazırlanabilir adayları erken bulmak** olmalı. İlk sürüm, kendi kendine yüzlerce playlist açan bir bot değil; araştırma süresini azaltan ve son kararı küratöre bırakan bir keşif aracı olarak tasarlanmalı.
+Playlister’ın ilk sürümü, yeni YouTube set/mix videolarından **talep işareti bulunan, Spotify’da ihtiyacı iyi karşılanmayan ve kullanıcının playlist oluşturmasına değecek fikirleri** bulacak. Sistem öneri verir; playlisti kullanıcı kendi hesabında oluşturur. Hedef haftada yaklaşık 5 iyi seçimdir, kaliteden bağımsız 5 liste üretmek değildir.
 
-Bu belge başlangıç planıdır. Müzik türleri, hedef pazar, başarılı geçmiş örnekler, submission platformları ve bütçe henüz bilinmiyor. Aşağıdaki tarih pencereleri ve çalışma sıklıkları test edilecek önerilerdir; kullanıcının kesin tercihleri değildir. Bu görevde uygulama geliştirilmedi, tarama otomasyonu açılmadı ve Spotify hesabında işlem yapılmadı.
+## 1. Kesinleşen kapsam
 
-## 1. Fırsatı nasıl tanımlıyoruz?
+Başlangıç türleri triphop, downtempo, techno, house, R&B, trap ve yakın türlerdir. Playlist isimleri ve hedef aramalar İngilizce olacak. “İngilizce kitle”, tek bir ülkede herkese aynı Spotify sonuçlarının gösterildiği anlamına gelmez; değerlendirmelerde arama bağlamı açık tutulacak.
 
-Yeni bir videonun az rakibi olması tek başına yeterli değildir. Az rekabet, hiç kimsenin o ismi aramamasından da kaynaklanabilir. Çok izlenen bir video da otomatik olarak iyi aday değildir: dinleyiciler seti YouTube’da arka planda dinliyor, Spotify’a geçmek istemiyor olabilir.
+İlk sürüm yalnızca keşif, aday incelemesi ve gerekçeli öneri sunacak. Otomatik playlist oluşturma/güncelleme, tam parça eşleştirme modülü, artist submission yönetimi, ödeme ve müzik dinleme kararı kapsam dışında. Kullanıcı submission tarafını kendisi yönetiyor; bu alanda ek araştırma veya entegrasyon yapılmayacak.
 
-İyi adayda dört ayrı koşul arıyoruz:
+Kullanıcının Spotify Premium hesabı var. Masaüstü cihazı yok; araştırma ve geliştirme Manus’ın bulut/sandbox ortamında yapılacak. Bu aşamada Spotify yazma yetkisi, yerel tarayıcı veya cihaz bağlantısı gerekmiyor. İleride periyodik çalışacak ürünün host/scheduler’ı ayrıca seçilecek; sandbox’ta dosya bulunması 24/7 çalışan sistem kurulduğu anlamına gelmez.
 
-- **Erken talep işareti:** Video yeni ve ilk gözlemlerinde ilgi görüyor; kanalın mevcut kitlesi veya setin kendisi bu ilgiyi açıklıyor.
-- **Aranabilir kimlik:** DJ, seri adı, mekân veya ayırt edici başlık dinleyicinin Spotify’da hatırlayıp yazabileceği kadar belirgin.
-- **Karşılanmamış arama ihtiyacı:** Aynı seti açıkça karşılayan güçlü bir playlist henüz görünmüyor.
-- **Üretilebilirlik:** Parçaların önemli kısmı güvenilir biçimde tanımlanabiliyor ve doğru sürümleri Spotify’da bulunuyor.
+## 2. Mevcut listelerden ne öğrendik?
 
-Bunlar ayrı değerlendirme boyutlarıdır; ilk sürümde tek bir “viral olma puanı”na dönüştürülmeyecek. Gelecekteki izlenme, Spotify arama sırası, takipçi veya gelir garantisi veremeyiz.
+Başarılı örnek **ROOFTOP LOUNGE - Cool Music**. Herkese açık sayfa 4 Kasım 2026 incelemesinde **15.809 saves**, **87 şarkı** ve yaklaşık **5 saat 30 dakika** gösterdi. Açıklama Deep House, Organic House ve Afro House’ı; rooftop bars, sunset lounges ve day-to-night gibi kullanım bağlamlarını birlikte taşıyor. Sayfa listede düzenli güncelleme yapıldığını belirtiyor. “Saves”, sayfanın gösterdiği etikettir; stream veya aktif dinleyici sayısı değildir. [1]
 
-Örneğin yeni bir “DJ adı — Rooftop Lounge — şehir” seti, yalnızca “Chill Music” başlıklı bir videodan daha ayırt edici olabilir. Fakat DJ’in zaten kendi güçlü Spotify playlisti varsa erken davranmak tek başına avantaj yaratmayabilir. Bu bir değerlendirme örneğidir, araştırılmış gerçek aday değildir.
+Kullanıcı bu büyümenin yıllar içinde gerçekleştiğini belirtti. `cool music` veya `lounge playlist` aramalarında ilk 5’te olabileceğini düşünüyor; bu sıralama tarafımızdan doğrulanmadı. İlk kaynak YouTube videosu ve playlistin oluşturulduğu tarih bilinmiyor. Bu nedenle “şu sürede şu dönüşümle büyüdü” veya “başarıyı bu anahtar kelime sağladı” diyemeyiz.
 
-## 2. YouTube adaylarını nasıl bulacağız?
+Önemli hipotez: Başlık hem belirgin bir atmosferi — rooftop lounge — hem daha genel bir dinleme niyetini — cool music — karşılıyor. Başarı yalnızca bir video ismini erken kullanmaktan değil, uzun ömürlü bir dinleme ihtiyacını karşılamaktan da gelmiş olabilir. Bu bir çalışma hipotezidir, nedensellik kanıtı değildir.
 
-### İki keşif kanalı
+Profilin herkese açık önizlemesinde **97 public playlist** ve **1.934 profil takipçisi** görüldü. Görünür örnekler arasında “HARD TECHNO 175 BPM | Bioluminescent Deep Sea Abyss Industrial”, “Chill Evening Yoga + Meditation | Wind Down Relaxing Stretch”, “Warsaw Dark Dub Techno Set”, “Wasteland Drive — Post-Industrial Dark Techno Mix” ve “AFRO HOUSE SUNSET MIX 2026” bulunuyor. Bunlar tür + mekân/atmosfer veya kullanım amacıyla adlandırma yaklaşımını gösteriyor. [2]
 
-İlk kanal, daha önce işe yarayan DJ’ler ve set serilerinden oluşturacağımız izleme listesidir. Belirli kanalların son yüklemelerinde YouTube Data API’nin kanal `uploads` playlisti kullanılabilir. Resmi dokümana göre arama indeksinde gecikme ve eksik sonuç olabildiği için yalnızca `search.list` kullanmak son yüklemeleri kaçırabilir. [1] [2]
+İnceleme, profil önizlemesindeki başlıklar ve başarılı listeyle sınırlıdır; 97 listenin tamamı tek tek analiz edilmedi. Diğer listelerin yaşları ve kaynak videoları bilinmediğinden düşük görünen sayaçları “başarısız” veya tür farkını performans nedeni saymıyoruz. Yeni önerilerde kullanıcının mevcut listeleriyle aynı ihtiyaca tekrar hizmet edip etmediği kontrol edilecek.
 
-İkinci kanal, yeni DJ ve serileri bulmak için dar tarih pencereli aramadır. Tür, mekân ve set biçimini birleştiren sorgular denenir: örneğin `organic house rooftop set`, `afro house sunset mix` veya `lounge live session`. Bunlar başlangıç örnekleri; gerçek sorgular geçmiş başarılı listeler ve seçilen türlerden türetilecek. API, `publishedAfter`, `publishedBefore`, `order=date`, `order=viewCount`, `type=video` ve süre filtrelerini destekliyor. `videoDuration=long`, 20 dakikadan uzun videoları seçiyor. [1]
+## 3. İki ayrı fırsat arayacağız
 
-### Başlangıç filtreleri
+**Sete özgü erken fırsat:** Yeni bir videonun ayırt edici DJ/seri/mekân başlığı ilgi görüyor ama aynı seti karşılayan Spotify listesi görünmüyor. Burada avantaj erken fark etmek ve doğru arama niyetini yakalamak. Video eskirse fırsatın zamanlaması zayıflayabilir.
 
-Önerilen ana pencere son 2–30 gündür. İlk 48 saatteki videolar “erken izleme”, 2–14 günlükler “öncelikli inceleme”, 15–30 günlükler “fırsat hâlâ açık mı?” grubuna alınabilir. Çok yeni videolarda veri azlığı otomatik ret sebebi değildir. Bir yıldan eski videolar varsayılan keşif dışında kalır; açık bir karşılanmamış talep varsa elle eklenebilir.
+**Uzun ömürlü tema fırsatı:** Yeni set, daha genel ama yeterince belirgin bir dinleme ihtiyacını görünür kılıyor. Dinleyici videonun tam adı yerine atmosferi veya bağlamı arayabilir. Başarılı Rooftop örneği bu ikinci yolun da test edilmeye değer olduğunu düşündürüyor. Bu yaklaşım YouTube set keşfinin yerine geçmeyecek; onun içinden çıkan ayrı bir öneri türü olacak.
 
-İlk kapsam uzun DJ/set/lounge videoları olur. Shorts, tek şarkı klipleri, yeniden yüklemeler ve 24/7 radyo yayınları varsayılan olarak dışarıda tutulur. Aynı setin farklı kanallardaki kopyaları için video kimliğinin yanında DJ, seri ve başlık üzerinden insan denetimli tekrar kontrolü yapılır.
+Örneğin `rooftop lounge` bir bağlamdır, `house music` ise çok geniş bir türdür. Dar olmak tek başına iyi değildir: hiç aranmayan tuhaf bir başlıkta rakip az olabilir. Aradığımız şey **anlaşılır ve hatırlanabilir ihtiyaç + ilgi kanıtı + zayıf karşılık** birlikteliği.
 
-### İlgi nasıl gözlenecek?
+İlk pilotta iki fırsat tipi ayrı etiketlenecek. Hangisinin daha iyi çalıştığını geçmiş tek bir başarılı listeye bakarak peşinen seçmeyeceğiz.
 
-`videos.list`, yayın zamanı, açıklama, süre ve kamuya açık `viewCount`, `likeCount`, `commentCount` gibi alanları sağlar. İlk sürüm bunları kaynak ve gözlem zamanı ile gösterir. Önemli adaylar daha sonra tekrar okunur; örneğin ilk gözlemden 6–24 saat sonra ve ertesi gün. Eksik veya erişilemeyen veri sıfır kabul edilmez. [3]
+## 4. YouTube keşfi
 
-Tek toplam izlenme rakamından ziyade yakın zamanlı gözlemleri değerlendirmek daha anlamlıdır. Ancak görüntülenme farkından hız, görüntülenme/yaş oranı veya kanal ortalamasına göre büyüme puanı üretmek türetilmiş metriktir. **YouTube’ın ilgili ek politika şartları ve Playlister kullanımının uygunluğu doğrulanmadan bu otomatik hesaplamalar açılmayacak.** [4] [5]
+Keşif iki kanaldan çalışır: bilinen uygun kanalların son yüklemeleri ve yeni kanallar için tür/bağlam tabanlı aramalar. Kanalın `uploads` playlisti, son yüklemelerde arama indeksinin gecikmesine bağımlılığı azaltır. `search.list` tarih, video türü, sıralama ve süre filtreleri sağlar; yalnızca arama sonucu kullanmak bütün yeni yüklemeleri gördüğümüz anlamına gelmez. [3] [4]
 
-İzin yolu doğrulanırsa sonraki sürümde yalnızca YouTube verisiyle son gözlem aralığındaki artış ve benzer yaştaki kanal videolarına göre karşılaştırma düşünülebilir. Bunlar üçüncü taraf gözlemi olarak etiketlenir; “YouTube viral olma tahmini” diye sunulmaz. Gerçek geçmiş erken dönem gözlemleri yoksa bugünkü rakamlarla geçmişteki yükselişi bildiğimizi iddia etmeyiz.
+Başlangıç tarih penceresi önerisi son **2–30 gün**. İlk 48 saatteki videolar “erken izleme”, sonraki günler “inceleme” olabilir. Bir yıldan eski milyon izlenen içerik ana keşif dışında kalır. Fakat yaş tek başına ret nedeni olmaz; hâlâ karşılanmamış belirgin bir ihtiyaç varsa kullanıcı elle değerlendirebilir.
 
-## 3. Spotify rekabetini nasıl değerlendireceğiz?
+Uzun set/mix içerikleri ana kapsamdır. API’nin `long` filtresi 20 dakikadan uzun videoları seçer. Tek şarkı klipleri, Shorts, tekrar yüklemeler ve 24/7 radyo yayınları başlangıçta dışarıda tutulur. Türler arasında terminoloji farklıdır: techno/house için `DJ set`, `live set`, `mix`; triphop/downtempo için `session`, `mix`, `listening session`; R&B/trap için `DJ mix`, `session` gibi ifadeler denenebilir. Bunlar test edilecek sorgu aileleridir, çalıştığı kanıtlanmış adaylar değildir.
 
-Her aday için önce dinleyicinin olası sorgularını çıkarırız. Tam anlamlı video başlığı, DJ + seri/mekân, seri + bölüm ve yalnızca ayırt edici isim ayrı ayrı kontrol edilir. Çözünürlük, yayın tarihi veya anlamsız tanıtım ifadeleri sorgu için ayıklanabilir; DJ, mekân veya bölüm bilgisi otomatik olarak kaybedilmez.
+İlk gözlemde video URL’si, yayın zamanı, kanal, süre ve ham kamuya açık sayaçlar kaydedilir. `videos.list`, `viewCount`, `likeCount`, `commentCount` gibi alanları sağlar. Seçilen adaylar sonraki gözlemlerde yeniden okunur; eksik veri sıfır diye yazılmaz. [5]
 
-İlk sürümde bu kontrol kullanıcı tetiklemeli ve sınırlı olur. API erişimi/uygunluğu yoksa Spotify’ın kendi arayüzünde elle kontrol edilir. Geniş çaplı Spotify scraping’i veya otomatik arama sırası izleme yapılmaz. Güncel API araması playlist sonuçları döndürebiliyor; belgelenmiş üst sayfa boyutu 10. Bu sınırlı sonuç kümesi “Spotify’daki tüm rakipler” değildir. [6] [7]
+Yeni video + yüksek toplam izlenme yeterli değildir. İnsan incelemesinde bunun kanalın beklenen ilgisi mi, dikkat çekici yeni bir içerik mi, yeniden yükleme mi veya başka tanıtımla açıklanabilir bir artış mı olduğu düşünülür. Güvenilir tarihli gözlem yoksa “son 24 saatte büyüdü” ifadesi kullanılmaz.
 
-Kontrolde aynı başlıklı sonuç sayısından çok **aynı seti gerçekten karşılayan liste** aranır. Benzer adlı ama farklı DJ’e, başka bölüme veya eski bir sete ait playlist rakip sayılmaz. Video sahibi/DJ tarafından paylaşılan resmi Spotify listesi güçlü bir alternatif kabul edilir. Güncel API başka kullanıcıların playlist içeriğini bütünüyle vermeyebilir; içerik doğrulaması gerekirse insan tarafından Spotify arayüzünde yapılır. [7] [8]
+## 5. Talep var mı?
 
-İnsan incelemesinde üç etiket yeterlidir: “belirgin rakip bulundu”, “sonuçlar belirsiz” ve “kontrol edilen sorgularda belirgin rakip görülmedi”. Son etiket “rekabet yok” veya “birinci sıraya çıkarız” anlamına gelmez. Kontrolün sorgusu, tarihi ve kullanılan hesap/arayüz bağlamı not edilir; bu kişisel gözlem kalıcı sıralama verisi diye pazarlanmaz.
+YouTube izlenmesi, Spotify playlist arama hacmi değildir. Spotify’dan belirli bir playlist sorgusu için güvenilir arama hacmi aldığımızı varsaymayacağız. Talebi doğrudan ölçemediğimiz yerde **talep sinyali** ve **güven seviyesi** sunacağız.
 
-Spotify’ın yayımladığı genel arama açıklaması kişisel dinleme geçmişi ve popülerliğin etkili olabildiğini söylüyor. Bu açıklama playlist aramasının tam algoritmasını vermiyor. Aynı isimle erken playlist açmanın avantajı, kullanıcının geçmiş deneyimine dayalı test edilecek hipotezdir; resmi sıralama kuralı değildir. [9]
+İlk işaret, videonun yakın dönem kamuya açık ilgisidir. İkinci işaret, dinleyicinin hatırlayıp Spotify’da yazabileceği belirgin bir isim veya kullanım bağlamıdır. Üçüncü işaret, varsa açıklama/yorumlarda tracklist, Spotify karşılığı veya benzer dinleme ihtiyacı isteyen insanların görünür ifadeleridir. Böyle bir yorum görülmediyse uydurulmaz; görülmemesi de tek başına talep yok demek değildir.
 
-## 4. Videodaki müzikleri nasıl çıkaracağız?
+Tema fırsatında farklı bağımsız videolarda aynı dinleme bağlamının görünmesi hipotezi güçlendirebilir. Tekrarlanan kanallar veya aynı içeriğin kopyaları bağımsız kanıt gibi sayılmaz. Spotify’da tema için sonuç bulunması da yalnızca kavramın kullanıldığını gösterir; sorgu hacmini kanıtlamaz.
 
-İlk tercih, DJ veya video sahibinin sağladığı açıklama/tracklist ve varsa kendi yayımladığı Spotify bağlantısıdır. İnsan incelemesinde sabitlenmiş yorum veya yetkili bir tracklist kaynağı da kullanılabilir. Topluluk listelerinde yanlış parça veya remix olabileceği için kaynak güveni açık tutulur. Otomatik metin çekimi ve platformlar arası aktarım, ilgili kullanım koşulları doğrulanmadan varsayılan özellik yapılmaz.
+Talep değerlendirmesi “destekleyici kanıt var”, “makul ama zayıf hipotez” veya “kanıt yetersiz” şeklinde anlatılır. Milyon izlenen her set gold mine değildir; düşük rekabetli her başlık da talep değildir.
 
-İlk prototipte kullanıcı, kullanmaya yetkili olduğu `artist — track — version` listesini sisteme girer. Bu metin Spotify araması için ayrıştırılır. Eşleştirme önce sanatçı ve parça adına, sonra remix/edit/live sürümüne göre yapılır; ilk arama sonucu otomatik olarak doğru kabul edilmez. Spotify metadata’sını bir LLM’e göndererek eşleştirme yaptırmak varsayılan yöntem değildir; politika incelemesine bağlıdır. [6]
+## 6. Rekabeti nasıl kontrol edeceğiz?
 
-Her parça “doğrulandı”, “sürüm belirsiz” veya “Spotify’da bulunamadı” durumunda olur. Unreleased parçalar, bootleg’ler ve DJ’e özel edit’ler katalogda olmayabilir. Bir parçanın orijinal sürümü, setteki remix yerine kullanıcıya haber vermeden eklenmez. Set sırası korunur; tekrarlar ve eksikler kullanıcıya gösterilir.
+Her aday için birkaç gerçekçi İngilizce sorgu seçilir: tam anlamlı başlık, DJ + seri/mekân ve ayırt edici tema + tür. İnsanların yazmayacağı çözünürlük ve tanıtım ibareleri ayıklanır. Aşırı uzun başlığın tamamına birebir arama yapıp sonuç bulamamak “boş pazar” sayılmaz.
 
-Altyazı API’si rastgele kamuya açık videolar için genel transcript indirme aracı değildir. Caption indirmek videoyu düzenleme yetkisi gerektirir; caption ID de şarkı kimliği değildir. Bu nedenle “altyazıdan tüm müzikleri kesin çıkarırız” vaadi yapılmayacak. [10] [11]
+Kontrolde üç rakip türü ayrılır: aynı seti karşılayan liste, aynı dinleme ihtiyacına güçlü alternatif sunan liste ve yalnızca kelimeleri benzeyen ama farklı içerik olan liste. DJ/kanalın kendi Spotify playlisti varsa açıkça gösterilir. Kullanıcının mevcut listesi zaten ihtiyacı karşılıyorsa yeni liste açmak yerine mevcut listeyi koruma veya farklılaştırma seçeneği önerilir.
 
-YouTube sesini indirip Shazam benzeri tanıma servisine göndermek ilk sürümün kapsamı dışında kalır. YouTube API politikaları scraping, API dışı görsel-işitsel erişim ve ses/video ayırma üzerinde kısıtlar getiriyor. İleride tanıma istenirse yalnızca hak sahibi tarafından sağlanan veya uygun şekilde lisanslanmış ses ve izinli servis koşulları ayrı değerlendirilir. [4]
+Arama, sınırlı ve kullanıcı tetiklemeli bir API sorgusu veya sandbox’taki herkese açık Spotify arayüzünde manuel inceleme olarak yapılabilir. Güncel API belgelerinde arama üst sayfa boyutu 10; bu sonuç kümesi bütün rakiplerin envanteri değildir. Başka kullanıcıların playlist içeriği API’den tam erişilebilir olmayabilir. [6] [7]
 
-## 5. Playlist adı, doğruluk ve uzun vadeli kullanım
+Her sonuçta sorgu, kontrol tarihi ve erişim bağlamı belirtilir. Oturum açılmamış bulut tarayıcısı, kullanıcının hesabıyla aynı kişiselleştirmeyi ve ülke bağlamını vermeyebilir. “Global İngilizce kitlede kesin ilk 5” gibi bir sonuç çıkarılmaz.
 
-İlk adlandırma tercihi, dinleyicinin aradığı setin ayırt edici başlığına yakın olmaktır. Gerekirse “DJ — Seri/Mekân — Bölüm” biçimi kullanılır. Anahtar kelime doldurma, alakasız popüler DJ isimleri veya “official” gibi yanlış ilişki iddiaları kullanılmaz.
+Karar dili: “güçlü doğrudan alternatif bulundu”, “rekabet belirsiz” veya “kontrol edilen sorgularda güçlü doğrudan alternatif görülmedi”. Son ifade rekabetin sıfır olduğunu veya üst sıralara çıkılacağını garanti etmez. Geniş Spotify scraping’i, tüm playlistleri indeksleme ve sürekli arama sırası takibi planlanmıyor. Spotify’ın genel arama açıklaması da playlist aramasının tam formülünü vermiyor. [8] [11]
 
-Açıklamada bağımsız/fan kürasyonu olduğu, kaynak set ve bilinen eksikler açıkça belirtilir. Tam tracklist doğrulanmadıysa liste “tam set” diye sunulmaz; “selected tracks” veya uygun Türkçe karşılığıyla tanımlanır. Thumbnail, DJ fotoğrafı ve logo için kullanım hakkı varsayılmaz. Başlangıç kapağı, kullanıcıya ait veya özgün ve yanıltıcı olmayan bir tasarım olur.
+## 7. Hangi aday önerilecek?
 
-Submission için önemli bir ürün kararı var: Dinleyici “videodaki şarkılar” diye geldiğinde listenin sonradan alakasız yeni parçalarla değiştirilmesi güveni zedeleyebilir. Önerim, **set arşivi** ile **setten ilham alan güncel keşif listesi**ni ayırmak. Arşivde doğru set parçaları korunur; yeni sanatçılar için ayrı, açıkça güncellenen keşif listesi kullanılabilir.
+Adayı önermek için şu koşullar birlikte değerlendirilir: hedef tür/kitleye uygunluk, yeni set veya anlamlı erken fırsat, anlaşılır arama niyeti, destekleyici talep işareti, güçlü doğrudan alternatif bulunmaması ya da iyi bir farklılaşma gerekçesi ve playlisti kullanıcının makul çabayla hazırlayabilmesi.
 
-Tek listeyle devam etmek istenirse ad ve açıklama bu evrimi dürüstçe anlatmalı. Kullanıcının mevcut listelerini nasıl güncellediği bilinmeden kesin model seçilmeyecek. Doğruluğu ve dinleyici beklentisini bozan ücretli ekleme otomatikleştirilmeyecek.
+Parça çıkarımı bu sürümde yapılmayacak. Yalnızca açıklamada tracklist bulunup bulunmadığı, bir resmi playlist bağlantısı olup olmadığı veya hazırlamanın belirsiz olacağı not edilir. “Tracklist mevcut” ile “bütün parçalar Spotify’da doğrulandı” ayrı şeylerdir.
 
-## 6. İlk sürümün akışı
+İyi adayın neden iyi olduğu bir paragrafta açıklanabilmeli. Sistem üç karar sunar: **incelemeye değer**, **izlemeye al** ve **ele**. “Gold mine adayı” fırsat etiketi olabilir; kesin büyüme veya gelir vaadi değildir. Sayısal tek puan yerine kanıt ve belirsizlik görünür tutulur.
 
-1. YouTube keşif alanı, yeni videoları tarih ve ham alanlarla listeler.
-2. Kullanıcı, ilgi ve aranabilirlik açısından adayı “incele”, “izle” veya “ele” olarak işaretler; kısa gerekçe ekler.
-3. Ayrı Spotify kontrol alanında sınırlı arama yapılır veya kullanıcı manuel sonucu kaydeder.
-4. Kullanıcı doğrulanabilir parça listesini girer; sistem olası Spotify eşleşmelerini sunar.
-5. Kullanıcı başlık, açıklama, görünürlük ve son parça sırasını onaylar.
-6. Uygun API erişimi ve kullanım izni varsa yalnızca bağlanan hesabın playlisti oluşturulur. Aksi halde kullanıcıya elle oluşturabileceği hazır başlık, açıklama ve Spotify parça bağlantıları verilir.
-7. Oluşturma durumu, playlist bağlantısı ve doğrulama sorunları kaydedilir; aynı aday ikinci kez yanlışlıkla yayınlanmaz.
+Haftalık hedef yaklaşık 5 seçim. Yeterince güçlü aday bulunmazsa liste sayısı düşer. Zayıf fikirler yalnızca kotayı doldurmak için önerilmez. Kullanıcı, aynı tür veya ihtiyaca çok yakın öneriler arasından seçim yapar; tür dağılımı ilk pilotta keşfe açık bırakılır.
 
-Spotify’ın güncel belgelerinde oluşturma `POST /me/playlists`, parça ekleme `/playlists/{id}/items` üzerinden tanımlanıyor. Tek ekleme isteği en fazla 100 URI alıyor. Uygulama gerçek erişim moduyla test edilmeli; eski endpoint veya kaldırılmış alanlara güvenilmemeli. [7] [12] [13]
+## 8. Öneri kartının içeriği
 
-İlk sürümde otomatik public yayın, ücretli submission kabul/ret kararı, toplu artist mesajı, bot takipçi/dinleme ve ödeme işlemi bulunmaz. Kullanıcının kendi hesabındaki rutin işlemler yalnızca belirlenen kapsamda yürütülür; mevcut listeler arka planda sessizce değiştirilmez.
+Her kartta kaynak video ve kanal bağlantısı, yayın tarihi, ilk/son gözlem zamanı ve görülen ham sayaçlar bulunur. Bunun yanında fırsat tipi, hedef tür, önerilen İngilizce playlist adı ve alternatif ad yer alır. Bunlar YouTube’ın resmi metrikleri veya Spotify onaylı isimler diye sunulmaz.
 
-## 7. Geliştirmeden önce geçilecek politika ve erişim kapıları
+Kart ayrıca şu soruları yanıtlar: Dinleyici Spotify’da ne yazabilir? Talep düşündüren somut işaret nedir? Hangi sorgular kontrol edildi? Hangi doğrudan rakipler görüldü? Kullanıcının mevcut listeleriyle çakışıyor mu? Tracklist için görünür başlangıç noktası var mı? Karar neden “incele”, “izle” veya “ele”? Hangi bilgi eksik?
 
-**YouTube analitiği:** Standart kurallar türetilmiş metrikleri ve YouTube API verisini başka kaynaklarla birleştirmeyi kısıtlıyor. 2026 ek politika yolu belirli analitik metriklere şartlı izin veriyor; bu Playlister’ın kullanımına kendiliğinden verilmiş onay değil. YouTube ve Spotify bilgileri kaynakları ayrılmış bölümlerde gösterilmeli; tek birleşik fırsat skoru oluşturulmamalı. Arayüz ve veri akışı da kapsam incelemesine dahil edilmeli. [4] [5]
+Kanıt bulunamadığında kart boşluğu dürüstçe gösterir. Tahmini arama hacmi, uydurma 24 saatlik büyüme, doğrulanmamış rakip takipçi sayısı veya bütün parçalara erişilmiş izlenimi eklenmez.
 
-**Spotify erişimi:** Development Mode’da uygulama sahibinin Premium hesabı olması ve en fazla 5 doğrulanmış kullanıcı sınırı bulunuyor. Bu modu ücretli hizmetin veya geniş ticari ürünün garantili altyapısı sayamayız. Kişisel kullanım da gelir elde etmek için yapılan kullanımı otomatik olarak ticari olmayan kullanım yapmaz. Ticari amaç ve YouTube bağlantılı akış geliştirmeden önce Spotify şartları açısından değerlendirilmelidir. [14] [15] [16]
+Kartların açıklaması kullanıcıya Türkçe sunulabilir; önerilen playlist adları ve Spotify sorguları İngilizce olur. Böylece karar vermek kolaylaşırken hedef kitle korunur.
 
-**Platformlar arası entegrasyon:** Spotify Developer Policy başka hizmetlerin stream/içeriğiyle entegrasyona ve Spotify’dan türetilmiş kullanıcı/dinleyici analizine kısıt koyuyor. İnsan onayı riski azaltabilecek bir tasarım tercihidir; tek başına izin oluşturmaz. Tam otomatik YouTube → Spotify aktarımı ancak somut akışın uygunluğu netleştirilirse açılmalı. Bu bölüm politika incelemesidir, hukuki kesin hüküm değildir. [6] [16]
+## 9. Platform erişimini nasıl sınırlandıracağız?
 
-**Ücretli submission:** Garantili playlist yerleştirme veya stream satan hizmetler Spotify’ın açıkça uyardığı modellerdir. Dinleme ve bağımsız geri bildirim ücreti bununla aynı model değildir: örneğin Groover, küratöre paylaşma/reddetme kararından bağımsız geri bildirim için ödeme yaptığını açıklıyor. Fakat bu açıklama her platformu veya Playlister’ın mevcut işini Spotify tarafından onaylanmış yapmaz. Kullanılan sitenin sözleşmesi, ödeme gerekçesi, içerik üzerindeki etkisi ve gerçek dinleyici edinme yöntemi ayrı kontrol edilmeli. [17] [18] [19]
+YouTube ham sayaçlarından otomatik büyüme hızı, yaş-normalize oran veya kanal puanı üretmek türetilmiş metriktir. Güncel ek politika yolu belirli analitik metriklere şartlı izin veriyor; Playlister’ın somut kullanımı kendiliğinden izinli sayılmaz. Uygunluk doğrulanana kadar ham gözlemler ve insan incelemesi kullanılır. YouTube ve Spotify verileri tek birleşik fırsat skoruna katılmaz. [9] [10]
 
-Bu kapılar belirsiz kalırsa teknik sınırı zorlayan scraping veya farklı hesap/anahtarlarla kota aşma yoluna gidilmez. İlk pilot, manuel kürasyon ve araştırma desteğiyle yürütülebilir; ücretli ürün ve otomatik hesap işlemleri ertelenir.
+Spotify politika ve erişim kısıtları da geliştirmenin başında kontrol edilir. Premium sahibi olmak tek başına Web API izni sağlamaz. Keşif amaçlı dar arama akışı, otomatik hesap yazması olmayan bu kapsam ve ticari amaç birlikte değerlendirilir. API erişimi yoksa otomatik tarama varmış gibi davranılmaz; sınırlı manuel araştırma desteğiyle pilot yapılabilir. [9] [11]
 
-## 8. Teknik yapı ve çalışma maliyeti
+Bu sürüm YouTube sesini indirmez, ses tanıma yapmaz, platformları birlikte oynatmaz ve Spotify metadata’sını varsayılan olarak LLM’e göndermez. Submission ve ödeme konularının kapsamdan çıkarılması, kullanıcının bu konuda verdiği açıklamayla uyumludur; bu plan mevcut submission faaliyetlerine bir uyum onayı vermeye çalışmaz.
 
-İlk kapsam tek küratör içindir; çok kullanıcılı SaaS ve sanatçı submission portalı değildir. Uygulama arayüzü istenirse küçük, erişimi kapalı bir web paneli ve uygulama tarafından yönetilen periyodik işler yeterli olabilir. Kalıcı çalışması gereken taramayı bu sohbetin sandbox’ında açık bırakılmış bir süreç veya cron olarak kurmayacağız. Barındırma ve çalışma sıklığı, ilk sürüm kapsamı netleşince seçilecek; bu görevde bir servis kurulmadı.
+## 10. Teknik mimari
 
-Mantıksal parçalar: kaynak kanallar/sorgular, YouTube keşif adaptörü, politika kapsamındaki veri yenileme, insan inceleme kuyruğu, ayrı Spotify arama/eşleştirme adaptörü ve onaylı yayınlayıcı. Gizli anahtarlar ve OAuth tokenları yalnızca sunucu tarafında tutulur; repoya yazılmaz. Manus oturum bağlantılarının uygulama sunucusunda otomatik olarak kullanılabileceği varsayılmaz.
+İlk ürün tek küratöre yöneliktir. Kaynaklar, keşif, gözlemler, insan incelemesi ve öneri kayıtları ayrı mantıksal bileşenlerdir. İlk araştırma prototipi sandbox’ta yürütülebilir. Kullanıcıya kalıcı bir panel ve periyodik tarama gerekirse uygun yönetilen uygulama/host ve uygulamaya ait scheduler seçilir. Bu aşamada platform veya ücretli barındırma satın alma kararı verilmedi.
 
-Önce tutulacak kayıtlar: aday video kimliği ve kaynak, güncel ham gözlem, inceleme kararı, kullanıcı tarafından girilen parça listesi, doğrulanan Spotify URI’leri, yayın durumu ve hata kaydı. YouTube’dan gelen alanlar ile kullanıcı notları ayrılır. Kamuya açık API verisi için gerekli silme/yenileme politikası uygulanır; eski snapshot’lar yeni `fetched_at` yazarak sanki yenilenmiş gibi tutulmaz. Onaylı ek politika altında istatistikler için 36 aya kadar saklama yolu olsa da başlık, açıklama ve yorum gibi alanlarda 30 günlük kurallar devam eder. [4] [5]
+Gereken temel kayıtlar: kaynak kanal/sorgu, video kimliği ve güncel metadata, zaman damgalı ham gözlem, kullanıcı karar/gerekçesi, sorgu kontrol notu, önerilen ad ve kullanıcının seçip seçmediği. Kaynak verisi ile kullanıcı yorumu ayrılır. Aynı video veya aynı ihtiyacı tekrar tekrar önermeyi önlemek için kimlik ve insan denetimli benzerlik kontrolü bulunur.
 
-Başlangıç sıklığı önerisi: kaynak kanalları günde birkaç kez, yeni kanal keşfini günde bir kez kontrol etmek; yalnızca seçilen adayları daha sık yeniden okumak. Kuyruk, tekrar denemeler ve API sınırları uygulamanın sorumluluğunda olmalı. 429 ve `Retry-After` yanıtlarına uyulmalı; kısmi playlist oluşturma hatalarında aynı listeyi yeniden yaratmak yerine kalan işlem güvenli biçimde tamamlanmalı. [20]
+Yetkisiz/kamuya açık YouTube API verisi gerekli ve sınırlı tutulur; 30 günlük silme/yenileme kuralları uygulanır. Eski gözlem yeni zaman damgası yazarak yenilenmiş gibi gösterilmez. Onaylı ek politika altında istatistikler için farklı saklama yolu olabilir; uygunluk olmadan uzun tarihçe biriktirme planı yapılmaz. [9] [10]
 
-YouTube’ın güncel kota sayfası `search.list` için ayrı günlük 100 çağrılık varsayılan kova ve diğer endpoint’ler için günlük 10.000 birimlik genel kota gösteriyor; ek arama sayfaları da çağrı tüketir. Bunlar uygulama projesinin gerçek konsolunda doğrulanmalı. Daha eski kaynaklardaki kota varsayımları kullanılmamalı. [21]
+API anahtarları ve tokenlar repoya konulmaz. Spotify yazma scope’ları istenmez. Manus oturum bağlantılarının bağımsız ürün sunucusuna kendiliğinden geçtiği varsayılmaz. Hata halinde eksik veri “rekabet yok” veya “sıfır izlenme” sayılmaz; tekrar deneme sınırı ve gözlem zamanı görünür olur.
 
-Maliyet kalemleri barındırma/veritabanı, varsa sınırlı metin işleme, izinli harici veri hizmeti ve insan inceleme süresidir. İlk sürümde pahalı ses tanıma veya her aday için agent çağrısı önerilmiyor. Bütçe gelmeden doğrulanmamış sabit fiyat veya “tamamen ücretsiz” iddiası yazılmayacak.
+Başlangıç sıklığı önerisi kaynak kanalları günde birkaç kez, yeni kanal keşfini günde bir kez kontrol etmek; yalnızca seçilen adayları daha sık yeniden okumaktır. Gerçek API kotası ve maliyet doğrulanmadan bu sıklık taahhüt edilmez. Güncel YouTube kota belgeleri arama için ayrı günlük varsayılan çağrı sınırları gösteriyor; eski maliyet varsayımları kullanılmayacak. [12]
 
-## 9. Başarıyı nasıl test edeceğiz?
+## 11. Pilot ve öğrenme döngüsü
 
-İlk deneyin amacı bütün sistemi kurmadan önce hangi adayların gerçekten işe yaradığını öğrenmek. Kullanıcının başarılı 2–3 listesi ve mümkünse başarısız bir örneği başlangıç bağlamını verir: setin yüklenme tarihi, playlistin açıldığı tarih, başlık, tür, takipçi gelişimi ve bilinen tanıtım faaliyetleri incelenir. Bu küçük örnekler kesin model kurmak için yeterli değildir; iyi başlangıç hipotezleri sağlar.
+Önce küçük bir manuel pilotla öneri formatını test ederiz. Bir haftalık denemede kullanıcıya yeterli kanıtı olan bir kısa liste sunulur; kullanıcı yaklaşık 5 tanesini seçebilir veya daha azını kabul edebilir. Bu görevde gerçek yeni aday taraması henüz yapılmadı; burada ürün kapsamı ve ölçütler netleştirildi.
 
-Önerilen pilot birkaç hafta sürer. Yönetilebilir sayıda aday incelenir ve kullanıcının haftalık kapasitesine göre az sayıda, doğru playlist açılır. İlk sırada üretim kalitesi ve araştırma tasarrufu ölçülür: inceleme süresi, kabul edilen adaylar, belirsiz/eksik parçalar, onay sonrası yayın başarısı ve tekrar/hata sayısı. Bunlar uygulamanın kendi operasyonel verileridir.
+Kullanıcının geri bildirimi “seçtim / seçmedim” ve kısa gerekçeden oluşur: talep zayıf, resmi rakip var, müzik uygun değil, isim fazla genel, mevcut listeme benziyor, hazırlaması zor veya zamanlama kaçtı. Bunlar ilk kuralların iyileştirilmesinde kullanılabilir; tek başarılı örnekten öğrenilmiş model veya doğrulanmış genre ağırlıkları varmış gibi davranılmaz.
 
-Büyüme ise ayrı ve daha uzun bir gözlem gerektirir. Spotify’ın güncel Search/Get Playlist şemalarında playlist takipçi ve stream alanları yok; bunları otomatik API KPI’ı vaat edemeyiz. Kullanıcı kendi hesabında erişebildiği sayıları uygun koşullarda manuel kaydedebilir. Başka artistlerin Spotify for Artists verileri bizim playlist analitiğimiz değildir. [7] [8]
+İlk başarı ölçütleri, önerilerin karar vermeye yetecek kanıt taşıması, araştırma süresinin azalması, kullanıcının seçtiği adaylar ve tekrar/yanlış rakip eşleştirme sayısıdır. Spotify’ın güncel API playlist şemalarında stream veya takipçi alanı bulunmadığından otomatik büyüme dashboard’u vaat edilmez. Kullanıcı kendi hesabında erişebildiği sayıları uygun koşullarda manuel gözlemleyebilir. [6] [7]
 
-Bir playlistin takipçisi arttığında bunun yalnızca Spotify aramasından geldiğini bilemeyiz. Video sahibinin paylaşımı, başka sosyal trafik ve mevcut dinleyiciler etkili olabilir. Varsa tanıtım faaliyetleri not edilir; aramada bulunabilirlik manuel ve bağlamı belirtilmiş gözlemlerle değerlendirilir. “Video izlenmesi → Spotify takipçisi” diye kesin dönüşüm oranı çıkarılmaz.
+Büyüme haftalık üretim hızından daha uzun sürede değerlendirilir. Rooftop listesi yıllar içinde büyüdüğü için pilotun kısa sürede aynı sonuca ulaşması beklenmez. Takipçi artışının yalnızca Spotify aramasından geldiği de kanıtlanamaz; dış paylaşım, mevcut profil kitlesi ve başka trafik etkili olabilir.
 
-Pilot sonunda karar şudur: Araç iyi aday bulma ve doğru liste hazırlama süresini azaltıyor mu? Seçilen listelerde manuel gözlemle gerçek büyüme sinyali var mı? Uygun API erişimi ve ticari kullanım yolu var mı? Yanıtlar olumluysa otomasyon artırılır; değilse kanal/tür/başlık yaklaşımı veya iş modeli değiştirilir.
+## 12. Geliştirme sırası
 
-## 10. Geliştirme sırası
+**Aşama 1 — araştırma prototipi:** Hedef türler için başlangıç kanal/sorgu seti, ham gözlem ve öneri kartı. Spotify kontrolü sınırlı manuel araştırma olabilir. Çıkış: kullanıcıya gerçekten karar verdirebilen aday örnekleri.
 
-**Aşama 0 — kapsamı netleştirme:** Geçmiş örnekleri, müzik türlerini, hedef pazarı, mevcut submission modelini, haftalık kapasiteyi ve bütçeyi al. Spotify Premium/API erişimi ve otomatik aktarımın politika kapsamını doğrula. Çıkış: onaylı ilk sürüm kapsamı ve açık risklerin kararı.
+**Aşama 2 — tekrar kullanılabilir radar:** Kaynak ve aday kayıtları, yeni/izle/incele/ele/seçildi durumları, kaynak-zaman etiketleri ve mevcut listeyle çakışma notu. Çıkış: aynı fikri tekrar önermeyen ve kullanıcı geri bildirimini tutan çalışma alanı.
 
-**Aşama 1 — keşif ve inceleme:** YouTube kaynak listesi, dar tarihli keşif, ham gözlemler ve insan karar kuyruğu. Ayrı Spotify kontrolü başlangıçta manuel olabilir. Çıkış: tekrar göstermeyen, güncel ve neden inceleneceği anlaşılır aday listesi.
+**Aşama 3 — uygunluk doğrulanınca periyodik çalışma:** Desteklenen API erişimi, kota/hata yönetimi, veri silme/yenileme ve kalıcı scheduler. Çıkış: sohbet açık olmadan güncel adayları toplayabilen dar kapsamlı sistem.
 
-**Aşama 2 — parça listesi yardımcısı:** Kullanıcının girdiği metni ayrıştır, Spotify eşleşmelerini sun, sürüm/eksik parça doğrulamasını yap. Uygun erişim varsa onaylı playlist oluşturma; yoksa manuel yayın paketi. Çıkış: doğru başlık, açıklama ve sıralı parça listesi.
+**Aşama 4 — yalnız ihtiyaç ve izin varsa geliştirme:** YouTube-only analitik göstergeler, yeni kaynaklar ve daha iyi öneri açıklamaları. Otomatik playlist oluşturma veya submission yönetimi bu yol haritasının taahhüdü değildir; ayrı kullanıcı talebi gerektirir.
 
-**Aşama 3 — kalıcı periyodik çalışma:** Uygun host/scheduler, veri saklama kuralları, kota yönetimi, güvenli OAuth, hata ve işlem kayıtları. Çıkış: sohbet açık olmadan çalışan ve hataları görülebilen sınırlı otomasyon.
-
-**Aşama 4 — yalnızca kanıt ve izin varsa:** YouTube-only momentum göstergeleri, daha fazla kaynak, iyileştirilmiş karar önerileri ve ayrı keşif playlistleri. Ücretli submission yönetimi ancak ödeme modeli, dinleyici beklentisi ve platform uygunluğu netleşirse ayrı modül olarak ele alınır.
-
-Kodlamaya başlamadan önce Aşama 0 cevapları alınmalı. İlk teknik yatırımın keşif mi yoksa onaylı parça eşleştirme/yayın mı olacağı, kullanıcının en çok zaman harcadığı adıma göre seçilecek.
-
-## 11. Yanıt bekleyen kararlar
-
-1. Başarılı 2–3 Spotify playlisti ve kaynak YouTube setleri hangileri? Açılma zamanı ve yaklaşık büyüme süresi biliniyor mu? Başarısız örnek var mı?
-2. Hangi türler ve arama pazarı hedeflenecek: global/İngilizce, Türkiye veya başka bir kitle?
-3. Hangi submission platformları kullanılıyor; ücret değerlendirme için mi, ekleme için mi? Set listeleri sonradan nasıl güncelleniyor?
-4. İlk sürüm yalnız aday/rekabet incelemesi mi sunmalı, yoksa kullanıcı onayıyla parça eşleştirme ve playlist oluşturma da içermeli mi?
-5. Haftalık yeni liste kapasitesi, aylık araç/API bütçesi ve Spotify Premium durumu nedir?
+Kısa teknik gereksinimler ve test edilebilir kabul koşulları [MVP kapsamı](MVP_KAPSAMI.md) belgesinde tutulur. Bütçe henüz verilmedi; uygulama barındırması ve ücretli veri/model hizmetleri kullanmadan önce maliyet seçimi netleştirilecek. Manuel ilk aday denemesi için kullanıcıdan masaüstü cihazı veya Spotify yazma yetkisi istenmeyecek.
 
 ## References
 
-Kaynaklara erişim tarihi: 4 Kasım 2026. Platform politikaları ve gerçek uygulama erişimi geliştirme başlangıcında yeniden kontrol edilmeli.
+Gözlem ve kaynak erişim tarihi: 4 Kasım 2026. Profil incelemesi oturum açılmamış sandbox tarayıcısında yapıldı; sayaçlar ve görünür içerik zamanla değişebilir.
 
-[1]: https://developers.google.com/youtube/data/reference/rest/v3/search/list "YouTube Data API — Search list"
-[2]: https://developers.google.com/youtube/data/reference/rest/v3/channels "YouTube Data API — Channels resource"
-[3]: https://developers.google.com/youtube/data/reference/rest/v3/videos/list "YouTube Data API — Videos list"
-[4]: https://developers.google.com/youtube/terms/developer-policies "YouTube API Services — Developer Policies"
-[5]: https://developers.google.com/youtube/terms/derived-metrics-policy "Additional policies for derived metrics and data storage"
-[6]: https://developer.spotify.com/policy "Spotify Developer Policy"
-[7]: https://developer.spotify.com/documentation/web-api/reference/search "Spotify Web API — Search for Item"
-[8]: https://developer.spotify.com/documentation/web-api/reference/get-playlist "Spotify Web API — Get Playlist"
-[9]: https://support.spotify.com/us/artists/article/spotify-search-ranking/ "Spotify search ranking"
-[10]: https://developers.google.com/youtube/data/reference/rest/v3/captions/list "YouTube Data API — Captions list"
-[11]: https://developers.google.com/youtube/data/reference/rest/v3/captions/download "YouTube Data API — Captions download"
-[12]: https://developer.spotify.com/documentation/web-api/reference/create-playlist "Spotify Web API — Create Playlist"
-[13]: https://developer.spotify.com/documentation/web-api/reference/add-items-to-playlist "Spotify Web API — Add Items to Playlist"
-[14]: https://developer.spotify.com/documentation/web-api/concepts/quota-modes "Spotify Web API — Quota modes"
-[15]: https://developer.spotify.com/blog/2026-02-06-update-on-developer-access-and-platform-security "Update on Developer Access and Platform Security"
-[16]: https://developer.spotify.com/terms "Spotify Developer Terms"
-[17]: https://support.spotify.com/us/artists/article/third-party-services-that-guarantee-streams/ "Artificial streaming and paid third-party services that guarantee streams"
-[18]: https://artists.spotify.com/artificial-streaming "Spotify for Artists — Artificial streaming"
-[19]: https://groover.co/en/lp/curators/ "Groover — Join our community of music curators"
-[20]: https://developer.spotify.com/documentation/web-api/concepts/rate-limits "Spotify Web API — Rate Limits"
-[21]: https://developers.google.com/youtube/data/determine_quota_cost "YouTube Data API — Quota Calculator"
+[1]: https://open.spotify.com/playlist/76z1G3i9oZJr5eTT0rQFl5 "ROOFTOP LOUNGE - Cool Music — Kullanıcının başarılı playlisti"
+[2]: https://open.spotify.com/user/97w1e30bt9avssp4gsls5i7lr "Kok0u — Spotify herkese açık profil önizlemesi"
+[3]: https://developers.google.com/youtube/data/reference/rest/v3/search/list "YouTube Data API — Search list"
+[4]: https://developers.google.com/youtube/data/reference/rest/v3/channels "YouTube Data API — Channels resource"
+[5]: https://developers.google.com/youtube/data/reference/rest/v3/videos/list "YouTube Data API — Videos list"
+[6]: https://developer.spotify.com/documentation/web-api/reference/search "Spotify Web API — Search for Item"
+[7]: https://developer.spotify.com/documentation/web-api/reference/get-playlist "Spotify Web API — Get Playlist"
+[8]: https://support.spotify.com/us/artists/article/spotify-search-ranking/ "Spotify search ranking"
+[9]: https://developers.google.com/youtube/terms/developer-policies "YouTube API Services — Developer Policies"
+[10]: https://developers.google.com/youtube/terms/derived-metrics-policy "Additional policies for derived metrics and data storage"
+[11]: https://developer.spotify.com/policy "Spotify Developer Policy"
+[12]: https://developers.google.com/youtube/data/determine_quota_cost "YouTube Data API — Quota Calculator"
