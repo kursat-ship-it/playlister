@@ -1,0 +1,78 @@
+# One query per line. Curated from data/suggest_*.json (listening intent only). Edit freely.
+trip hop mix
+downtempo mix
+trip hop playlist
+downtempo music playlist
+late night trip hop
+late night trip hop jazz
+trip hop jazz
+trip hop jazz mix
+downtempo jazz
+downtempo jazz late night vibes
+cinematic downtempo & noir vibes
+cinematic trip hop
+noir jazz trip hop
+dark jazz trip hop noir
+dark downtempo music
+dark downtempo playlist
+dark trip hop
+downtempo lounge music
+trip hop lounge music
+downtempo focus music
+trip hop study music
+trip hop focus music
+downtempo study music
+downtempo work music
+trip hop work music
+downtempo sleep music
+trip hop sleep mix
+downtempo female vocals
+trip hop female vocals
+trip hop mix 90s
+90s downtempo playlist
+trip hop mix instrumental
+trip hop playlist instrumental
+downtempo house mix
+downtempo deep house
+organic downtempo mix
+psychedelic downtempo music
+trip hop psychedelic
+deep psychedelic downtempo underground mix
+downtempo psychedelic rock desert chill
+melancholic trip hop
+mellow trip hop
+trip hop chill mix
+downtempo chill mix
+downtempo ambient music
+trip hop ambient
+trip hop lofi
+trip hop shoegaze
+trip hop revival
+trip hop japanese
+downtempo electronica
+nu jazz downtempo
+downtempo cafe music
+trip hop coffee shop
+downtempo night drive
+trip hop night drive
+dark trip hop rainy night
+smoky trip hop
+sunset downtempo
+trip hop sunset
+downtempo yoga music
+trip hop noir
+synthwave trip hop
+downtempo r&b
+trip hop workout music
+downtempo chillwave
+trip hop vibes
+downtempo vibes
+trip hop classics
+relaxing trip hop
+# added after first pass (clusters seen in winning video titles)
+dub trip hop
+trip hop reggae
+dark jazz noir
+dark jazz downtempo
+folktronica downtempo
+gorillaz trip hop
