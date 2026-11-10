@@ -56,11 +56,17 @@ Bu gözlem o sorgu, o oturum ve o ülke için geçerlidir. “Bu sorguda zayıf 
 
 ## Başlık kuralı
 
-“Aynı başlıkla playlist açmak” ile 4 Kasım’daki “DJ adına kilitlenme” kararı çelişmez, ama aynı şey de değildir:
+Kural (10 Kasım 2026 kararı): **tema videosunda ortak ifade, tanınmış DJ setinde birebir başlık.** Araç her yükselen videoyu bu ikisinden birine ayırır; tanınmamış kanalın setini bekletir (`docs/DECISIONS.md`).
+
+Tema videoları için:
 
 - Video başlığının **aranan kısmını** al: `Dark Jazz, Noir Jazz & Downtempo Trip-Hop // 4AM: Empty Highway, Low Fuel, No Destination` başlığında aranan kısım `dark jazz`, `noir jazz`, `trip hop`; `4AM: Empty Highway…` kısmını kimse aramaz.
 - Aranan ifade başlığın **başında** olsun. Mood veya kullanım bağlamı arkadan gelsin: `Dark Jazz & Trip Hop — Late Night Drive`.
 - Kanal, DJ, seri ve tarih adı yalnızca o ad kendi başına aranıyorsa (autocomplete’te çıkıyorsa) eklenir.
+
+Tanınmış DJ setleri için başlık birebir alınır, çünkü o seti arayan kişi DJ ve seri adını yazar. Burada asıl risk rekabettir: aynı setin playlistini başkası çoktan açmış olabilir. Açmadan önce birebir başlığı ve DJ adını Spotify’da ara.
+
+Her iki durumda:
 - Açıklama alanına aynı ifadenin doğal varyantlarını yaz. Başlık her zaman daha ağır basar.
 
 ## Açtıktan sonra

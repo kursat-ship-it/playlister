@@ -10,6 +10,12 @@
   "Spotify competition is NOT checked by this script; spotify_check stays unknown until the UI check is done.",
   "vpd_basis=estimate is views/age from a single snapshot, not a measured slope."
  ],
+ "naming_rule": "theme videos -> phrase shared by >=2 channels; DJ sets of a known creator -> exact video title; sets of an unknown creator are held (decision 2026-11-10, docs/DECISIONS.md)",
+ "naming_modes": {
+  "theme": 40,
+  "none": 28,
+  "hold_unknown_set": 1
+ },
  "opportunities": [
   {
    "phrase": "noir jazz downtempo trip hop",
@@ -117,6 +123,7 @@
      "label": "breakout"
     }
    ],
+   "naming": "theme",
    "query_package": {
     "broad_baseline": "downtempo mix",
     "medium_tail": [
@@ -224,6 +231,7 @@
    "narrower_variants": [
     "gorillaz inspired dark trip hop"
    ],
+   "naming": "theme",
    "query_package": {
     "broad_baseline": "trip hop mix",
     "medium_tail": [
@@ -319,6 +327,7 @@
      "label": "breakout"
     }
    ],
+   "naming": "theme",
    "query_package": {
     "broad_baseline": "downtempo mix",
     "medium_tail": [
@@ -434,6 +443,7 @@
      "label": "breakout"
     }
    ],
+   "naming": "theme",
    "query_package": {
     "broad_baseline": "trip hop mix",
     "medium_tail": [
@@ -475,7 +485,15 @@
      2
     ],
     [
+     "late",
+     1
+    ],
+    [
      "night",
+     1
+    ],
+    [
+     "noir",
      1
     ],
     [
@@ -484,14 +502,6 @@
     ],
     [
      "midnight",
-     1
-    ],
-    [
-     "noir",
-     1
-    ],
-    [
-     "late",
      1
     ]
    ],
@@ -533,6 +543,7 @@
      "label": "breakout"
     }
    ],
+   "naming": "theme",
    "query_package": {
     "broad_baseline": "trip hop mix",
     "medium_tail": [
@@ -597,6 +608,7 @@
      "label": "breakout"
     }
    ],
+   "naming": "theme",
    "query_package": {
     "broad_baseline": "downtempo mix",
     "medium_tail": [
@@ -633,11 +645,11 @@
      2
     ],
     [
-     "dark",
+     "jazz",
      2
     ],
     [
-     "jazz",
+     "dark",
      2
     ],
     [
@@ -671,6 +683,7 @@
      "label": "breakout"
     }
    ],
+   "naming": "theme",
    "query_package": {
     "broad_baseline": "trip hop mix",
     "medium_tail": [
@@ -739,6 +752,7 @@
      "label": "breakout"
     }
    ],
+   "naming": "theme",
    "query_package": {
     "broad_baseline": "downtempo mix",
     "medium_tail": [
@@ -863,6 +877,7 @@
      "label": "breakout"
     }
    ],
+   "naming": "theme",
    "query_package": {
     "broad_baseline": "downtempo mix",
     "medium_tail": [
@@ -987,6 +1002,7 @@
      "label": "early"
     }
    ],
+   "naming": "theme",
    "query_package": {
     "broad_baseline": "downtempo mix",
     "medium_tail": [
@@ -1025,15 +1041,15 @@
    ],
    "contexts": [
     [
-     "dark",
-     12
-    ],
-    [
      "jazz",
      12
     ],
     [
      "noir",
+     12
+    ],
+    [
+     "dark",
      12
     ],
     [
@@ -1111,6 +1127,7 @@
      "label": "breakout"
     }
    ],
+   "naming": "theme",
    "query_package": {
     "broad_baseline": "downtempo mix",
     "medium_tail": [
@@ -1182,6 +1199,7 @@
      "label": "breakout"
     }
    ],
+   "naming": "theme",
    "query_package": {
     "broad_baseline": "downtempo mix",
     "medium_tail": [
@@ -1253,6 +1271,7 @@
      "label": "breakout"
     }
    ],
+   "naming": "theme",
    "query_package": {
     "broad_baseline": "trip hop mix",
     "medium_tail": [
@@ -1262,6 +1281,31 @@
     "creator_identity": "Seven Beats Music special coffeeshop selection",
     "exact_title": "Special Coffeeshop Selection • October Blend 2026 • Perfect Trip Hop & Downtempo Music [Seven Beats]"
    },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  }
+ ],
+ "set_title_candidates": [
+  {
+   "url": "https://www.youtube.com/watch?v=bfLwj0dRLt0",
+   "title": "ORGANIC HOUSE & DOWNTEMPO MIX | Musica Medicina para una Conexión profunda | Roma Wolfgang DJ Set",
+   "channel": "Roma Wolfgang",
+   "views": 12958,
+   "age_days": 13,
+   "vpd": 997,
+   "vpd_basis": "estimate",
+   "ratio": 21.1,
+   "label": "breakout",
+   "naming": "hold_unknown_set",
+   "playlist_title": null,
+   "evidence": {
+    "subscribers": 613,
+    "known_by_subscribers": false,
+    "autocomplete_with_channel_name": []
+   },
+   "theme_alternatives": [],
    "spotify_check": {
     "query_coverage": "unknown",
     "queries": []

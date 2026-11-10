@@ -2,7 +2,7 @@
 
 ## Görev ve güncel amaç
 
-Bu repo, kullanıcının kendi Spotify hesabında elle oluşturacağı playlistler için **arama niyeti ve görünür rekabet açısından araştırılmış fikirler** üretmeye hazırlanıyor. YouTube set/mix videoları keşif girdisidir; isimlendirme her zaman DJ/video başlığına kilitlenmemelidir. Önce insanların İngilizce yazabileceği genel ama anlamlı bir dinleme ihtiyacını (tema + tür, mood + kullanım bağlamı) ara; DJ/seri/tarih adını yalnızca ikincil arama ipucu olarak ekle.
+Bu repo, kullanıcının kendi Spotify hesabında elle oluşturacağı playlistler için **arama niyeti ve görünür rekabet açısından araştırılmış fikirler** üretmeye hazırlanıyor. YouTube set/mix videoları keşif girdisidir; isimlendirme her zaman DJ/video başlığına kilitlenmemelidir. Önce insanların İngilizce yazabileceği genel ama anlamlı bir dinleme ihtiyacını (tema + tür, mood + kullanım bağlamı) ara; DJ/seri/tarih adını yalnızca ikincil arama ipucu olarak ekle. İstisna (10 Kasım 2026 kullanıcı kararı): **tanınmış** bir DJ’in setinde birebir video başlığı playlist adı olarak önerilebilir; ölçüt ve sınırları `docs/DECISIONS.md` içindedir.
 
 Her yeni çalışmaya başlamadan önce `README.md`, `AGENTS.md`, `docs/DECISIONS.md`, `docs/MVP_KAPSAMI.md`, `docs/RESEARCH_PLAYBOOK.md`, `docs/RETROSPEKTIF_2026-11-04.md`, `docs/ORGANIK_BUYUME.md`, `docs/NEXT_RESEARCH_TASK.md`, `docs/PROJE_PLANI.md`, kod değiştireceksen `pilot/README.md` ve yalnız gerekiyorsa tarihsel pilot raporunu bu sırayla oku. Eski bir pilot raporunun dili ile en son kullanıcı kararı çelişirse **en yeni kullanıcı kararı** geçerlidir. Mevcut pilot, geniş arama talebi doğrulaması değil, tarihsel set-led denemedir.
 

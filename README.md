@@ -4,7 +4,7 @@ Playlister, YouTube’da **yükselmeye başlamış veya yükselme ihtimali olan*
 
 ## Güncel hedef
 
-**10 Kasım 2026 kullanıcı tanımı:** yükselen YouTube set/playlist videolarını bul, aynı talebi karşılayan başlıkla Spotify playlisti aç, aramadan organik takipçi kazan, yeterli takipçide submission ile gelir elde et. Yöntem: [`docs/ORGANIK_BUYUME.md`](docs/ORGANIK_BUYUME.md). “Aynı başlık” ile aşağıdaki 4 Kasım kararı arasındaki açık soru [`docs/DECISIONS.md`](docs/DECISIONS.md) içinde.
+**10 Kasım 2026 kullanıcı tanımı:** yükselen YouTube set/playlist videolarını bul, aynı talebi karşılayan başlıkla Spotify playlisti aç, aramadan organik takipçi kazan, yeterli takipçide submission ile gelir elde et. Yöntem: [`docs/ORGANIK_BUYUME.md`](docs/ORGANIK_BUYUME.md). Ad kuralı: tema videosunda ortak ifade, tanınmış DJ setinde birebir başlık ([`docs/DECISIONS.md`](docs/DECISIONS.md)).
 
 Sadece bir DJ’i tanıyanların arayacağı video başlıklarını playlist adı yapmak yeterli değil. Varsayılan öncelik; geniş talep ihtimali olan ama aşırı genel olmayan **anlaşılır tema + tür / kullanım bağlamı** arama niyetidir. DJ, seri, set veya tarih bilgisi yardımcı/ikincil olabilir. “House music” kadar geniş ve rekabetli ya da “yalnızca DJ X hayranı” kadar dar olmak tek başına iyi hedef değildir. Spotify arama hacmi mevcutmuş gibi davranmayız; arama potansiyelini gerekçeli sinyaller, rekabeti ise sınırlı ve doğru UI yöntemiyle gözlenen sonuçlar üzerinden ayrı anlatırız.
 

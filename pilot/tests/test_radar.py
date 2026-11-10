@@ -100,6 +100,28 @@ class Phrases(unittest.TestCase):
         self.assertTrue(q["creator_identity"] and q["exact_title"])
 
 
+class Naming(unittest.TestCase):
+    def _v(self, title, subs, ch="Some DJ"):
+        return rl.video_signal(vid(title=title, subs=subs, ch=ch, views=45000), TODAY)
+
+    def test_known_dj_set_takes_exact_title(self):
+        n = rl.naming_mode(self._v("TONI BA | Trip-Hop DJ Set | SECTION.", 120000), ["dark trip hop"])
+        self.assertEqual(n["mode"], "exact_title")
+
+    def test_set_known_through_autocomplete(self):
+        sug = {"some dj boiler room": {"yt_hits": 1, "google_hits": 0, "prefixes": ["x"]}}
+        self.assertEqual(rl.naming_mode(self._v("Some DJ live at Fabric | Trip Hop", 900), [], sug)["mode"], "exact_title")
+
+    def test_unknown_set_is_held_or_falls_back_to_theme(self):
+        v = self._v("Dark Trip-Hop | Live Set", 900)
+        self.assertEqual(rl.naming_mode(v, [])["mode"], "hold_unknown_set")
+        self.assertEqual(rl.naming_mode(v, ["dark trip hop"])["mode"], "theme")
+
+    def test_theme_video_and_offset_word(self):
+        self.assertEqual(rl.naming_mode(self._v("Dark Trip-Hop Mix // Sunset Drive", 900000), ["dark trip hop"])["mode"], "theme")
+        self.assertEqual(rl.naming_mode(self._v("Mindset Trip-Hop Mix", 900000), [])["mode"], "none")
+
+
 class ProfilesAndPick(unittest.TestCase):
     def test_default_profile_keeps_pilot_paths(self):
         self.assertTrue(profiles.candidates_file("downtempo").endswith("candidates.txt"))

@@ -1,6 +1,6 @@
 # Playlister pilot — rising YouTube sets/mixes → Spotify playlist ideas
 
-Goal (user, 2026-11-10): find long-form YouTube videos that are **rising or likely to rise**, extract the **searchable phrase** in their titles, and hand over a query package to check by hand on Spotify, so a playlist can be opened where people search and strong playlists are missing. Since the 2026-11-04 decision a playlist is named after the theme several channels share, not after one DJ or one video; the exact video title is kept only as a secondary check (open question in `../docs/DECISIONS.md`). Method: `../docs/ORGANIK_BUYUME.md`.
+Goal (user, 2026-11-10): find long-form YouTube videos that are **rising or likely to rise**, extract the **searchable phrase** in their titles, and hand over a query package to check by hand on Spotify, so a playlist can be opened where people search and strong playlists are missing. Naming (decided 2026-11-10): theme videos are named after the phrase several channels share, DJ sets of a known creator after the exact video title (`../docs/DECISIONS.md`). Method: `../docs/ORGANIK_BUYUME.md`.
 
 Started as a downtempo / trip hop pilot (2026-11-04); now profile-based. Everything is free: Google/YouTube suggest + `yt-dlp` (no API keys), Spotify public embed pages, Deezer public search API and MusicBrainz for track verification.
 
@@ -54,7 +54,9 @@ Per video: `lifetime_vpd` = views/age (estimate), `recent_vpd` = view gain since
 
 ### Title phrases (`opportunities.py`)
 
-Titles of `rising`/`breakout`/`early` videos are split at separators and turned into 2–5 word phrases. A phrase is kept when videos from **at least two channels** share it and it names the genre or a listening context. Levels follow `../AGENTS.md`: `medium_tail` (genre + modifier; the main candidates), `context_only` (mood phrase, kept only if autocomplete has it), `broad_baseline`, `creator_identity`. Each phrase gets a query package: one broad baseline, two medium-tail, one channel/set identity query and the exact video title. `spotify_checklist.md` is the worksheet for the manual Spotify UI check; the script never contacts Spotify and never states a competition result.
+Titles of `rising`/`breakout`/`early` videos are split at separators and turned into 2–5 word phrases. A phrase is kept when videos from **at least two channels** share it and it names the genre or a listening context. Levels follow `../AGENTS.md`: `medium_tail` (genre + modifier; the main candidates), `context_only` (mood phrase, kept only if autocomplete has it), `broad_baseline`, `creator_identity`. Each phrase gets a query package: one broad baseline, two medium-tail, one channel/set identity query and the exact video title. Naming rule (user decision 2026-11-10, `naming_mode` in `radar_lib.py`): a video whose title carries a shared phrase is a `theme` video and the playlist is named after the phrase; a DJ set (`dj set`, `live set`, `b2b`, `boiler room`, `live at` …) from a known creator (≥50,000 subscribers, or the channel name appears in autocomplete) gets `exact_title`; a set from an unknown creator with no shared phrase is `hold_unknown_set`. The exact-title candidates are listed in `set_title_candidates` and in their own worksheet section.
+
+`spotify_checklist.md` is the worksheet for the manual Spotify UI check; the script never contacts Spotify and never states a competition result.
 
 ### Query score (`score.py`, 0–100)
 

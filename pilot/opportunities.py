@@ -31,15 +31,31 @@ def build(day, profile=None):
     baselines = [b for b in baselines if len(b.split()) <= 3 and b.split()[-1] in ("mix", "playlist", "music")]
     ops = rl.mine_phrases(hot, genre, generic, sug)
     for o in ops:
+        o["naming"] = "theme"
         o["query_package"] = rl.query_package(o, genre, baselines)
         o["spotify_check"] = {"query_coverage": "unknown", "queries": []}     # filled in by hand, see worksheet
+    # Naming rule (user, 2026-11-10): theme videos -> shared phrase; known DJ sets -> the video's exact title.
+    themes = [o["phrase"] for o in ops if o["intent_level"] in ("medium_tail", "context_only")]
+    sets, modes = [], {}
+    for v in hot:
+        n = rl.naming_mode(v, themes, sug)
+        modes[n["mode"]] = modes.get(n["mode"], 0) + 1
+        if n["mode"] in ("exact_title", "hold_unknown_set"):
+            sets.append({**{k: v[k] for k in ("url", "title", "channel", "views", "age_days", "vpd", "vpd_basis", "ratio", "label")},
+                         "naming": n["mode"], "playlist_title": v["title"] if n["mode"] == "exact_title" else None,
+                         "evidence": {k: n[k] for k in ("subscribers", "known_by_subscribers", "autocomplete_with_channel_name")},
+                         "theme_alternatives": n["theme_phrases"],
+                         "spotify_check": {"query_coverage": "unknown", "queries": []}})
+    sets.sort(key=lambda s: (s["naming"] != "exact_title", -s["vpd"]))
     return {"date": day, "generated_on": datetime.date.today().isoformat(), "profile": profile or profiles.name(),
             "hot_videos": len(hot), "measured_videos": rising.get("measured", 0),
             "suggest_file": os.path.basename(files[-1]) if files else None,
             "limits": ["YouTube views and autocomplete are YouTube/Google interest, not Spotify search volume.",
                        "Spotify competition is NOT checked by this script; spotify_check stays unknown until the UI check is done.",
                        "vpd_basis=estimate is views/age from a single snapshot, not a measured slope."],
-            "opportunities": ops}
+            "naming_rule": "theme videos -> phrase shared by >=2 channels; DJ sets of a known creator -> exact video title; "
+                           "sets of an unknown creator are held (decision 2026-11-10, docs/DECISIONS.md)",
+            "naming_modes": modes, "opportunities": ops, "set_title_candidates": sets}
 
 
 def worksheet(res):
@@ -75,6 +91,28 @@ def worksheet(res):
         L += ["", "Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): ", "Playlist adı (tema öne, kanal adı ikincil): ", ""]
     if not res["opportunities"]:
         L.append("Bu snapshot’ta en az iki kanalın paylaştığı yükselen bir başlık ifadesi yok.")
+    L += ["", "# Birebir başlık adayları — DJ setleri", "",
+          "Kural (10 Kasım 2026 kararı): tema videosunda ortak ifade, **tanınmış** DJ setinde birebir video başlığı. "
+          f"“Tanınmış” vekil ölçütü: kanal {rl.KNOWN_SUBS:,}+ abone veya kanal adı autocomplete’te geçiyor. Bu, adın Spotify’da "
+          "arandığını kanıtlamaz; DJ adını Spotify arama kutusuna yazıp tamamlamaya ve aynı setin playlistine elle bak.", ""]
+    exact = [s for s in res["set_title_candidates"] if s["naming"] == "exact_title"]
+    held = [s for s in res["set_title_candidates"] if s["naming"] != "exact_title"]
+    for s in exact:
+        e = s["evidence"]
+        L += [f"## `{s['title'].replace('`', '')}`", "",
+              f"- [{s['channel']}]({s['url']}) — {s['views']:,} izlenme, {s['age_days']} gün, {s['vpd']:,}/gün "
+              f"({'ölçüm' if s['vpd_basis'] == 'measured' else 'tahmin'}), {s['label']}",
+              f"- Tanınmışlık kanıtı: {e['subscribers'] or 'bilinmiyor'} abone; autocomplete: {', '.join(e['autocomplete_with_channel_name']) or 'yok'}",
+              f"- Tema alternatifi: {', '.join('`' + t + '`' for t in s['theme_alternatives']) or 'yok'}", "",
+              "| Sorgu | Durum | Zaman / locale / oturum | Aynı set playlisti var mı (ad, sahip, takipçi) | Sınıf |", "|---|---|---|---|---|",
+              f"| `{s['title'].replace('|', '/')}` |  |  |  |  |", f"| `{s['channel']}` |  |  |  |  |", "",
+              "Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): ", ""]
+    if not exact:
+        L += ["Bu snapshot’ta tanınmış bir kanala ait yükselen DJ seti yok.", ""]
+    if held:
+        L += ["Bekletilen setler (kanalın tanındığına dair kanıt yok, ortak tema ifadesi de taşımıyor):", ""]
+        L += [f"- [{s['title']}]({s['url']}) — {s['channel']}, {s['evidence']['subscribers'] or '?'} abone, {s['vpd']:,}/gün" for s in held]
+        L.append("")
     return "\n".join(L) + "\n"
 
 
@@ -84,7 +122,7 @@ def main():
     ddir = profiles.day_dir(day)
     json.dump(res, open(os.path.join(ddir, "opportunities.json"), "w"), indent=1, ensure_ascii=False)
     open(os.path.join(ddir, "spotify_checklist.md"), "w").write(worksheet(res))
-    print(f"{day} {res['profile']}: {len(res['opportunities'])} phrases from {res['hot_videos']} hot videos")
+    print(f"{day} {res['profile']}: {len(res['opportunities'])} phrases from {res['hot_videos']} hot videos; naming modes {res['naming_modes']}")
     for o in res["opportunities"]:
         print(f"{o['intent_level']:16} ch={o['channels']} v={o['videos']} sug={'Y' if o['yt_suggest'] else '-'} | {o['phrase']} -> {o['query_package']['medium_tail']}")
 

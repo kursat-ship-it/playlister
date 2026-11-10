@@ -104,7 +104,7 @@ Playlist adı (tema öne, kanal adı ikincil):
 - Seviye: tema + tür (ana aday)
 - YouTube kanıtı: 3 video / 2 farklı kanal; etiketler {'breakout': 3}; toplam ~1,428 izlenme/gün; medyan izlenme/abone 59.7×
 - Autocomplete’te aynen geçiyor mu: YouTube + Google
-- Başlıklarda birlikte geçen bağlamlar: dark (2), night (1), study (1), midnight (1), noir (1), late (1)
+- Başlıklarda birlikte geçen bağlamlar: dark (2), late (1), night (1), noir (1), study (1), midnight (1)
 
 Kanıt videoları:
 - [The City Goes Quiet After Midnight | 1 Hour Instrumentals Noir Jazz & Trip Hop for Late Night Study](https://www.youtube.com/watch?v=AuwDtUjO77k) — Soul Silo, 10,957 izlenme, 24 gün, 457/gün (tahmin), breakout
@@ -149,7 +149,7 @@ Playlist adı (tema öne, kanal adı ikincil):
 - Seviye: tema + tür (ana aday)
 - YouTube kanıtı: 2 video / 2 farklı kanal; etiketler {'breakout': 1, 'early': 1}; toplam ~1,064 izlenme/gün; medyan izlenme/abone 43.0×
 - Autocomplete’te aynen geçiyor mu: yok
-- Başlıklarda birlikte geçen bağlamlar: noir (2), dark (2), jazz (2), sleep (1)
+- Başlıklarda birlikte geçen bağlamlar: noir (2), jazz (2), dark (2), sleep (1)
 
 Kanıt videoları:
 - [Dark Jazz, Noir Jazz & Downtempo Trip Hop    Music for Driving Alone at the Edge of Sleep](https://www.youtube.com/watch?v=k5r-f1cYtbU) — Veya Jazz, 3,174 izlenme, 5 gün, 635/gün (tahmin), early
@@ -239,7 +239,7 @@ Playlist adı (tema öne, kanal adı ikincil):
 - Seviye: geniş baseline (tek başına hedef değil)
 - YouTube kanıtı: 14 video / 7 farklı kanal; etiketler {'breakout': 10, 'early': 4}; toplam ~34,722 izlenme/gün; medyan izlenme/abone 3.5×
 - Autocomplete’te aynen geçiyor mu: YouTube + Google
-- Başlıklarda birlikte geçen bağlamlar: dark (12), jazz (12), noir (12), driving (3), rain (2), psychedelic (2)
+- Başlıklarda birlikte geçen bağlamlar: jazz (12), noir (12), dark (12), driving (3), rain (2), psychedelic (2)
 
 Kanıt videoları:
 - [Dark Jazz, Noir Jazz & Downtempo Trip-Hop // 4AM: Empty Highway, Low Fuel, No Destination](https://www.youtube.com/watch?v=2mC-ID5Cffo) — gguan musci, 78,834 izlenme, 5 gün, 15,767/gün (tahmin), breakout
@@ -300,4 +300,15 @@ Kanıt videoları:
 
 Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): 
 Playlist adı (tema öne, kanal adı ikincil): 
+
+
+# Birebir başlık adayları — DJ setleri
+
+Kural (10 Kasım 2026 kararı): tema videosunda ortak ifade, **tanınmış** DJ setinde birebir video başlığı. “Tanınmış” vekil ölçütü: kanal 50,000+ abone veya kanal adı autocomplete’te geçiyor. Bu, adın Spotify’da arandığını kanıtlamaz; DJ adını Spotify arama kutusuna yazıp tamamlamaya ve aynı setin playlistine elle bak.
+
+Bu snapshot’ta tanınmış bir kanala ait yükselen DJ seti yok.
+
+Bekletilen setler (kanalın tanındığına dair kanıt yok, ortak tema ifadesi de taşımıyor):
+
+- [ORGANIC HOUSE & DOWNTEMPO MIX | Musica Medicina para una Conexión profunda | Roma Wolfgang DJ Set](https://www.youtube.com/watch?v=bfLwj0dRLt0) — Roma Wolfgang, 613 abone, 997/gün
 

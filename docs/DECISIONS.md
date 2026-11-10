@@ -25,11 +25,19 @@ Bunun getirdiği değişiklikler:
 - **Tür kapsamı** koddaki tek türden (downtempo/trip hop) çıkarıldı: `pilot/profiles.py` ile house, techno, R&B, trap.
 - Değişmeyenler: yalnız öneri; Spotify hesabında yazma yok; Spotify rekabeti elle UI akışıyla; arama hacmi uydurulmaz; scheduler yok.
 
-### Açık soru — “aynı başlık” ile 4 Kasım kararı
+### Ad kuralı — “aynı başlık” ile 4 Kasım kararı (10 Kasım’da kullanıcı karar verdi)
 
 10 Kasım ifadesi “aynı başlıkla playlist” diyor; 4 Kasım 11:50 kararı ise yalnız DJ/seti tanıyanların arayacağı dar adları yetersiz bulmuştu. İkisi şu noktada ayrışır: video başlığı bir **tema** ise (`Dark Jazz & Trip-Hop // …`) başlığın aranan kısmını almak iki kararla da uyumludur; başlık bir **DJ/set kimliği** ise (`TONI BA | SECTION. | October 2026`) birebir kopyalamak 4 Kasım kararıyla çelişir.
 
-Kullanıcı bu soruyu yanıtlayana kadar araç ikisini de üretir ve hiçbirini sessizce seçmez: en az iki kanalın paylaştığı tema ifadesi ana adaydır; kanal/set kimliği ve birebir video başlığı her adayın sorgu paketinde ayrı satır olarak kontrol edilir. Yöntem: [`ORGANIK_BUYUME.md`](ORGANIK_BUYUME.md).
+**Kullanıcı kararı (10 Kasım 2026, 12:03 +03:00): “Videoya göre ikisi de.”** Tema videolarında ortak ifade, tanınmış DJ setlerinde birebir başlık önerilir; hangisinin hangisi olduğuna araç karar verir. Bu, 4 Kasım kararını daraltır: dar DJ adı hâlâ varsayılan değildir, ama DJ **tanınmışsa** birebir set başlığı geçerli bir addır.
+
+Aracın uygulaması (`pilot/radar_lib.py: naming_mode`):
+
+- `theme`: başlık, en az iki kanalın paylaştığı bir ifade taşıyor. Ad o ifadeyle başlar.
+- `exact_title`: başlık bir DJ seti (`dj set`, `live set`, `b2b`, `boiler room`, `live at` vb.) **ve** kanal tanınmış. Ad videonun birebir başlığıdır.
+- `hold_unknown_set`: set, ama kanalın tanındığına dair kanıt yok ve ortak tema da taşımıyor. Ad önerilmez.
+
+“Tanınmış” ölçütü bir ürün varsayımıdır, kullanıcı kararı değildir: kanal 50.000+ abone veya kanal adı YouTube/Google autocomplete’te geçiyor. Abone sayısı Spotify’da arandığının kanıtı değildir; eşik `KNOWN_SUBS` sabitiyle değiştirilebilir. Birebir başlık adaylarında da aynı setin Spotify’da playlisti olup olmadığı elle kontrol edilir (Brandan Duke örneği). Yöntem: [`ORGANIK_BUYUME.md`](ORGANIK_BUYUME.md).
 
 ### Gelir modeli notu
 

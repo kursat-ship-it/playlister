@@ -254,6 +254,39 @@ def mine_phrases(videos, genre_re, generic, suggest_agg=None, min_channels=2, to
     return kept[:top]
 
 
+# ---------- naming mode (user decision 2026-11-10: theme phrase for theme videos, exact title for known DJ sets) ----------
+
+SET_RE = re.compile(r"\b(?:dj[\s\-]?set|live[\s\-]?set|vinyl set|b2b|boiler room|essential mix|live (?:at|from|in)|set)\b|\s@\s", re.I)
+KNOWN_SUBS = 50_000        # proxy for "people know this name"; it is not search demand
+
+
+def identity_evidence(v, suggest_agg=None):
+    """Why (if at all) a video's own name could be searched for: is it a DJ set, and is the creator known?"""
+    name = " ".join(tokens(v.get("channel") or ""))
+    hits = [q for q in (suggest_agg or {}) if len(name) >= 4 and name in " ".join(tokens(q))] if name else []
+    return {"set_like": bool(SET_RE.search(v["title"])), "subscribers": v.get("subscribers"),
+            "known_by_subscribers": (v.get("subscribers") or 0) >= KNOWN_SUBS,
+            "autocomplete_with_channel_name": sorted(hits)[:5]}
+
+
+def naming_mode(v, theme_phrases=(), suggest_agg=None):
+    """exact_title : a DJ set from a known creator -> the video's own title is what fans would search.
+    theme        : the title carries a phrase shared by several channels -> name the playlist after that phrase.
+    hold_unknown_set : a set, but nothing shows the creator is known and no shared theme -> not a naming basis yet.
+    none         : neither."""
+    ev = identity_evidence(v, suggest_agg)
+    themes = [p for p in theme_phrases if p in title_phrases(v["title"])]
+    if ev["set_like"] and (ev["known_by_subscribers"] or ev["autocomplete_with_channel_name"]):
+        mode = "exact_title"
+    elif themes:
+        mode = "theme"
+    elif ev["set_like"]:
+        mode = "hold_unknown_set"
+    else:
+        mode = "none"
+    return {"mode": mode, "theme_phrases": themes, **ev}
+
+
 def query_package(row, genre_re, baseline_pool=()):
     """AGENTS.md rule 2: one broad baseline, two medium-tail, one creator/set identity query for the Spotify UI check."""
     p = row["phrase"]

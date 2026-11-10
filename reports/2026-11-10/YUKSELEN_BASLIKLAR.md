@@ -40,6 +40,10 @@ Geniş baseline olarak çıkan `downtempo trip hop`, `downtempo music`, `trip ho
 
 **Zayıf kanıt:** `tribal downtempo`, `downtempo desert`, `trip hop music for driving alone` ikişer videoya dayanıyor ve autocomplete’te yok. İzlenme/abone oranları yüksek olduğu için listede kalıyorlar; şimdilik `yetersiz kanıt`.
 
+## Ad kuralına göre dağılım
+
+10 Kasım kararına göre (tema videosunda ortak ifade, tanınmış DJ setinde birebir başlık) 69 videonun 40’ı `theme`, 28’i hiçbir ada temel olmuyor, 1’i bekletilen tanınmamış kanal seti. Bu snapshot’ta **birebir başlık adayı yok**: downtempo/trip hop sorgularında yükselen videolar DJ seti değil tema videosu. House ve techno profillerinde bu oranın değişmesi beklenir, ama henüz çalıştırılmadılar.
+
 ## Sıradaki adımlar
 
 1. Kendi bilgisayarında `cd pilot && ./run_daily.sh` çalıştır. 4 Kasım’dan bu yana geçen süre, 1.007 video için gerçek hız ve ivmeyi verir.
