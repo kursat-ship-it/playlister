@@ -22,7 +22,7 @@ Started as a downtempo / trip hop pilot (2026-11-04); now profile-based. Everyth
 | 5 | `rising.py [date]` | `data/<date>/rising.json`, `rising.csv` — every on-genre long video labelled `rising` / `breakout` / `early` / `steady` / `fading` |
 | 6 | `opportunities.py [date]` | `data/<date>/opportunities.json`, `spotify_checklist.md` — title phrases shared by ≥2 channels, each with a query package |
 
-Steps 1, 2 and 4 use the network. Steps 1b, 3, 5 and 6 are offline and can be rerun on any old date folder.
+Steps 1, 2 and 4 use the network. If YouTube answers video pages with its "Sign in to confirm you're not a bot" check (seen on 2026-11-10 from a cloud container after ~35 videos), `yt_scan.py` stops after 8 refusals, saves what it has, exits non-zero so the later steps do not run on a partial snapshot, and continues from the same point on the next run. The check is not worked around; run from a home connection. Steps 1b, 3, 5 and 6 are offline and can be rerun on any old date folder.
 
 Query list: `candidates.txt` (one query per line, curated from suggest output — edit freely).
 
