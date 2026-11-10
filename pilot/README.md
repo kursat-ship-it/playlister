@@ -1,6 +1,12 @@
-# Playlister pilot — downtempo / trip hop, English-speaking market (2026-11)
+# Playlister pilot — rising YouTube sets/mixes → Spotify playlist ideas
 
-Goal: find YouTube videos/queries with **positive demand momentum** where **Spotify competition is weak**, then open Spotify playlists that mirror those videos. Everything is free: Google/YouTube suggest + `yt-dlp` (no API keys), Spotify public embed pages, Deezer public search API and MusicBrainz for track verification.
+Goal (user, 2026-11-10): find long-form YouTube videos that are **rising or likely to rise**, extract the **searchable phrase** in their titles, and hand over a query package to check by hand on Spotify, so a playlist can be opened where people search and strong playlists are missing. Since the 2026-11-04 decision a playlist is named after the theme several channels share, not after one DJ or one video; the exact video title is kept only as a secondary check (open question in `../docs/DECISIONS.md`). Method: `../docs/ORGANIK_BUYUME.md`.
+
+Started as a downtempo / trip hop pilot (2026-11-04); now profile-based. Everything is free: Google/YouTube suggest + `yt-dlp` (no API keys), Spotify public embed pages, Deezer public search API and MusicBrainz for track verification.
+
+## Genre profiles
+
+`PROFILE` selects the genre (`profiles.py`): `downtempo` (default), `house`, `techno`, `rnb`, `trap`. The default keeps the pilot paths (`candidates.txt`, `data/<date>/`); any other profile uses `candidates_<profile>.txt` and `data/<profile>/<date>/`. `data/video_snapshots.csv` is shared. Only `downtempo` has been run so far; the other profiles' prefix lists and title filters are untested against live data, so read the first `rising.csv` critically.
 
 ## Pipeline (YouTube demand side)
 
@@ -8,10 +14,15 @@ Goal: find YouTube videos/queries with **positive demand momentum** where **Spot
 
 | Step | Script | Output |
 |---|---|---|
-| 1 | `suggest.py` | `data/suggest_<date>.json` — 388 prefixes × YouTube + Google autocomplete |
+| 1 | `suggest.py` | `data/suggest_<date>.json` — profile prefixes (388 for downtempo) × YouTube + Google autocomplete |
+| 1b | `pick_candidates.py` | drafts `candidates_<profile>.txt` from autocomplete if the file does not exist; never overwrites |
 | 2 | `yt_scan.py` | `data/<date>/searches.json`, `video_details.json`; appends `data/video_snapshots.csv` (daily view log → real view-velocity slopes after a few days) |
 | 3 | `score.py [date]` | `data/<date>/metrics.csv`, `ranking.json` |
 | 4 | `comments.py [N] [date]` | `data/<date>/comments.json` (+ `comments_raw.json`) for the top-N queries; then `score.py` is rerun |
+| 5 | `rising.py [date]` | `data/<date>/rising.json`, `rising.csv` — every on-genre long video labelled `rising` / `breakout` / `early` / `steady` / `fading` |
+| 6 | `opportunities.py [date]` | `data/<date>/opportunities.json`, `spotify_checklist.md` — title phrases shared by ≥2 channels, each with a query package |
+
+Steps 1, 2 and 4 use the network. Steps 1b, 3, 5 and 6 are offline and can be rerun on any old date folder.
 
 Query list: `candidates.txt` (one query per line, curated from suggest output — edit freely).
 
@@ -21,13 +32,31 @@ Query list: `candidates.txt` (one query per line, curated from suggest output �
 cd pilot
 chmod +x run_daily.sh
 ./run_daily.sh                 # needs python3 + internet only
-# daily cron (09:00 local):
-# 0 9 * * * /path/to/pilot/run_daily.sh >> /path/to/pilot/daily.log 2>&1
+PROFILE=house ./run_daily.sh   # another genre
+python3 -m unittest discover -s tests   # offline tests, stdlib only
 ```
 
-Daily logging matters: `video_snapshots.csv` grows by one snapshot per video per day, so velocity becomes a measured slope instead of a views/age estimate.
+Repeat runs matter: `video_snapshots.csv` grows by one snapshot per video per run day, so velocity becomes a measured slope instead of a views/age estimate. Run it by hand every few days. No cron line is shipped: `../AGENTS.md` asks for a platform-policy check before any scheduler.
 
-### Score (0–100)
+### Rising videos (`rising.py`, logic in `radar_lib.py`)
+
+Per video: `lifetime_vpd` = views/age (estimate), `recent_vpd` = view gain since the previous snapshot per day (measured), `accel` = `recent_vpd` / the speed before it, `ratio` = views/subscribers.
+
+| Label | Rule |
+|---|---|
+| `fading` | ≥3 snapshots and the last window is under half the speed of the one before |
+| `rising` | measured, ≥300 views/day, `accel` ≥ 1.2 |
+| `breakout` | ≤30 days old, ≥5,000 views, ≥300/day, and views ≥ 2× subscribers or ≥3,000/day |
+| `early` | ≤14 days old, ≥300/day, views ≥ 0.5× subscribers |
+| `steady` | everything else |
+
+`score` (sort key, 0–100) = 45·speed + 25·ratio + 15·freshness + 15·acceleration; without a second snapshot the acceleration part is 0. `vpd_basis` says whether the speed is `measured` or an `estimate`.
+
+### Title phrases (`opportunities.py`)
+
+Titles of `rising`/`breakout`/`early` videos are split at separators and turned into 2–5 word phrases. A phrase is kept when videos from **at least two channels** share it and it names the genre or a listening context. Levels follow `../AGENTS.md`: `medium_tail` (genre + modifier; the main candidates), `context_only` (mood phrase, kept only if autocomplete has it), `broad_baseline`, `creator_identity`. Each phrase gets a query package: one broad baseline, two medium-tail, one channel/set identity query and the exact video title. `spotify_checklist.md` is the worksheet for the manual Spotify UI check; the script never contacts Spotify and never states a competition result.
+
+### Query score (`score.py`, 0–100)
 
 Score = 20·Demand + 10·Supply + 15·Velocity + 15·MultiChannel + 15·Outlier + 25·CommentDemand
 - Demand = 0.5·[in YT suggest] + 0.25·[in Google suggest] + 0.25·min(suggest_hits/5, 1)

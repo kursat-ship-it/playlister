@@ -1,6 +1,6 @@
 # Karar kaydı
 
-Son güncelleme: 4 Kasım 2026
+Son güncelleme: 10 Kasım 2026
 
 Bu dosya kullanıcı tarafından belirlenen tercihleri, ürün varsayımlarından ayrı tutar. Daha yeni açık kullanıcı kararı olduğunda kayıt güncellenir; tarihsel pilot bulguları bu tercihlerin yerine geçmez.
 
@@ -13,6 +13,27 @@ Bu dosya kullanıcı tarafından belirlenen tercihleri, ürün varsayımlarında
 - **Rekabet kontrolü:** Spotify’da sorguyu arama alanına yaz, sonuçlar gelince **Playlists** sekmesine tıkla ve yalnız playlist sonuçlarını incele.
 - **Arama niyeti:** 4 Kasım 11:50 geri bildirimiyle, yalnız DJ veya belirli seti tanıyanların arayacağı çok dar adlar yetersiz bulundu. Tercih, daha çok kişinin arayabileceği anlaşılır playlist arama niyeti ve bunun yanında düşük **gözlemlenmiş** rekabet. Genel ama aşırı rekabetli tür sözcüğü ile anlamsız derecede dar bir ad arasında gerçek bir orta alan aranmalı. DJ/set adı yardımcı unsurdur, zorunlu ana ad değildir.
 - **İş modeli bağlamı:** Kullanıcı sanatçılardan playlist submission almayı kendisi yürütür; bu MVP submission sistemi, ödeme akışı veya otomatik müzik kararı içermez.
+
+## 10 Kasım 2026 — kullanıcının hedef tanımı
+
+Kullanıcının kendi ifadesiyle hedef: YouTube’da **popüler olmaya başlamış veya popüler olma şansı olan** set/playlist videolarını bulmak, **aynı başlıkla** Spotify playlisti açıp bu talepten faydalanmak, arayan kişinin listeyi bulup takip etmesiyle organik takipçi kazanmak ve yeterli takipçiye ulaşınca sanatçı submission’larıyla gelir elde etmek. Kullanıcı reponun bu hedefe göre **geliştirilmesini** istedi.
+
+Bunun getirdiği değişiklikler:
+
+- **Kod yazmak artık kapsamda.** “Uygulama kodu yerine manuel pilot” yönlendirmesi bu talimatla değişti. `pilot/` hattı hedefin aracıdır.
+- **Video düzeyinde yükseliş** birinci sınıf sinyal oldu: `pilot/rising.py` (`rising` / `breakout` / `early` / `fading`).
+- **Tür kapsamı** koddaki tek türden (downtempo/trip hop) çıkarıldı: `pilot/profiles.py` ile house, techno, R&B, trap.
+- Değişmeyenler: yalnız öneri; Spotify hesabında yazma yok; Spotify rekabeti elle UI akışıyla; arama hacmi uydurulmaz; scheduler yok.
+
+### Açık soru — “aynı başlık” ile 4 Kasım kararı
+
+10 Kasım ifadesi “aynı başlıkla playlist” diyor; 4 Kasım 11:50 kararı ise yalnız DJ/seti tanıyanların arayacağı dar adları yetersiz bulmuştu. İkisi şu noktada ayrışır: video başlığı bir **tema** ise (`Dark Jazz & Trip-Hop // …`) başlığın aranan kısmını almak iki kararla da uyumludur; başlık bir **DJ/set kimliği** ise (`TONI BA | SECTION. | October 2026`) birebir kopyalamak 4 Kasım kararıyla çelişir.
+
+Kullanıcı bu soruyu yanıtlayana kadar araç ikisini de üretir ve hiçbirini sessizce seçmez: en az iki kanalın paylaştığı tema ifadesi ana adaydır; kanal/set kimliği ve birebir video başlığı her adayın sorgu paketinde ayrı satır olarak kontrol edilir. Yöntem: [`ORGANIK_BUYUME.md`](ORGANIK_BUYUME.md).
+
+### Gelir modeli notu
+
+Submission’ı kullanıcı yürütür; repo bu akışı içermez. Spotify koşulları yerleşim karşılığı ödeme almayı yasaklar; izinli yol değerlendirme/geri bildirim için ödeme yapan platformlardır. Ayrıntı ve belirsizlikler `ORGANIK_BUYUME.md` içinde.
 
 ## Ürün varsayımları (kullanıcı kararı değil)
 

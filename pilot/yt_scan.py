@@ -10,9 +10,10 @@ Also appends every view count to data/video_snapshots.csv so daily reruns build 
 import json, os, sys, time, random, datetime, csv, urllib.parse, threading
 from concurrent.futures import ThreadPoolExecutor
 import yt_dlp
+import profiles
 BASE = os.path.dirname(os.path.abspath(__file__))
 TODAY = datetime.date.today().isoformat()
-DDIR = os.path.join(BASE, "data", TODAY); os.makedirs(DDIR, exist_ok=True)
+DDIR = profiles.day_dir(TODAY); os.makedirs(DDIR, exist_ok=True)
 CACHE_F = os.path.join(DDIR, "video_details.json")
 FLAT = dict(quiet=True, no_warnings=True, extract_flat="in_playlist", skip_download=True)
 SP = {"M": "CAMSBAgEGAI%3D", "Y": "CAMSBAgFGAI%3D"}
@@ -54,7 +55,7 @@ def detail(vid):
     return info
 
 def main():
-    qs = [l.strip() for l in open(os.path.join(BASE, "candidates.txt")) if l.strip() and not l.startswith("#")]
+    qs = [l.strip() for l in open(profiles.candidates_file()) if l.strip() and not l.startswith("#")]
     out_f = os.path.join(DDIR, "searches.json")
     out = json.load(open(out_f)) if os.path.exists(out_f) else {}
     for qi, q in enumerate(qs):
@@ -74,7 +75,7 @@ def main():
         json.dump(out, open(out_f, "w")); json.dump(cache, open(CACHE_F, "w"))
         print(f"[{qi+1}/{len(qs)}] {q}: R={len(res['R'] or [])} M={len(res['M'] or [])} Y={len(res['Y'] or [])} details={len(ids)} cache={len(cache)}", flush=True)
     # snapshot log for future true-slope measurement
-    snap = os.path.join(BASE, "data", "video_snapshots.csv"); new = not os.path.exists(snap)
+    snap = profiles.snapshots_file(); new = not os.path.exists(snap)
     done = set()
     if not new:
         done = {(r[0], r[1]) for r in csv.reader(open(snap))}

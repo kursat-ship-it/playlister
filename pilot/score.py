@@ -4,18 +4,19 @@ Usage: python score.py [YYYY-MM-DD]   -> data/<date>/metrics.csv, data/<date>/ra
 Comment demand (if data/<date>/comments.json exists, made by comments.py) is merged in.
 """
 import json, os, sys, glob, csv, math, re, datetime, statistics as st
+import profiles
 BASE = os.path.dirname(os.path.abspath(__file__))
 DAY = sys.argv[1] if len(sys.argv) > 1 else datetime.date.today().isoformat()
-DDIR = os.path.join(BASE, "data", DAY)
+DDIR = profiles.day_dir(DAY)
 S = json.load(open(f"{DDIR}/searches.json")); C = json.load(open(f"{DDIR}/video_details.json"))
-sug_files = sorted(glob.glob(f"{BASE}/data/suggest_*.json"))
+sug_files = sorted(glob.glob(f"{profiles.data_root()}/suggest_*.json"))
 SUG = json.load(open(sug_files[-1]))["agg"] if sug_files else {}
 COM = json.load(open(f"{DDIR}/comments.json")) if os.path.exists(f"{DDIR}/comments.json") else {}
 today = datetime.date.fromisoformat(DAY)
 MIN_DUR = 15 * 60
-GENRE = re.compile(r"trip[\s\-]?hop|down[\s\-]?tempo", re.I)   # pilot genre relevance filter on titles
+GENRE = profiles.title_re()   # genre relevance filter on titles (per profile)
 
-GENERIC = {"mix", "music", "playlist", "trip", "hop", "triphop", "downtempo", "for", "the", "&", "songs", "and"}
+GENERIC = profiles.generic_tokens()
 SYN = {"90s": r"90", "r&b": r"r&b|rnb|r ?n ?b", "rainy": r"rain", "coffee": r"coffee|caf[eé]", "cafe": r"coffee|caf[eé]",
        "shop": r"shop|house|caf[eé]", "drive": r"driv", "vocals": r"vocal", "female": r"female|women|woman|her ",
        "japanese": r"japan|tokyo|city pop", "lofi": r"lo-?fi", "study": r"study|studying", "work": r"work|focus|productiv"}

@@ -1,0 +1,1271 @@
+{
+ "date": "2026-11-04",
+ "generated_on": "2026-11-10",
+ "profile": "downtempo",
+ "hot_videos": 69,
+ "measured_videos": 0,
+ "suggest_file": "suggest_2026-11-04.json",
+ "limits": [
+  "YouTube views and autocomplete are YouTube/Google interest, not Spotify search volume.",
+  "Spotify competition is NOT checked by this script; spotify_check stays unknown until the UI check is done.",
+  "vpd_basis=estimate is views/age from a single snapshot, not a measured slope."
+ ],
+ "opportunities": [
+  {
+   "phrase": "noir jazz downtempo trip hop",
+   "intent_level": "medium_tail",
+   "channels": 5,
+   "videos": 11,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 9,
+    "early": 2
+   },
+   "sum_vpd": 31634,
+   "median_ratio": 3.1,
+   "strength": 44.2,
+   "yt_suggest": false,
+   "google_suggest": false,
+   "suggest_variants": [
+    "dark jazz noir jazz & downtempo trip-hop"
+   ],
+   "contexts": [
+    [
+     "dark",
+     11
+    ],
+    [
+     "driving",
+     3
+    ],
+    [
+     "rain",
+     2
+    ],
+    [
+     "night",
+     2
+    ],
+    [
+     "sleep",
+     1
+    ],
+    [
+     "road",
+     1
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=2mC-ID5Cffo",
+     "title": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // 4AM: Empty Highway, Low Fuel, No Destination",
+     "channel": "gguan musci",
+     "views": 78834,
+     "age_days": 5,
+     "vpd": 15767,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 4.5,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=9DfUS5g6XO0",
+     "title": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // Drifting Alone Through Rain-Soaked Streets",
+     "channel": "gguan musci",
+     "views": 50914,
+     "age_days": 13,
+     "vpd": 3916,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 2.9,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=k5r-f1cYtbU",
+     "title": "Dark Jazz, Noir Jazz & Downtempo Trip Hop    Music for Driving Alone at the Edge of Sleep",
+     "channel": "Veya Jazz",
+     "views": 3174,
+     "age_days": 5,
+     "vpd": 635,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 18.2,
+     "label": "early"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VUHVvSTo4Sk",
+     "title": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // 4AM: One Road, One Car, One Song",
+     "channel": "gguan musci",
+     "views": 42017,
+     "age_days": 15,
+     "vpd": 2801,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 2.4,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=8wKwn3Tsyv4",
+     "title": "Dark Jazz, Noir Jazz & Downtempo Trip Hop    Music for Driving Alone Toward Nothing in Particular",
+     "channel": "BLACKNOTE JAZZ",
+     "views": 11586,
+     "age_days": 27,
+     "vpd": 429,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 67.8,
+     "label": "breakout"
+    }
+   ],
+   "query_package": {
+    "broad_baseline": "downtempo mix",
+    "medium_tail": [
+     "noir jazz downtempo trip hop",
+     "dark jazz noir jazz & downtempo trip-hop"
+    ],
+    "creator_identity": "gguan musci dark jazz",
+    "exact_title": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // 4AM: Empty Highway, Low Fuel, No Destination"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "dark trip hop",
+   "intent_level": "medium_tail",
+   "channels": 5,
+   "videos": 7,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 5,
+    "early": 2
+   },
+   "sum_vpd": 6164,
+   "median_ratio": 12.1,
+   "strength": 44.1,
+   "yt_suggest": true,
+   "google_suggest": true,
+   "suggest_variants": [
+    "late night trip hop dark jazz",
+    "trip hop dark",
+    "trip hop mix dark",
+    "dark jazz & late night trip hop",
+    "late night trip hop and dark jazz"
+   ],
+   "contexts": [
+    [
+     "psychedelic",
+     1
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=ppYAfIHtrh4",
+     "title": "Gorillaz Demon Days Era Vibe – Dark Trip-Hop AI | Psycho Mix - Gorillaz Inspired",
+     "channel": "Byose Trip",
+     "views": 48549,
+     "age_days": 27,
+     "vpd": 1798,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 175.3,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0kYYY8oxBiA",
+     "title": "Gorillaz Demon Days Era Vibe – Dark Trip-Hop AI | Psycho Mix – Gorillaz Inspired",
+     "channel": "Az Neon Blade",
+     "views": 29591,
+     "age_days": 26,
+     "vpd": 1138,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 244.6,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xPIy34T1dfc",
+     "title": "Psycho Beautiful Misfires – Gorillaz-Inspired Dark Trip-Hop | Heavy Bass & Alternative Hip-Hop",
+     "channel": "Solvantis Tomorrow",
+     "views": 4515,
+     "age_days": 12,
+     "vpd": 376,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 132.8,
+     "label": "early"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=27jjffMT1yI",
+     "title": "Psycho Unclaimed Hours – Gorillaz-Inspired Dark Trip-Hop | Heavy Bass & Alternative Hip-Hop",
+     "channel": "Kinetic Void",
+     "views": 12949,
+     "age_days": 13,
+     "vpd": 996,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 12.1,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6ecPoO-fqE0",
+     "title": "Gorillaz Demon Days Type Vibes | Dark Trip-Hop Mix | Psychedelic Alternative Hip-Hop",
+     "channel": "Dark Trip-Hop",
+     "views": 24710,
+     "age_days": 25,
+     "vpd": 988,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 11.1,
+     "label": "breakout"
+    }
+   ],
+   "narrower_variants": [
+    "gorillaz inspired dark trip hop"
+   ],
+   "query_package": {
+    "broad_baseline": "trip hop mix",
+    "medium_tail": [
+     "dark trip hop",
+     "late night trip hop dark jazz"
+    ],
+    "creator_identity": "Byose Trip gorillaz demon days era vibe",
+    "exact_title": "Gorillaz Demon Days Era Vibe – Dark Trip-Hop AI | Psycho Mix - Gorillaz Inspired"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "organic downtempo",
+   "intent_level": "medium_tail",
+   "channels": 3,
+   "videos": 4,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 4
+   },
+   "sum_vpd": 4775,
+   "median_ratio": 3.7,
+   "strength": 26.1,
+   "yt_suggest": false,
+   "google_suggest": false,
+   "suggest_variants": [
+    "organic downtempo mix",
+    "organic downtempo music",
+    "downtempo organic",
+    "downtempo organic house",
+    "downtempo organic house mix"
+   ],
+   "contexts": [
+    [
+     "psychedelic",
+     1
+    ],
+    [
+     "sunset",
+     1
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=T_cVvLRcUy4",
+     "title": "Petrichor (Mix) [Organic Downtempo - Tribal - Nature - Psychedelic Folktronica]",
+     "channel": "Shivebound",
+     "views": 52612,
+     "age_days": 21,
+     "vpd": 2505,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 18.9,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=OjPvqLQQCnE",
+     "title": "Ranii - Forest Sunset | Grounding Organic & Downtempo Flow Mix | Gentle Yoga & Movement",
+     "channel": "Fireranii",
+     "views": 18649,
+     "age_days": 12,
+     "vpd": 1554,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 3.1,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=nxQDGbrbrx0",
+     "title": "Wildwood (Mix) [Folktronica - Organic Downtempo - Tribal]",
+     "channel": "Shivebound",
+     "views": 6657,
+     "age_days": 17,
+     "vpd": 392,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 2.4,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=cacpeubbWM4",
+     "title": "Inner Peace [Folktronica - Chillout - Healing - Meditation - Organic Downtempo]",
+     "channel": "Vantangle",
+     "views": 7771,
+     "age_days": 24,
+     "vpd": 324,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 4.3,
+     "label": "breakout"
+    }
+   ],
+   "query_package": {
+    "broad_baseline": "downtempo mix",
+    "medium_tail": [
+     "organic downtempo",
+     "organic downtempo mix"
+    ],
+    "creator_identity": "Shivebound petrichor",
+    "exact_title": "Petrichor (Mix) [Organic Downtempo - Tribal - Nature - Psychedelic Folktronica]"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "psychedelic trip hop",
+   "intent_level": "medium_tail",
+   "channels": 2,
+   "videos": 5,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 5
+   },
+   "sum_vpd": 20792,
+   "median_ratio": 11.2,
+   "strength": 42.5,
+   "yt_suggest": true,
+   "google_suggest": true,
+   "suggest_variants": [
+    "trip hop psychedelic",
+    "trip hop psychedelic composure",
+    "trip hop psychedelic legends",
+    "trip hop psychedelic legends vol 4",
+    "late night trip hop psychedelic"
+   ],
+   "contexts": [
+    [
+     "deep",
+     4
+    ],
+    [
+     "chill",
+     4
+    ],
+    [
+     "slow",
+     2
+    ],
+    [
+     "underground",
+     2
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=oamN8CNCzKg",
+     "title": "420 Chill Music | Deep Dub • Psychedelic Trip-Hop Reggae • After Hour Smoke Session",
+     "channel": "Infinite Bars",
+     "views": 287911,
+     "age_days": 18,
+     "vpd": 15995,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 82.3,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=_ps2T931HJk",
+     "title": "420 Chill Music | Deep Underground Dub • Psychedelic Trip-Hop Reggae • Slow Burn Session",
+     "channel": "Infinite Bars",
+     "views": 39347,
+     "age_days": 16,
+     "vpd": 2459,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 11.2,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=vc56AxbINQA",
+     "title": "420 Chill Music | Deep Dub • Psychedelic Trip-Hop Reggae • Take it Slow, Let it Flow",
+     "channel": "Infinite Bars",
+     "views": 11929,
+     "age_days": 8,
+     "vpd": 1491,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 3.4,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=h-Thuu1xHJI",
+     "title": "Dune got me grooving | Psychedelic Trip-Hop & Downtempo Desert rock",
+     "channel": "COSMIC DUNE ODYSSEY",
+     "views": 5425,
+     "age_days": 16,
+     "vpd": 339,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 22.9,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=FzNGTAJTbpA",
+     "title": "420 Chill Music | Deep Dub • Psychedelic Trip-Hop Reggae • Underground Gaming Sessions",
+     "channel": "Infinite Bars",
+     "views": 10151,
+     "age_days": 20,
+     "vpd": 508,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 2.9,
+     "label": "breakout"
+    }
+   ],
+   "query_package": {
+    "broad_baseline": "trip hop mix",
+    "medium_tail": [
+     "psychedelic trip hop",
+     "trip hop psychedelic"
+    ],
+    "creator_identity": "Infinite Bars 420 chill music",
+    "exact_title": "420 Chill Music | Deep Dub • Psychedelic Trip-Hop Reggae • After Hour Smoke Session"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "jazz trip hop",
+   "intent_level": "medium_tail",
+   "channels": 2,
+   "videos": 3,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 3
+   },
+   "sum_vpd": 1428,
+   "median_ratio": 59.7,
+   "strength": 25.4,
+   "yt_suggest": true,
+   "google_suggest": true,
+   "suggest_variants": [
+    "trip hop jazz",
+    "trip hop jazz mix",
+    "late night jazz trip hop downtempo mix",
+    "late night trip hop sensual lounge jazz",
+    "late night trip hop hypnotic slow jazz"
+   ],
+   "contexts": [
+    [
+     "dark",
+     2
+    ],
+    [
+     "night",
+     1
+    ],
+    [
+     "study",
+     1
+    ],
+    [
+     "midnight",
+     1
+    ],
+    [
+     "noir",
+     1
+    ],
+    [
+     "late",
+     1
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=AuwDtUjO77k",
+     "title": "The City Goes Quiet After Midnight | 1 Hour Instrumentals Noir Jazz & Trip Hop for Late Night Study",
+     "channel": "Soul Silo",
+     "views": 10957,
+     "age_days": 24,
+     "vpd": 457,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 608.7,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Zrl_bV4mp2o",
+     "title": "Dark Jazz & Trip-Hop // Rain on the Copper Sill | Playlist",
+     "channel": "Copper Rain Radio",
+     "views": 5728,
+     "age_days": 10,
+     "vpd": 573,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 59.7,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ycvMsNWjRFA",
+     "title": "Dark Jazz & Trip-Hop // One Lamp Across the Alley | Playlist",
+     "channel": "Copper Rain Radio",
+     "views": 5578,
+     "age_days": 14,
+     "vpd": 398,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 58.1,
+     "label": "breakout"
+    }
+   ],
+   "query_package": {
+    "broad_baseline": "trip hop mix",
+    "medium_tail": [
+     "jazz trip hop",
+     "trip hop jazz"
+    ],
+    "creator_identity": "Soul Silo the city goes quiet after midnight",
+    "exact_title": "The City Goes Quiet After Midnight | 1 Hour Instrumentals Noir Jazz & Trip Hop for Late Night Study"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "tribal downtempo",
+   "intent_level": "medium_tail",
+   "channels": 2,
+   "videos": 2,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 2
+   },
+   "sum_vpd": 3177,
+   "median_ratio": 210.7,
+   "strength": 19.5,
+   "yt_suggest": false,
+   "google_suggest": false,
+   "suggest_variants": [
+    "tribal downtempo mix",
+    "tribal forest downtempo"
+   ],
+   "contexts": [
+    [
+     "deep",
+     1
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=eoH0SYxw7p8",
+     "title": "KUNDALINI FIRE 🐍 Sacred Serpent Rising | Hypnotic Tantric Tribal Downtempo",
+     "channel": "Tulava Fire Ritual",
+     "views": 68442,
+     "age_days": 30,
+     "vpd": 2281,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 324.4,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=udVLtOIpokI",
+     "title": "Mystical Forest Music 🌿 Deep Tribal Downtempo for Relaxation & Meditation",
+     "channel": "Viryava | Sacred Forest Music",
+     "views": 25991,
+     "age_days": 29,
+     "vpd": 896,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 97.0,
+     "label": "breakout"
+    }
+   ],
+   "query_package": {
+    "broad_baseline": "downtempo mix",
+    "medium_tail": [
+     "tribal downtempo",
+     "tribal downtempo mix"
+    ],
+    "creator_identity": "Tulava Fire Ritual kundalini fire sacred serpent rising",
+    "exact_title": "KUNDALINI FIRE 🐍 Sacred Serpent Rising | Hypnotic Tantric Tribal Downtempo"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "trip hop music for driving alone",
+   "intent_level": "medium_tail",
+   "channels": 2,
+   "videos": 2,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 1,
+    "early": 1
+   },
+   "sum_vpd": 1064,
+   "median_ratio": 43.0,
+   "strength": 15.5,
+   "yt_suggest": false,
+   "google_suggest": false,
+   "suggest_variants": [],
+   "contexts": [
+    [
+     "noir",
+     2
+    ],
+    [
+     "dark",
+     2
+    ],
+    [
+     "jazz",
+     2
+    ],
+    [
+     "sleep",
+     1
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=k5r-f1cYtbU",
+     "title": "Dark Jazz, Noir Jazz & Downtempo Trip Hop    Music for Driving Alone at the Edge of Sleep",
+     "channel": "Veya Jazz",
+     "views": 3174,
+     "age_days": 5,
+     "vpd": 635,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 18.2,
+     "label": "early"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=8wKwn3Tsyv4",
+     "title": "Dark Jazz, Noir Jazz & Downtempo Trip Hop    Music for Driving Alone Toward Nothing in Particular",
+     "channel": "BLACKNOTE JAZZ",
+     "views": 11586,
+     "age_days": 27,
+     "vpd": 429,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 67.8,
+     "label": "breakout"
+    }
+   ],
+   "query_package": {
+    "broad_baseline": "trip hop mix",
+    "medium_tail": [
+     "trip hop music for driving alone",
+     "noir trip hop music for driving alone"
+    ],
+    "creator_identity": "Veya Jazz dark jazz",
+    "exact_title": "Dark Jazz, Noir Jazz & Downtempo Trip Hop    Music for Driving Alone at the Edge of Sleep"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "downtempo desert",
+   "intent_level": "medium_tail",
+   "channels": 2,
+   "videos": 2,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 2
+   },
+   "sum_vpd": 722,
+   "median_ratio": 23.1,
+   "strength": 13.6,
+   "yt_suggest": false,
+   "google_suggest": false,
+   "suggest_variants": [
+    "downtempo psychedelic rock desert chill",
+    "psychedelic desert rock downtempo"
+   ],
+   "contexts": [
+    [
+     "psychedelic",
+     2
+    ],
+    [
+     "warm",
+     1
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=VYAiEHhZi9I",
+     "title": "Psychedelic Desert Rock Vibes | Downtempo Desert Grooves & Warm Drift Glow [VOL 2]",
+     "channel": "Cosmic Dust",
+     "views": 5741,
+     "age_days": 15,
+     "vpd": 383,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 23.3,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=h-Thuu1xHJI",
+     "title": "Dune got me grooving | Psychedelic Trip-Hop & Downtempo Desert rock",
+     "channel": "COSMIC DUNE ODYSSEY",
+     "views": 5425,
+     "age_days": 16,
+     "vpd": 339,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 22.9,
+     "label": "breakout"
+    }
+   ],
+   "query_package": {
+    "broad_baseline": "downtempo mix",
+    "medium_tail": [
+     "downtempo desert",
+     "downtempo psychedelic rock desert chill"
+    ],
+    "creator_identity": "Cosmic Dust psychedelic desert rock vibes",
+    "exact_title": "Psychedelic Desert Rock Vibes | Downtempo Desert Grooves & Warm Drift Glow [VOL 2]"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "dark jazz",
+   "intent_level": "context_only",
+   "channels": 7,
+   "videos": 20,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 16,
+    "early": 4
+   },
+   "sum_vpd": 44529,
+   "median_ratio": 4.9,
+   "strength": 51.8,
+   "yt_suggest": true,
+   "google_suggest": true,
+   "suggest_variants": [
+    "late night trip hop dark jazz",
+    "dark jazz noir",
+    "dark jazz & late night trip hop",
+    "dark jazz downtempo",
+    "dark jazz noir ambient"
+   ],
+   "contexts": [
+    [
+     "noir",
+     17
+    ],
+    [
+     "night",
+     6
+    ],
+    [
+     "late",
+     5
+    ],
+    [
+     "atmospheric",
+     3
+    ],
+    [
+     "rain",
+     3
+    ],
+    [
+     "driving",
+     3
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=2mC-ID5Cffo",
+     "title": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // 4AM: Empty Highway, Low Fuel, No Destination",
+     "channel": "gguan musci",
+     "views": 78834,
+     "age_days": 5,
+     "vpd": 15767,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 4.5,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ULxr7AGoaOQ",
+     "title": "A Beautiful Kind of Trouble | Dark Jazz & Atmospheric Trip-Hop | Late Night Noir",
+     "channel": "BeatHouse",
+     "views": 71772,
+     "age_days": 19,
+     "vpd": 3777,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 49.5,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=BFwuayBxHf0",
+     "title": "Lofi Trip Hop & Dark Jazz Music for Late Night Drives",
+     "channel": "BigDawgTunes",
+     "views": 8158,
+     "age_days": 10,
+     "vpd": 816,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 1165.4,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=uacIb_Dmeig",
+     "title": "Lost roads, late nghts | Dark Jazz • Noir Jazz • Trip-Hop | Vintage Late Night Vibes",
+     "channel": "BeatHouse",
+     "views": 11749,
+     "age_days": 5,
+     "vpd": 2350,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 8.1,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=9DfUS5g6XO0",
+     "title": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // Drifting Alone Through Rain-Soaked Streets",
+     "channel": "gguan musci",
+     "views": 50914,
+     "age_days": 13,
+     "vpd": 3916,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 2.9,
+     "label": "breakout"
+    }
+   ],
+   "query_package": {
+    "broad_baseline": "downtempo mix",
+    "medium_tail": [
+     "dark jazz",
+     "late night trip hop dark jazz"
+    ],
+    "creator_identity": "gguan musci dark jazz",
+    "exact_title": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // 4AM: Empty Highway, Low Fuel, No Destination"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "noir jazz",
+   "intent_level": "context_only",
+   "channels": 6,
+   "videos": 17,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 13,
+    "early": 4
+   },
+   "sum_vpd": 39422,
+   "median_ratio": 3.9,
+   "strength": 47.7,
+   "yt_suggest": true,
+   "google_suggest": true,
+   "suggest_variants": [
+    "trip hop & noir jazz mix",
+    "dark jazz noir",
+    "trip hop noir jazz",
+    "noir jazz & cinematic trip hop",
+    "dark jazz noir ambient"
+   ],
+   "contexts": [
+    [
+     "dark",
+     16
+    ],
+    [
+     "night",
+     5
+    ],
+    [
+     "late",
+     4
+    ],
+    [
+     "driving",
+     3
+    ],
+    [
+     "rain",
+     2
+    ],
+    [
+     "midnight",
+     2
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=2mC-ID5Cffo",
+     "title": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // 4AM: Empty Highway, Low Fuel, No Destination",
+     "channel": "gguan musci",
+     "views": 78834,
+     "age_days": 5,
+     "vpd": 15767,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 4.5,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=uacIb_Dmeig",
+     "title": "Lost roads, late nghts | Dark Jazz • Noir Jazz • Trip-Hop | Vintage Late Night Vibes",
+     "channel": "BeatHouse",
+     "views": 11749,
+     "age_days": 5,
+     "vpd": 2350,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 8.1,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=9DfUS5g6XO0",
+     "title": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // Drifting Alone Through Rain-Soaked Streets",
+     "channel": "gguan musci",
+     "views": 50914,
+     "age_days": 13,
+     "vpd": 3916,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 2.9,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=AuwDtUjO77k",
+     "title": "The City Goes Quiet After Midnight | 1 Hour Instrumentals Noir Jazz & Trip Hop for Late Night Study",
+     "channel": "Soul Silo",
+     "views": 10957,
+     "age_days": 24,
+     "vpd": 457,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 608.7,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hQ2Q-e72Yhg",
+     "title": "She rides with the devil | Dark Jazz • Noir Jazz • Downtempo Trip-Hop",
+     "channel": "BeatHouse",
+     "views": 4386,
+     "age_days": 2,
+     "vpd": 2193,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 3.0,
+     "label": "early"
+    }
+   ],
+   "query_package": {
+    "broad_baseline": "downtempo mix",
+    "medium_tail": [
+     "noir jazz",
+     "trip hop & noir jazz mix"
+    ],
+    "creator_identity": "gguan musci dark jazz",
+    "exact_title": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // 4AM: Empty Highway, Low Fuel, No Destination"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "downtempo trip hop",
+   "intent_level": "broad_baseline",
+   "channels": 7,
+   "videos": 14,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 10,
+    "early": 4
+   },
+   "sum_vpd": 34722,
+   "median_ratio": 3.5,
+   "strength": 45.6,
+   "yt_suggest": true,
+   "google_suggest": true,
+   "suggest_variants": [
+    "trip hop mix downtempo",
+    "late night jazz trip hop downtempo mix",
+    "lounge trip hop downtempo",
+    "downtempo trip hop mix",
+    "trip hop downtempo"
+   ],
+   "contexts": [
+    [
+     "dark",
+     12
+    ],
+    [
+     "jazz",
+     12
+    ],
+    [
+     "noir",
+     12
+    ],
+    [
+     "driving",
+     3
+    ],
+    [
+     "rain",
+     2
+    ],
+    [
+     "psychedelic",
+     2
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=2mC-ID5Cffo",
+     "title": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // 4AM: Empty Highway, Low Fuel, No Destination",
+     "channel": "gguan musci",
+     "views": 78834,
+     "age_days": 5,
+     "vpd": 15767,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 4.5,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=9DfUS5g6XO0",
+     "title": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // Drifting Alone Through Rain-Soaked Streets",
+     "channel": "gguan musci",
+     "views": 50914,
+     "age_days": 13,
+     "vpd": 3916,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 2.9,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hQ2Q-e72Yhg",
+     "title": "She rides with the devil | Dark Jazz • Noir Jazz • Downtempo Trip-Hop",
+     "channel": "BeatHouse",
+     "views": 4386,
+     "age_days": 2,
+     "vpd": 2193,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 3.0,
+     "label": "early"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=k5r-f1cYtbU",
+     "title": "Dark Jazz, Noir Jazz & Downtempo Trip Hop    Music for Driving Alone at the Edge of Sleep",
+     "channel": "Veya Jazz",
+     "views": 3174,
+     "age_days": 5,
+     "vpd": 635,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 18.2,
+     "label": "early"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VUHVvSTo4Sk",
+     "title": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // 4AM: One Road, One Car, One Song",
+     "channel": "gguan musci",
+     "views": 42017,
+     "age_days": 15,
+     "vpd": 2801,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 2.4,
+     "label": "breakout"
+    }
+   ],
+   "query_package": {
+    "broad_baseline": "downtempo mix",
+    "medium_tail": [
+     "trip hop mix downtempo",
+     "late night jazz trip hop downtempo mix"
+    ],
+    "creator_identity": "gguan musci dark jazz",
+    "exact_title": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // 4AM: Empty Highway, Low Fuel, No Destination"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "downtempo music",
+   "intent_level": "broad_baseline",
+   "channels": 2,
+   "videos": 2,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 2
+   },
+   "sum_vpd": 5799,
+   "median_ratio": 1.5,
+   "strength": 16.5,
+   "yt_suggest": true,
+   "google_suggest": true,
+   "suggest_variants": [
+    "downtempo lounge music",
+    "downtempo focus music",
+    "downtempo music playlist",
+    "downtempo ambient music",
+    "downtempo chill music"
+   ],
+   "contexts": [
+    [
+     "coffeeshop",
+     1
+    ],
+    [
+     "lounge",
+     1
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=CeMSxxb4hcU",
+     "title": "Special Coffeeshop Selection • October Blend 2026 • Perfect Trip Hop & Downtempo Music [Seven Beats]",
+     "channel": "Seven Beats Music",
+     "views": 8584,
+     "age_days": 2,
+     "vpd": 4292,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 0.0,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5bCESgYlJig",
+     "title": "BUDDHA HIMALAYA | 2 Hours of Indian Ethnic Lounge & Downtempo Music",
+     "channel": "NOCORE.404 ",
+     "views": 12059,
+     "age_days": 8,
+     "vpd": 1507,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 3.0,
+     "label": "breakout"
+    }
+   ],
+   "query_package": {
+    "broad_baseline": "downtempo mix",
+    "medium_tail": [
+     "downtempo lounge music",
+     "downtempo focus music"
+    ],
+    "creator_identity": "Seven Beats Music special coffeeshop selection",
+    "exact_title": "Special Coffeeshop Selection • October Blend 2026 • Perfect Trip Hop & Downtempo Music [Seven Beats]"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "trip hop downtempo",
+   "intent_level": "broad_baseline",
+   "channels": 2,
+   "videos": 2,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 2
+   },
+   "sum_vpd": 4631,
+   "median_ratio": 11.4,
+   "strength": 15.4,
+   "yt_suggest": true,
+   "google_suggest": false,
+   "suggest_variants": [
+    "trip hop mix downtempo",
+    "late night jazz trip hop downtempo mix",
+    "downtempo trip hop",
+    "lounge trip hop downtempo",
+    "downtempo trip hop mix"
+   ],
+   "contexts": [
+    [
+     "coffeeshop",
+     1
+    ],
+    [
+     "psychedelic",
+     1
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=CeMSxxb4hcU",
+     "title": "Special Coffeeshop Selection • October Blend 2026 • Perfect Trip Hop & Downtempo Music [Seven Beats]",
+     "channel": "Seven Beats Music",
+     "views": 8584,
+     "age_days": 2,
+     "vpd": 4292,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 0.0,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=h-Thuu1xHJI",
+     "title": "Dune got me grooving | Psychedelic Trip-Hop & Downtempo Desert rock",
+     "channel": "COSMIC DUNE ODYSSEY",
+     "views": 5425,
+     "age_days": 16,
+     "vpd": 339,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 22.9,
+     "label": "breakout"
+    }
+   ],
+   "query_package": {
+    "broad_baseline": "trip hop mix",
+    "medium_tail": [
+     "trip hop mix downtempo",
+     "late night jazz trip hop downtempo mix"
+    ],
+    "creator_identity": "Seven Beats Music special coffeeshop selection",
+    "exact_title": "Special Coffeeshop Selection • October Blend 2026 • Perfect Trip Hop & Downtempo Music [Seven Beats]"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  }
+ ]
+}
