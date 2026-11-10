@@ -40,6 +40,25 @@ Geniş baseline olarak çıkan `downtempo trip hop`, `downtempo music`, `trip ho
 
 **Zayıf kanıt:** `tribal downtempo`, `downtempo desert`, `trip hop music for driving alone` ikişer videoya dayanıyor ve autocomplete’te yok. İzlenme/abone oranları yüksek olduğu için listede kalıyorlar; şimdilik `yetersiz kanıt`.
 
+## Tek kanallı adaylar
+
+Bu ifadeleri şimdilik tek kanal kullanıyor. Elenmediler; kanıtları daha ince olduğu için ayrı listeleniyorlar. Girme şartı: video abone sayısının en az 5 katı izlenmiş veya ifade autocomplete’te geçiyor.
+
+| İfade | İzlenme/abone | İzlenme/gün (tahmin) | Autocomplete |
+|---|---|---|---|
+| `dub trip hop` | 75,8× | ~2.500 | var |
+| `trip hop reggae` | 5,1× | ~800 | var |
+| `trip hop underground` | 9,0× | ~600 | var |
+| `deep dub reggae trip hop` | 10,8× | ~1.900 | yok |
+| `mariachi trip hop latin psychedelia` | 18,9× | ~3.200 | yok |
+| `anatolian downtempo in historical bathhouse` | 132,4× | ~2.000 | yok |
+| `lounge downtempo` | 3,0× | ~1.500 | var |
+| `trip hop grooves for sunset drift` | 13,6× | ~400 | yok |
+| `dub reggae trip hop 420 vibes` | 17,8× | ~300 | yok |
+| `psychedelic downtempo` | 0,5× | ~300 | var |
+
+Dub ve reggae ağırlıklı trip hop dört satırda tekrar ediyor; ayrı kanallar olsaydı tema sayılırdı. `dub trip hop` hem autocomplete’te var hem oranı yüksek, bu gruptaki en güçlü aday. Uzun ifadeler (`anatolian downtempo in historical bathhouse` gibi) başlıktan olduğu gibi çıkıyor; aranacak kısım muhtemelen ilk iki kelime.
+
 ## Ad kuralına göre dağılım
 
 10 Kasım kararına göre (tema videosunda ortak ifade, tanınmış DJ setinde birebir başlık) 69 videonun 40’ı `theme`, 28’i hiçbir ada temel olmuyor, 1’i bekletilen tanınmamış kanal seti. Bu snapshot’ta **birebir başlık adayı yok**: downtempo/trip hop sorgularında yükselen videolar DJ seti değil tema videosu. House ve techno profillerinde bu oranın değişmesi beklenir, ama henüz çalıştırılmadılar.

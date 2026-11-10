@@ -37,6 +37,8 @@ Aracın uygulaması (`pilot/radar_lib.py: naming_mode`):
 - `exact_title`: başlık bir DJ seti (`dj set`, `live set`, `b2b`, `boiler room`, `live at` vb.) **ve** kanal tanınmış. Ad videonun birebir başlığıdır.
 - `hold_unknown_set`: set, ama kanalın tanındığına dair kanıt yok ve ortak tema da taşımıyor. Ad önerilmez.
 
+**Tek kanallı videolar (kullanıcı, 10 Kasım 2026, 12:16 +03:00):** bir başlığı yalnızca tek kanalın kullanması fikrin kötü olduğu anlamına gelmez; potansiyeli varsa ve Spotify tarafı uygunsa denenebilir. Bu yüzden “en az iki kanal” bir eleme şartı değil, kanıt gücü ayrımıdır. Araç tek kanallı videoları `single_channel_candidates` altında ayrı listeler. Listeye girme eşiği ürün varsayımıdır: video abone sayısının en az 5 katı izlenmiş veya ifade autocomplete’te geçiyor (`SOLO_MIN_RATIO`).
+
 “Tanınmış” ölçütü bir ürün varsayımıdır, kullanıcı kararı değildir: kanal 50.000+ abone veya kanal adı YouTube/Google autocomplete’te geçiyor. Abone sayısı Spotify’da arandığının kanıtı değildir; eşik `KNOWN_SUBS` sabitiyle değiştirilebilir. Birebir başlık adaylarında da aynı setin Spotify’da playlisti olup olmadığı elle kontrol edilir (Brandan Duke örneği). Yöntem: [`ORGANIK_BUYUME.md`](ORGANIK_BUYUME.md).
 
 ### Gelir modeli notu

@@ -29,7 +29,7 @@ Tek tarama yalnızca `izlenme / yaş` tahmini verir ve yayın günü patlayıp d
 
 ### 2. Bu bir tema mı, yoksa tek bir kanal mı?
 
-`pilot/opportunities.py` yükselen videoların başlıklarındaki ortak ifadeleri çıkarır ve yalnızca **en az iki farklı kanalın** paylaştığı ifadeyi tutar. Tek kanalın kendi adını veya seri adını tekrar etmesi kanal kimliğidir; birkaç bağımsız kanalın aynı kelimelere yönelmesi temadır. 4 Kasım pilotunun hatası tam buydu: DJ ve set adları yalnızca o DJ’i tanıyanların arayacağı adlardı.
+`pilot/opportunities.py` yükselen videoların başlıklarındaki ortak ifadeleri çıkarır ve yalnızca **en az iki farklı kanalın** paylaştığı ifadeyi tutar. Birkaç bağımsız kanalın aynı kelimelere yönelmesi en güçlü tema kanıtıdır. Tek kanalın kullandığı ifade elenmez: video abone sayısının en az 5 katı izlenmişse veya ifade autocomplete’te geçiyorsa **tek kanallı aday** olarak ayrı listelenir. Kanıtı daha incedir, kararı Spotify tarafı verir. 4 Kasım pilotunun hatası tam buydu: DJ ve set adları yalnızca o DJ’i tanıyanların arayacağı adlardı.
 
 ### 3. İnsanlar bu ifadeyi yazıyor mu?
 

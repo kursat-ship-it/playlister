@@ -83,6 +83,16 @@ class Phrases(unittest.TestCase):
         self.assertEqual([r["phrase"] for r in rows], ["smoky trip hop"])
         self.assertEqual((rows[0]["channels"], rows[0]["intent_level"]), (2, "medium_tail"))
 
+    def test_solo_mode_keeps_single_channel_genre_phrases(self):
+        one = self._hot([("Anatolian Downtempo Mix | vol 1", "c1")])
+        rows = rl.mine_phrases(one, GENRE, GENERIC, min_channels=1, solo=True)
+        self.assertEqual([(r["phrase"], r["intent_level"], r["channels"]) for r in rows], [("anatolian downtempo mix", "medium_tail", 1)])
+        sug = {"anatolian downtempo": {"query": "anatolian downtempo", "yt_hits": 1, "google_hits": 0, "prefixes": ["a"]}}
+        rows = rl.mine_phrases(one, GENRE, GENERIC, sug, min_channels=1, solo=True)
+        self.assertEqual(rows[0]["phrase"], "anatolian downtempo")           # the autocompleted phrase wins over the longer one
+        broad = self._hot([("Trip Hop Mix | vol 1", "c1")])
+        self.assertEqual(rl.mine_phrases(broad, GENRE, GENERIC, min_channels=1, solo=True), [])
+
     def test_context_phrase_needs_autocomplete(self):
         hot = self._hot([("Late Night | Trip-Hop", "c1"), ("Late Night | Downtempo", "c2")])
         self.assertEqual(rl.mine_phrases(hot, GENRE, GENERIC), [])

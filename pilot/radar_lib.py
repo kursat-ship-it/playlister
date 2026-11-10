@@ -189,9 +189,11 @@ def intent_level(phrase, genre_re, generic, n_channels, channel_names=()):
     return "medium_tail" if rest else "broad_baseline"
 
 
-def mine_phrases(videos, genre_re, generic, suggest_agg=None, min_channels=2, top=30):
+def mine_phrases(videos, genre_re, generic, suggest_agg=None, min_channels=2, top=30, solo=False):
     """videos = video_signal dicts with a HOT label. Returns phrase opportunities sorted by breadth then strength.
-    A phrase is kept only if it names the genre or a listening context, or people already type it (autocomplete)."""
+    A phrase is kept only if it names the genre or a listening context, or people already type it (autocomplete).
+    solo=True (use with min_channels=1) mines single-channel videos: the phrase is judged as if it were a theme,
+    an autocompleted phrase beats a longer one, and only genre + modifier phrases survive."""
     suggest_agg = suggest_agg or {}
     sup = {}
     for v in videos:
@@ -205,7 +207,7 @@ def mine_phrases(videos, genre_re, generic, suggest_agg=None, min_channels=2, to
             continue
         key = frozenset(vs)
         hits = sum(suggest_agg.get(p, {}).get(k, 0) for k in ("yt_hits", "google_hits"))
-        cand = (len(p.split()), hits, p)
+        cand = (hits > 0, len(p.split()), hits, p) if solo else (len(p.split()), hits, p)
         if key not in by_set or cand > by_set[key][0]:      # same evidence -> keep the longest phrase
             by_set[key] = (cand, p)
     rows = []
@@ -222,7 +224,9 @@ def mine_phrases(videos, genre_re, generic, suggest_agg=None, min_channels=2, to
         variants = sorted((a for q, a in suggest_agg.items() if q != p and is_listening_query(q)
                            and all(w in tokens(q) for w in p.split())),
                           key=lambda a: -(a["yt_hits"] + a["google_hits"]))
-        level = intent_level(p, genre_re, generic, len(chans), [v["channel"] or "" for v in vs])
+        level = intent_level(p, genre_re, generic, 2 if solo else len(chans), [] if solo else [v["channel"] or "" for v in vs])
+        if solo and level != "medium_tail":
+            continue
         if level == "context_only" and not (s.get("yt_hits") or s.get("google_hits")):
             continue                              # a mood phrase nobody autocompletes is title decoration
         rows.append({

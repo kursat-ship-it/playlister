@@ -81,7 +81,7 @@ Playlist adı (tema öne, kanal adı ikincil):
 - Seviye: tema + tür (ana aday)
 - YouTube kanıtı: 5 video / 2 farklı kanal; etiketler {'breakout': 5}; toplam ~20,792 izlenme/gün; medyan izlenme/abone 11.2×
 - Autocomplete’te aynen geçiyor mu: YouTube + Google
-- Başlıklarda birlikte geçen bağlamlar: deep (4), chill (4), slow (2), underground (2)
+- Başlıklarda birlikte geçen bağlamlar: chill (4), deep (4), slow (2), underground (2)
 
 Kanıt videoları:
 - [420 Chill Music | Deep Dub • Psychedelic Trip-Hop Reggae • After Hour Smoke Session](https://www.youtube.com/watch?v=oamN8CNCzKg) — Infinite Bars, 287,911 izlenme, 18 gün, 15,995/gün (tahmin), breakout
@@ -104,7 +104,7 @@ Playlist adı (tema öne, kanal adı ikincil):
 - Seviye: tema + tür (ana aday)
 - YouTube kanıtı: 3 video / 2 farklı kanal; etiketler {'breakout': 3}; toplam ~1,428 izlenme/gün; medyan izlenme/abone 59.7×
 - Autocomplete’te aynen geçiyor mu: YouTube + Google
-- Başlıklarda birlikte geçen bağlamlar: dark (2), late (1), night (1), noir (1), study (1), midnight (1)
+- Başlıklarda birlikte geçen bağlamlar: dark (2), noir (1), night (1), study (1), midnight (1), late (1)
 
 Kanıt videoları:
 - [The City Goes Quiet After Midnight | 1 Hour Instrumentals Noir Jazz & Trip Hop for Late Night Study](https://www.youtube.com/watch?v=AuwDtUjO77k) — Soul Silo, 10,957 izlenme, 24 gün, 457/gün (tahmin), breakout
@@ -149,7 +149,7 @@ Playlist adı (tema öne, kanal adı ikincil):
 - Seviye: tema + tür (ana aday)
 - YouTube kanıtı: 2 video / 2 farklı kanal; etiketler {'breakout': 1, 'early': 1}; toplam ~1,064 izlenme/gün; medyan izlenme/abone 43.0×
 - Autocomplete’te aynen geçiyor mu: yok
-- Başlıklarda birlikte geçen bağlamlar: noir (2), jazz (2), dark (2), sleep (1)
+- Başlıklarda birlikte geçen bağlamlar: jazz (2), noir (2), dark (2), sleep (1)
 
 Kanıt videoları:
 - [Dark Jazz, Noir Jazz & Downtempo Trip Hop    Music for Driving Alone at the Edge of Sleep](https://www.youtube.com/watch?v=k5r-f1cYtbU) — Veya Jazz, 3,174 izlenme, 5 gün, 635/gün (tahmin), early
@@ -159,7 +159,7 @@ Kanıt videoları:
 |---|---|---|---|---|---|
 | `trip hop mix` | broad baseline |  |  |  |  |
 | `trip hop music for driving alone` | medium-tail |  |  |  |  |
-| `noir trip hop music for driving alone` | medium-tail |  |  |  |  |
+| `jazz trip hop music for driving alone` | medium-tail |  |  |  |  |
 | `Veya Jazz dark jazz` | kanal/set kimliği |  |  |  |  |
 | `Dark Jazz, Noir Jazz & Downtempo Trip Hop    Music for Driving Alone at the Edge of Sleep` | birebir video başlığı |  |  |  |  |
 
@@ -239,7 +239,7 @@ Playlist adı (tema öne, kanal adı ikincil):
 - Seviye: geniş baseline (tek başına hedef değil)
 - YouTube kanıtı: 14 video / 7 farklı kanal; etiketler {'breakout': 10, 'early': 4}; toplam ~34,722 izlenme/gün; medyan izlenme/abone 3.5×
 - Autocomplete’te aynen geçiyor mu: YouTube + Google
-- Başlıklarda birlikte geçen bağlamlar: jazz (12), noir (12), dark (12), driving (3), rain (2), psychedelic (2)
+- Başlıklarda birlikte geçen bağlamlar: jazz (12), dark (12), noir (12), driving (3), rain (2), psychedelic (2)
 
 Kanıt videoları:
 - [Dark Jazz, Noir Jazz & Downtempo Trip-Hop // 4AM: Empty Highway, Low Fuel, No Destination](https://www.youtube.com/watch?v=2mC-ID5Cffo) — gguan musci, 78,834 izlenme, 5 gün, 15,767/gün (tahmin), breakout
@@ -300,6 +300,149 @@ Kanıt videoları:
 
 Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): 
 Playlist adı (tema öne, kanal adı ikincil): 
+
+
+# Tek kanallı adaylar
+
+Bu ifadeleri şimdilik tek bir kanal kullanıyor. Bu, fikrin kötü olduğunu göstermez; yalnızca YouTube kanıtı daha incedir. Listeye girme şartı: video abone sayısının en az 5 katı izlenmiş **veya** ifade autocomplete’te geçiyor. Karar yine Spotify tarafında verilir: aranıyor mu, üst sıralar zayıf mı.
+
+## `dub trip hop`
+
+- [Night Ride Heavy Bass Dub Trip Hop Regga](https://www.youtube.com/watch?v=vaWAQ1xC5rs) — Voidwave Dub, 32,227 izlenme, 13 gün, 2,479/gün (tahmin), breakout
+- Kendi kanıtı: izlenme/abone 75.8×; autocomplete: var
+
+| Sorgu | Niyet | Durum | Zaman / locale / oturum | Güçlü rakipler (ad, sahip, takipçi) | Sınıf |
+|---|---|---|---|---|---|
+| `trip hop mix` | broad baseline |  |  |  |  |
+| `dub trip hop` | medium-tail |  |  |  |  |
+| `dub trip hop mix` | medium-tail |  |  |  |  |
+| `Night Ride Heavy Bass Dub Trip Hop Regga` | birebir video başlığı |  |  |  |  |
+
+Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): 
+
+## `trip hop reggae`
+
+- [420 Chill Music | Deep Underground Dub • Trip-Hop Reggae • Psychedelic Gaming Sessions](https://www.youtube.com/watch?v=F_AX2k1kvCI) — Infinite Bars, 17,693 izlenme, 22 gün, 804/gün (tahmin), breakout
+- Kendi kanıtı: izlenme/abone 5.1×; autocomplete: var
+
+| Sorgu | Niyet | Durum | Zaman / locale / oturum | Güçlü rakipler (ad, sahip, takipçi) | Sınıf |
+|---|---|---|---|---|---|
+| `trip hop mix` | broad baseline |  |  |  |  |
+| `trip hop reggae` | medium-tail |  |  |  |  |
+| `chill trip hop reggae` | medium-tail |  |  |  |  |
+| `420 Chill Music / Deep Underground Dub • Trip-Hop Reggae • Psychedelic Gaming Sessions` | birebir video başlığı |  |  |  |  |
+
+Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): 
+
+## `trip hop underground`
+
+- [Chill Gaming Beats 420 Haze Trip Hop Underground Dub  | Dark Bass Temple](https://www.youtube.com/watch?v=lCzk1tIQ9W8) — Dark Bass Temple, 13,516 izlenme, 23 gün, 588/gün (tahmin), breakout
+- Kendi kanıtı: izlenme/abone 9.0×; autocomplete: var
+
+| Sorgu | Niyet | Durum | Zaman / locale / oturum | Güçlü rakipler (ad, sahip, takipçi) | Sınıf |
+|---|---|---|---|---|---|
+| `trip hop mix` | broad baseline |  |  |  |  |
+| `trip hop underground` | medium-tail |  |  |  |  |
+| `late night trip hop underground luau` | medium-tail |  |  |  |  |
+| `Chill Gaming Beats 420 Haze Trip Hop Underground Dub  / Dark Bass Temple` | birebir video başlığı |  |  |  |  |
+
+Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): 
+
+## `deep dub reggae trip hop`
+
+- [Desert Overlook Smoke Session 420 | Deep Dub Reggae & Trip-Hop Vibes](https://www.youtube.com/watch?v=R_vE-ZtjeYw) — HIGH FIVE DUB, 5,623 izlenme, 3 gün, 1,874/gün (tahmin), breakout
+- Kendi kanıtı: izlenme/abone 10.8×; autocomplete: yok
+
+| Sorgu | Niyet | Durum | Zaman / locale / oturum | Güçlü rakipler (ad, sahip, takipçi) | Sınıf |
+|---|---|---|---|---|---|
+| `trip hop mix` | broad baseline |  |  |  |  |
+| `deep dub reggae trip hop` | medium-tail |  |  |  |  |
+| `midnight deep dub reggae trip hop` | medium-tail |  |  |  |  |
+| `Desert Overlook Smoke Session 420 / Deep Dub Reggae & Trip-Hop Vibes` | birebir video başlığı |  |  |  |  |
+
+Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): 
+
+## `mariachi trip hop latin psychedelia`
+
+- [EL PASO — DUST & GOLD 💀🎺 Mariachi Trip-Hop × Latin Psychedelia | Cantina Tan Tan Vol. 5](https://www.youtube.com/watch?v=_dYw_KgClrU) — ferly6, 60,980 izlenme, 19 gün, 3,209/gün (tahmin), breakout
+- Kendi kanıtı: izlenme/abone 18.9×; autocomplete: yok
+
+| Sorgu | Niyet | Durum | Zaman / locale / oturum | Güçlü rakipler (ad, sahip, takipçi) | Sınıf |
+|---|---|---|---|---|---|
+| `trip hop mix` | broad baseline |  |  |  |  |
+| `mariachi trip hop latin psychedelia` | medium-tail |  |  |  |  |
+| `EL PASO — DUST & GOLD 💀🎺 Mariachi Trip-Hop × Latin Psychedelia / Cantina Tan Tan Vol. 5` | birebir video başlığı |  |  |  |  |
+
+Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): 
+
+## `anatolian downtempo in historical bathhouse`
+
+- [Mehmet Taylan - Live Anatolian Downtempo in Historical Bathhouse [Turkish Folktronica]](https://www.youtube.com/watch?v=lOyqpBGOwhw) — Shivelight, 41,699 izlenme, 21 gün, 1,986/gün (tahmin), breakout
+- Kendi kanıtı: izlenme/abone 132.4×; autocomplete: yok
+
+| Sorgu | Niyet | Durum | Zaman / locale / oturum | Güçlü rakipler (ad, sahip, takipçi) | Sınıf |
+|---|---|---|---|---|---|
+| `downtempo mix` | broad baseline |  |  |  |  |
+| `anatolian downtempo in historical bathhouse` | medium-tail |  |  |  |  |
+| `Mehmet Taylan - Live Anatolian Downtempo in Historical Bathhouse [Turkish Folktronica]` | birebir video başlığı |  |  |  |  |
+
+Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): 
+
+## `lounge downtempo`
+
+- [BUDDHA HIMALAYA | 2 Hours of Indian Ethnic Lounge & Downtempo Music](https://www.youtube.com/watch?v=5bCESgYlJig) — NOCORE.404 , 12,059 izlenme, 8 gün, 1,507/gün (tahmin), breakout
+- Kendi kanıtı: izlenme/abone 3.0×; autocomplete: var
+
+| Sorgu | Niyet | Durum | Zaman / locale / oturum | Güçlü rakipler (ad, sahip, takipçi) | Sınıf |
+|---|---|---|---|---|---|
+| `downtempo mix` | broad baseline |  |  |  |  |
+| `lounge downtempo` | medium-tail |  |  |  |  |
+| `downtempo lounge music` | medium-tail |  |  |  |  |
+| `BUDDHA HIMALAYA / 2 Hours of Indian Ethnic Lounge & Downtempo Music` | birebir video başlığı |  |  |  |  |
+
+Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): 
+
+## `trip hop grooves for sunset drift`
+
+- [Psychedelic Desert Rock Trip | Hypnotic Downtempo Trip-Hop Grooves for Sunset Drift](https://www.youtube.com/watch?v=FdlXGS6Xe7U) — Psyche Desert, 2,648 izlenme, 7 gün, 378/gün (tahmin), early
+- Kendi kanıtı: izlenme/abone 13.6×; autocomplete: yok
+
+| Sorgu | Niyet | Durum | Zaman / locale / oturum | Güçlü rakipler (ad, sahip, takipçi) | Sınıf |
+|---|---|---|---|---|---|
+| `trip hop mix` | broad baseline |  |  |  |  |
+| `trip hop grooves for sunset drift` | medium-tail |  |  |  |  |
+| `psychedelic trip hop grooves for sunset drift` | medium-tail |  |  |  |  |
+| `Psychedelic Desert Rock Trip / Hypnotic Downtempo Trip-Hop Grooves for Sunset Drift` | birebir video başlığı |  |  |  |  |
+
+Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): 
+
+## `dub reggae trip hop 420 vibes`
+
+- [Houseboat Smoke Session | Deep Dub Reggae & Trip Hop 420 Vibes](https://www.youtube.com/watch?v=RIZGkPPyF0c) — HIGH FIVE DUB, 9,327 izlenme, 28 gün, 333/gün (tahmin), breakout
+- Kendi kanıtı: izlenme/abone 17.8×; autocomplete: yok
+
+| Sorgu | Niyet | Durum | Zaman / locale / oturum | Güçlü rakipler (ad, sahip, takipçi) | Sınıf |
+|---|---|---|---|---|---|
+| `trip hop mix` | broad baseline |  |  |  |  |
+| `dub reggae trip hop 420 vibes` | medium-tail |  |  |  |  |
+| `deep dub reggae trip hop 420 vibes` | medium-tail |  |  |  |  |
+| `Houseboat Smoke Session / Deep Dub Reggae & Trip Hop 420 Vibes` | birebir video başlığı |  |  |  |  |
+
+Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): 
+
+## `psychedelic downtempo`
+
+- [ENCHANTED FOREST DANCE 🍄✨ | Psychedelic Downtempo • Magical Woodland Creatures](https://www.youtube.com/watch?v=bVPFAYsC6Po) — Spiritwave Trance, 3,244 izlenme, 10 gün, 324/gün (tahmin), early
+- Kendi kanıtı: izlenme/abone 0.5×; autocomplete: var
+
+| Sorgu | Niyet | Durum | Zaman / locale / oturum | Güçlü rakipler (ad, sahip, takipçi) | Sınıf |
+|---|---|---|---|---|---|
+| `downtempo mix` | broad baseline |  |  |  |  |
+| `psychedelic downtempo` | medium-tail |  |  |  |  |
+| `deep psychedelic downtempo underground mix` | medium-tail |  |  |  |  |
+| `ENCHANTED FOREST DANCE 🍄✨ / Psychedelic Downtempo • Magical Woodland Creatures` | birebir video başlığı |  |  |  |  |
+
+Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): 
 
 
 # Birebir başlık adayları — DJ setleri

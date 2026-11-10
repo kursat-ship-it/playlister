@@ -365,11 +365,11 @@
    ],
    "contexts": [
     [
-     "deep",
+     "chill",
      4
     ],
     [
-     "chill",
+     "deep",
      4
     ],
     [
@@ -485,15 +485,11 @@
      2
     ],
     [
-     "late",
+     "noir",
      1
     ],
     [
      "night",
-     1
-    ],
-    [
-     "noir",
      1
     ],
     [
@@ -502,6 +498,10 @@
     ],
     [
      "midnight",
+     1
+    ],
+    [
+     "late",
      1
     ]
    ],
@@ -641,11 +641,11 @@
    "suggest_variants": [],
    "contexts": [
     [
-     "noir",
+     "jazz",
      2
     ],
     [
-     "jazz",
+     "noir",
      2
     ],
     [
@@ -688,7 +688,7 @@
     "broad_baseline": "trip hop mix",
     "medium_tail": [
      "trip hop music for driving alone",
-     "noir trip hop music for driving alone"
+     "jazz trip hop music for driving alone"
     ],
     "creator_identity": "Veya Jazz dark jazz",
     "exact_title": "Dark Jazz, Noir Jazz & Downtempo Trip Hop    Music for Driving Alone at the Edge of Sleep"
@@ -1045,11 +1045,11 @@
      12
     ],
     [
-     "noir",
+     "dark",
      12
     ],
     [
-     "dark",
+     "noir",
      12
     ],
     [
@@ -1280,6 +1280,637 @@
     ],
     "creator_identity": "Seven Beats Music special coffeeshop selection",
     "exact_title": "Special Coffeeshop Selection • October Blend 2026 • Perfect Trip Hop & Downtempo Music [Seven Beats]"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  }
+ ],
+ "single_channel_candidates": [
+  {
+   "phrase": "dub trip hop",
+   "intent_level": "medium_tail",
+   "channels": 1,
+   "videos": 1,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 1
+   },
+   "sum_vpd": 2479,
+   "median_ratio": 75.8,
+   "strength": 11.1,
+   "yt_suggest": true,
+   "google_suggest": true,
+   "suggest_variants": [
+    "dub trip hop mix",
+    "trip hop dub",
+    "dub sessions trip hop",
+    "psychedelic dub & trip-hop",
+    "deep dub trip hop"
+   ],
+   "contexts": [
+    [
+     "night",
+     1
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=vaWAQ1xC5rs",
+     "title": "Night Ride Heavy Bass Dub Trip Hop Regga",
+     "channel": "Voidwave Dub",
+     "views": 32227,
+     "age_days": 13,
+     "vpd": 2479,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 75.8,
+     "label": "breakout"
+    }
+   ],
+   "naming": "theme",
+   "evidence_tier": "single_channel",
+   "own_evidence": {
+    "views_per_subscriber": 75.8,
+    "strong_ratio": true,
+    "autocomplete": true
+   },
+   "query_package": {
+    "broad_baseline": "trip hop mix",
+    "medium_tail": [
+     "dub trip hop",
+     "dub trip hop mix"
+    ],
+    "creator_identity": "Voidwave Dub night ride heavy bass dub trip hop regga",
+    "exact_title": "Night Ride Heavy Bass Dub Trip Hop Regga"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "trip hop reggae",
+   "intent_level": "medium_tail",
+   "channels": 1,
+   "videos": 1,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 1
+   },
+   "sum_vpd": 804,
+   "median_ratio": 5.1,
+   "strength": 6.3,
+   "yt_suggest": true,
+   "google_suggest": true,
+   "suggest_variants": [],
+   "contexts": [
+    [
+     "chill",
+     1
+    ],
+    [
+     "underground",
+     1
+    ],
+    [
+     "deep",
+     1
+    ],
+    [
+     "psychedelic",
+     1
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=F_AX2k1kvCI",
+     "title": "420 Chill Music | Deep Underground Dub • Trip-Hop Reggae • Psychedelic Gaming Sessions",
+     "channel": "Infinite Bars",
+     "views": 17693,
+     "age_days": 22,
+     "vpd": 804,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 5.1,
+     "label": "breakout"
+    }
+   ],
+   "naming": "theme",
+   "evidence_tier": "single_channel",
+   "own_evidence": {
+    "views_per_subscriber": 5.1,
+    "strong_ratio": true,
+    "autocomplete": true
+   },
+   "query_package": {
+    "broad_baseline": "trip hop mix",
+    "medium_tail": [
+     "trip hop reggae",
+     "chill trip hop reggae"
+    ],
+    "creator_identity": "Infinite Bars 420 chill music",
+    "exact_title": "420 Chill Music | Deep Underground Dub • Trip-Hop Reggae • Psychedelic Gaming Sessions"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "trip hop underground",
+   "intent_level": "medium_tail",
+   "channels": 1,
+   "videos": 1,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 1
+   },
+   "sum_vpd": 588,
+   "median_ratio": 9.0,
+   "strength": 6.2,
+   "yt_suggest": true,
+   "google_suggest": true,
+   "suggest_variants": [
+    "late night trip hop underground luau",
+    "chill trip hop underground luau",
+    "late night trip hop underground",
+    "chill trip hop underground"
+   ],
+   "contexts": [
+    [
+     "chill",
+     1
+    ],
+    [
+     "dark",
+     1
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=lCzk1tIQ9W8",
+     "title": "Chill Gaming Beats 420 Haze Trip Hop Underground Dub  | Dark Bass Temple",
+     "channel": "Dark Bass Temple",
+     "views": 13516,
+     "age_days": 23,
+     "vpd": 588,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 9.0,
+     "label": "breakout"
+    }
+   ],
+   "naming": "theme",
+   "evidence_tier": "single_channel",
+   "own_evidence": {
+    "views_per_subscriber": 9.0,
+    "strong_ratio": true,
+    "autocomplete": true
+   },
+   "query_package": {
+    "broad_baseline": "trip hop mix",
+    "medium_tail": [
+     "trip hop underground",
+     "late night trip hop underground luau"
+    ],
+    "creator_identity": "Dark Bass Temple chill gaming beats 420 haze trip hop underground dub",
+    "exact_title": "Chill Gaming Beats 420 Haze Trip Hop Underground Dub  | Dark Bass Temple"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "deep dub reggae trip hop",
+   "intent_level": "medium_tail",
+   "channels": 1,
+   "videos": 4,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 4
+   },
+   "sum_vpd": 3827,
+   "median_ratio": 15.8,
+   "strength": 31.0,
+   "yt_suggest": false,
+   "google_suggest": false,
+   "suggest_variants": [],
+   "contexts": [
+    [
+     "midnight",
+     1
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=R_vE-ZtjeYw",
+     "title": "Desert Overlook Smoke Session 420 | Deep Dub Reggae & Trip-Hop Vibes",
+     "channel": "HIGH FIVE DUB",
+     "views": 5623,
+     "age_days": 3,
+     "vpd": 1874,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 10.8,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=bQI6S52cXSY",
+     "title": "Cosmic Hill Smoke Session 420 | Deep Dub Reggae & Trip-Hop Vibes",
+     "channel": "HIGH FIVE DUB",
+     "views": 7204,
+     "age_days": 7,
+     "vpd": 1029,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 13.8,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=lJA4H0P6FqY",
+     "title": "Midnight Lighthouse Smoke Session | Deep Dub Reggae & Trip Hop Vibes",
+     "channel": "HIGH FIVE DUB",
+     "views": 11236,
+     "age_days": 19,
+     "vpd": 591,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 21.5,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RIZGkPPyF0c",
+     "title": "Houseboat Smoke Session | Deep Dub Reggae & Trip Hop 420 Vibes",
+     "channel": "HIGH FIVE DUB",
+     "views": 9327,
+     "age_days": 28,
+     "vpd": 333,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 17.8,
+     "label": "breakout"
+    }
+   ],
+   "naming": "theme",
+   "evidence_tier": "single_channel",
+   "own_evidence": {
+    "views_per_subscriber": 10.8,
+    "strong_ratio": true,
+    "autocomplete": false
+   },
+   "query_package": {
+    "broad_baseline": "trip hop mix",
+    "medium_tail": [
+     "deep dub reggae trip hop",
+     "midnight deep dub reggae trip hop"
+    ],
+    "creator_identity": "HIGH FIVE DUB desert overlook smoke session 420",
+    "exact_title": "Desert Overlook Smoke Session 420 | Deep Dub Reggae & Trip-Hop Vibes"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "mariachi trip hop latin psychedelia",
+   "intent_level": "medium_tail",
+   "channels": 1,
+   "videos": 2,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 2
+   },
+   "sum_vpd": 3959,
+   "median_ratio": 11.4,
+   "strength": 16.1,
+   "yt_suggest": false,
+   "google_suggest": false,
+   "suggest_variants": [],
+   "contexts": [],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=_dYw_KgClrU",
+     "title": "EL PASO — DUST & GOLD 💀🎺 Mariachi Trip-Hop × Latin Psychedelia | Cantina Tan Tan Vol. 5",
+     "channel": "ferly6",
+     "views": 60980,
+     "age_days": 19,
+     "vpd": 3209,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 18.9,
+     "label": "breakout"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=abXzXdNwy_A",
+     "title": "EL PASO — GOLDEN SERENADE 💀🎺 Mariachi Trip-Hop × Latin Psychedelia | Cantina Tan Tan Vol. 6",
+     "channel": "Cantina Tan Tan",
+     "views": 12745,
+     "age_days": 17,
+     "vpd": 750,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 4.0,
+     "label": "breakout"
+    }
+   ],
+   "narrower_variants": [
+    "gold mariachi trip hop latin psychedelia",
+    "serenade mariachi trip hop latin psychedelia"
+   ],
+   "naming": "theme",
+   "evidence_tier": "single_channel",
+   "own_evidence": {
+    "views_per_subscriber": 18.9,
+    "strong_ratio": true,
+    "autocomplete": false
+   },
+   "query_package": {
+    "broad_baseline": "trip hop mix",
+    "medium_tail": [
+     "mariachi trip hop latin psychedelia"
+    ],
+    "creator_identity": "ferly6 el paso",
+    "exact_title": "EL PASO — DUST & GOLD 💀🎺 Mariachi Trip-Hop × Latin Psychedelia | Cantina Tan Tan Vol. 5"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "anatolian downtempo in historical bathhouse",
+   "intent_level": "medium_tail",
+   "channels": 1,
+   "videos": 1,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 1
+   },
+   "sum_vpd": 1986,
+   "median_ratio": 132.4,
+   "strength": 10.7,
+   "yt_suggest": false,
+   "google_suggest": false,
+   "suggest_variants": [],
+   "contexts": [],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=lOyqpBGOwhw",
+     "title": "Mehmet Taylan - Live Anatolian Downtempo in Historical Bathhouse [Turkish Folktronica]",
+     "channel": "Shivelight",
+     "views": 41699,
+     "age_days": 21,
+     "vpd": 1986,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 132.4,
+     "label": "breakout"
+    }
+   ],
+   "naming": "theme",
+   "evidence_tier": "single_channel",
+   "own_evidence": {
+    "views_per_subscriber": 132.4,
+    "strong_ratio": true,
+    "autocomplete": false
+   },
+   "query_package": {
+    "broad_baseline": "downtempo mix",
+    "medium_tail": [
+     "anatolian downtempo in historical bathhouse"
+    ],
+    "creator_identity": "Shivelight mehmet taylan",
+    "exact_title": "Mehmet Taylan - Live Anatolian Downtempo in Historical Bathhouse [Turkish Folktronica]"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "lounge downtempo",
+   "intent_level": "medium_tail",
+   "channels": 1,
+   "videos": 1,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 1
+   },
+   "sum_vpd": 1507,
+   "median_ratio": 3.0,
+   "strength": 7.7,
+   "yt_suggest": true,
+   "google_suggest": true,
+   "suggest_variants": [
+    "downtempo lounge music",
+    "downtempo lounge",
+    "downtempo lounge chill vibes",
+    "downtempo jazz lounge",
+    "downtempo lounge chillout"
+   ],
+   "contexts": [],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=5bCESgYlJig",
+     "title": "BUDDHA HIMALAYA | 2 Hours of Indian Ethnic Lounge & Downtempo Music",
+     "channel": "NOCORE.404 ",
+     "views": 12059,
+     "age_days": 8,
+     "vpd": 1507,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 3.0,
+     "label": "breakout"
+    }
+   ],
+   "naming": "theme",
+   "evidence_tier": "single_channel",
+   "own_evidence": {
+    "views_per_subscriber": 3.0,
+    "strong_ratio": false,
+    "autocomplete": true
+   },
+   "query_package": {
+    "broad_baseline": "downtempo mix",
+    "medium_tail": [
+     "lounge downtempo",
+     "downtempo lounge music"
+    ],
+    "creator_identity": "NOCORE.404  buddha himalaya",
+    "exact_title": "BUDDHA HIMALAYA | 2 Hours of Indian Ethnic Lounge & Downtempo Music"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "trip hop grooves for sunset drift",
+   "intent_level": "medium_tail",
+   "channels": 1,
+   "videos": 1,
+   "measured_videos": 0,
+   "labels": {
+    "early": 1
+   },
+   "sum_vpd": 378,
+   "median_ratio": 13.6,
+   "strength": 7.0,
+   "yt_suggest": false,
+   "google_suggest": false,
+   "suggest_variants": [],
+   "contexts": [
+    [
+     "psychedelic",
+     1
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=FdlXGS6Xe7U",
+     "title": "Psychedelic Desert Rock Trip | Hypnotic Downtempo Trip-Hop Grooves for Sunset Drift",
+     "channel": "Psyche Desert",
+     "views": 2648,
+     "age_days": 7,
+     "vpd": 378,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 13.6,
+     "label": "early"
+    }
+   ],
+   "naming": "theme",
+   "evidence_tier": "single_channel",
+   "own_evidence": {
+    "views_per_subscriber": 13.6,
+    "strong_ratio": true,
+    "autocomplete": false
+   },
+   "query_package": {
+    "broad_baseline": "trip hop mix",
+    "medium_tail": [
+     "trip hop grooves for sunset drift",
+     "psychedelic trip hop grooves for sunset drift"
+    ],
+    "creator_identity": "Psyche Desert psychedelic desert rock trip",
+    "exact_title": "Psychedelic Desert Rock Trip | Hypnotic Downtempo Trip-Hop Grooves for Sunset Drift"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "dub reggae trip hop 420 vibes",
+   "intent_level": "medium_tail",
+   "channels": 1,
+   "videos": 1,
+   "measured_videos": 0,
+   "labels": {
+    "breakout": 1
+   },
+   "sum_vpd": 333,
+   "median_ratio": 17.8,
+   "strength": 5.6,
+   "yt_suggest": false,
+   "google_suggest": false,
+   "suggest_variants": [],
+   "contexts": [
+    [
+     "deep",
+     1
+    ]
+   ],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=RIZGkPPyF0c",
+     "title": "Houseboat Smoke Session | Deep Dub Reggae & Trip Hop 420 Vibes",
+     "channel": "HIGH FIVE DUB",
+     "views": 9327,
+     "age_days": 28,
+     "vpd": 333,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 17.8,
+     "label": "breakout"
+    }
+   ],
+   "naming": "theme",
+   "evidence_tier": "single_channel",
+   "own_evidence": {
+    "views_per_subscriber": 17.8,
+    "strong_ratio": true,
+    "autocomplete": false
+   },
+   "query_package": {
+    "broad_baseline": "trip hop mix",
+    "medium_tail": [
+     "dub reggae trip hop 420 vibes",
+     "deep dub reggae trip hop 420 vibes"
+    ],
+    "creator_identity": "HIGH FIVE DUB houseboat smoke session",
+    "exact_title": "Houseboat Smoke Session | Deep Dub Reggae & Trip Hop 420 Vibes"
+   },
+   "spotify_check": {
+    "query_coverage": "unknown",
+    "queries": []
+   }
+  },
+  {
+   "phrase": "psychedelic downtempo",
+   "intent_level": "medium_tail",
+   "channels": 1,
+   "videos": 1,
+   "measured_videos": 0,
+   "labels": {
+    "early": 1
+   },
+   "sum_vpd": 324,
+   "median_ratio": 0.5,
+   "strength": 4.2,
+   "yt_suggest": true,
+   "google_suggest": true,
+   "suggest_variants": [
+    "deep psychedelic downtempo underground mix",
+    "psychedelic downtempo music",
+    "downtempo psychedelic",
+    "downtempo psychedelic rock desert chill",
+    "psychedelic downtempo mix"
+   ],
+   "contexts": [],
+   "top_videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=bVPFAYsC6Po",
+     "title": "ENCHANTED FOREST DANCE 🍄✨ | Psychedelic Downtempo • Magical Woodland Creatures",
+     "channel": "Spiritwave Trance",
+     "views": 3244,
+     "age_days": 10,
+     "vpd": 324,
+     "vpd_basis": "estimate",
+     "accel": null,
+     "ratio": 0.5,
+     "label": "early"
+    }
+   ],
+   "naming": "theme",
+   "evidence_tier": "single_channel",
+   "own_evidence": {
+    "views_per_subscriber": 0.5,
+    "strong_ratio": false,
+    "autocomplete": true
+   },
+   "query_package": {
+    "broad_baseline": "downtempo mix",
+    "medium_tail": [
+     "psychedelic downtempo",
+     "deep psychedelic downtempo underground mix"
+    ],
+    "creator_identity": "Spiritwave Trance enchanted forest dance",
+    "exact_title": "ENCHANTED FOREST DANCE 🍄✨ | Psychedelic Downtempo • Magical Woodland Creatures"
    },
    "spotify_check": {
     "query_coverage": "unknown",

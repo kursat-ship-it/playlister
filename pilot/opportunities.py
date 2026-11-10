@@ -13,6 +13,9 @@ Playlists tab), and the worksheet is where those observations are recorded.
 import datetime, glob, json, os, sys
 import profiles, radar_lib as rl
 
+SOLO_MIN_RATIO = 5      # views >= 5x subscribers: the audience came from search/recommendation, not from the channel
+SOLO_TOP = 15
+
 LEVEL_TR = {"medium_tail": "tema + tür (ana aday)", "context_only": "bağlam/mood (türle birleştir)",
             "broad_baseline": "geniş baseline (tek başına hedef değil)", "creator_identity": "kanal/set kimliği (ikincil)"}
 
@@ -47,6 +50,24 @@ def build(day, profile=None):
                          "theme_alternatives": n["theme_phrases"],
                          "spotify_check": {"query_coverage": "unknown", "queries": []}})
     sets.sort(key=lambda s: (s["naming"] != "exact_title", -s["vpd"]))
+    # Single-channel candidates (user, 2026-11-10): one channel using a title does not make it a bad idea. A video with
+    # no shared phrase still becomes a candidate when it has evidence of its own: it travelled far beyond its channel
+    # (views >= SOLO_MIN_RATIO x subscribers) or its phrase is something people already autocomplete.
+    solo = []
+    for o in rl.mine_phrases([v for v in hot if rl.naming_mode(v, themes, sug)["mode"] == "none"], genre, generic, sug,
+                             min_channels=1, top=200, solo=True):
+        best = o["top_videos"][0]
+        strong_ratio = (best["ratio"] or 0) >= SOLO_MIN_RATIO
+        if not (strong_ratio or o["yt_suggest"] or o["google_suggest"]):
+            continue
+        o["naming"], o["evidence_tier"] = "theme", "single_channel"
+        o["own_evidence"] = {"views_per_subscriber": best["ratio"], "strong_ratio": strong_ratio,
+                             "autocomplete": bool(o["yt_suggest"] or o["google_suggest"])}
+        o["query_package"] = rl.query_package(o, genre, baselines)
+        o["spotify_check"] = {"query_coverage": "unknown", "queries": []}
+        solo.append(o)
+    solo.sort(key=lambda o: (-(o["own_evidence"]["strong_ratio"] + o["own_evidence"]["autocomplete"]), -o["strength"]))
+    solo = solo[:SOLO_TOP]
     return {"date": day, "generated_on": datetime.date.today().isoformat(), "profile": profile or profiles.name(),
             "hot_videos": len(hot), "measured_videos": rising.get("measured", 0),
             "suggest_file": os.path.basename(files[-1]) if files else None,
@@ -55,7 +76,8 @@ def build(day, profile=None):
                        "vpd_basis=estimate is views/age from a single snapshot, not a measured slope."],
             "naming_rule": "theme videos -> phrase shared by >=2 channels; DJ sets of a known creator -> exact video title; "
                            "sets of an unknown creator are held (decision 2026-11-10, docs/DECISIONS.md)",
-            "naming_modes": modes, "opportunities": ops, "set_title_candidates": sets}
+            "naming_modes": modes, "opportunities": ops, "single_channel_candidates": solo,
+            "set_title_candidates": sets}
 
 
 def worksheet(res):
@@ -91,6 +113,24 @@ def worksheet(res):
         L += ["", "Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): ", "Playlist adı (tema öne, kanal adı ikincil): ", ""]
     if not res["opportunities"]:
         L.append("Bu snapshot’ta en az iki kanalın paylaştığı yükselen bir başlık ifadesi yok.")
+    L += ["", "# Tek kanallı adaylar", "",
+          "Bu ifadeleri şimdilik tek bir kanal kullanıyor. Bu, fikrin kötü olduğunu göstermez; yalnızca YouTube kanıtı daha "
+          f"incedir. Listeye girme şartı: video abone sayısının en az {SOLO_MIN_RATIO} katı izlenmiş **veya** ifade autocomplete’te "
+          "geçiyor. Karar yine Spotify tarafında verilir: aranıyor mu, üst sıralar zayıf mı.", ""]
+    for o in res.get("single_channel_candidates", []):
+        v, q, e = o["top_videos"][0], o["query_package"], o["own_evidence"]
+        L += [f"## `{o['phrase']}`", "",
+              f"- [{v['title']}]({v['url']}) — {v['channel']}, {v['views']:,} izlenme, {v['age_days']} gün, {v['vpd']:,}/gün "
+              f"({'ölçüm' if v['vpd_basis'] == 'measured' else 'tahmin'}), {v['label']}",
+              f"- Kendi kanıtı: izlenme/abone {e['views_per_subscriber']}×; autocomplete: {'var' if e['autocomplete'] else 'yok'}", "",
+              "| Sorgu | Niyet | Durum | Zaman / locale / oturum | Güçlü rakipler (ad, sahip, takipçi) | Sınıf |", "|---|---|---|---|---|---|"]
+        for query, level in [(q["broad_baseline"], "broad baseline")] + [(m, "medium-tail") for m in q["medium_tail"]] \
+                + [(q["exact_title"], "birebir video başlığı")]:
+            if query:
+                L.append(f"| `{query.replace('|', '/')}` | {level} |  |  |  |  |")
+        L += ["", "Karar (`öner` / `beklet` / `ele` / `yetersiz kanıt`): ", ""]
+    if not res.get("single_channel_candidates"):
+        L += ["Bu snapshot’ta kendi kanıtı yeterli tek kanallı aday yok.", ""]
     L += ["", "# Birebir başlık adayları — DJ setleri", "",
           "Kural (10 Kasım 2026 kararı): tema videosunda ortak ifade, **tanınmış** DJ setinde birebir video başlığı. "
           f"“Tanınmış” vekil ölçütü: kanal {rl.KNOWN_SUBS:,}+ abone veya kanal adı autocomplete’te geçiyor. Bu, adın Spotify’da "
@@ -122,7 +162,8 @@ def main():
     ddir = profiles.day_dir(day)
     json.dump(res, open(os.path.join(ddir, "opportunities.json"), "w"), indent=1, ensure_ascii=False)
     open(os.path.join(ddir, "spotify_checklist.md"), "w").write(worksheet(res))
-    print(f"{day} {res['profile']}: {len(res['opportunities'])} phrases from {res['hot_videos']} hot videos; naming modes {res['naming_modes']}")
+    print(f"{day} {res['profile']}: {len(res['opportunities'])} phrases from {res['hot_videos']} hot videos; naming modes {res['naming_modes']}; "
+          f"{len(res['single_channel_candidates'])} single-channel candidates")
     for o in res["opportunities"]:
         print(f"{o['intent_level']:16} ch={o['channels']} v={o['videos']} sug={'Y' if o['yt_suggest'] else '-'} | {o['phrase']} -> {o['query_package']['medium_tail']}")
 
