@@ -1,0 +1,340 @@
+{
+ "updated": "2026-12-07",
+ "channels": {
+  "UCEHt70MH7JoRtu2ooNca88Q": {
+   "name": "Crimson Rose Soul",
+   "theme": "amy-winehouse-blues"
+  },
+  "UCZZLb6wqjWBtEt1ouajnDZQ": {
+   "name": "CX650 Music",
+   "theme": "amy-winehouse-blues"
+  },
+  "UC2elU4699ddb-rZYkpb8rfg": {
+   "name": "WILD ROSE BLUES",
+   "theme": "amy-winehouse-blues"
+  },
+  "UCwfchwNNfwXU4SrSwpQqKhg": {
+   "name": "Velvet Rose Blues",
+   "theme": "amy-winehouse-blues"
+  },
+  "UC3G21QVgeeu13fx_QMlfa4Q": {
+   "name": "Wild Soul Blues",
+   "theme": "amy-winehouse-blues"
+  },
+  "UCjwP_kKASK40dA3eAXmmbuw": {
+   "name": "Velvet Brass Blues",
+   "theme": "amy-winehouse-blues"
+  },
+  "UCr89TkQXBYXdSnt7sO95cGA": {
+   "name": "Mirage Afro House",
+   "theme": "arabic-afro-house"
+  },
+  "UC9So6Ouqf1PvuDKNXs3uxdQ": {
+   "name": "DJ Flavya",
+   "theme": "brasilidades"
+  },
+  "UCPFKvwN2W14nZD4HqUI_7Pg": {
+   "name": "Amber Cedar Music",
+   "theme": "coffee-soul"
+  },
+  "UCUQNOSiF6irmmGawUC0uibg": {
+   "name": "Don Zaung",
+   "theme": "dark-jazz-trip-hop"
+  },
+  "UCVTYfWhEfdQUJuiZVOA_08g": {
+   "name": "Sepia Signal",
+   "theme": "dark-jazz-trip-hop"
+  },
+  "UCyxMEEd0jMsK8PRo7WlOPCg": {
+   "name": "Copper Rain Radio",
+   "theme": "dark-jazz-trip-hop"
+  },
+  "UCFr78SQm4fSq-7sppm-tYGw": {
+   "name": "End of Line",
+   "theme": "dark-scifi-ambient"
+  },
+  "UCRPY7yYAuQmMsF5mAi6-ToQ": {
+   "name": "Golden Airwaves",
+   "theme": "department-store"
+  },
+  "UCbG3LSHghtL2pEsoNbdsroQ": {
+   "name": "Ambient World Radio",
+   "theme": "department-store",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UC12JTPZnteeNaum4epyijwA": {
+   "name": "SUNSHINE GROOVES",
+   "theme": "department-store",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCrMngkesw_X3EAtePMmfm0w": {
+   "name": "Golden Amour",
+   "theme": "department-store",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCn2ix6P6vFwZWintW3qwgVg": {
+   "name": "Mirage Noir Radio",
+   "theme": "department-store",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UC8wWHbWsmlJ3TlCLt4-Uu5A": {
+   "name": "Vintage Melody Lounge",
+   "theme": "department-store",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCSsfxICxxPZSHF2F5mNrs3Q": {
+   "name": "Gentleman's Blues Club",
+   "theme": "gentleman-blues"
+  },
+  "UCwf8wfrCg86N5RLI6eCpnjw": {
+   "name": "Quiet Authority Blues",
+   "theme": "gentleman-blues"
+  },
+  "UCKyny8_RFioJDMB2_2S3DZw": {
+   "name": "Noir Gentleman Club",
+   "theme": "gentleman-blues"
+  },
+  "UCqE-ai0wK96zDTxq9WOoxyg": {
+   "name": "VELVET SAVANNAH",
+   "theme": "jazz-funk-soul"
+  },
+  "UCjZIgL7u-Tfn-jTcjE6k0Yg": {
+   "name": "Devil Mafifa",
+   "theme": "mafia-techno"
+  },
+  "UC00ywD_RnJgdUep3KE7RvFQ": {
+   "name": "NOXVARO",
+   "theme": "mafia-techno"
+  },
+  "UCTRVd7AppXr16tPWmXGZnGA": {
+   "name": "Black Throne Music",
+   "theme": "mafia-techno"
+  },
+  "UCk0wai-327ryzUr_fkrNlkg": {
+   "name": "BLACK CODE",
+   "theme": "mafia-techno"
+  },
+  "UCJQ3stxtmHa9bx03Gpb2Lag": {
+   "name": "BLACK SYNDICATE",
+   "theme": "mafia-techno"
+  },
+  "UCJxJLSrc1sZT6_gmU8WRvDQ": {
+   "name": "Velvora Syndicate",
+   "theme": "mafia-techno"
+  },
+  "UCfenIBMM9sXboIbsVckVkGg": {
+   "name": "NEROX",
+   "theme": "mafia-techno",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCRpROa-8A4flOpMbwVDas8Q": {
+   "name": "DONVORA",
+   "theme": "mafia-techno",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCSX1KIdbkZvEDpNVB59h-0w": {
+   "name": "MAFIVOLT",
+   "theme": "mafia-techno",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCmBS2zA_hLlC8ejyyB5utXw": {
+   "name": "NOIRVEX",
+   "theme": "mafia-techno",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UChGLEteGtXvJu_hChm82U6A": {
+   "name": "MAFIA NOIRX",
+   "theme": "mafia-techno",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UC3hh8C5tUYVwX4cs7zcZK3A": {
+   "name": "Mafia Bass",
+   "theme": "mafia-techno",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UC04KJ-fXRHGDJ9xA0l7JVtg": {
+   "name": "Havana Dust Radio",
+   "theme": "mariachi-trip-hop"
+  },
+  "UCUaF4ADvi1K7TlNYOYlrS-w": {
+   "name": "MexiPulse",
+   "theme": "mexican-house"
+  },
+  "UC8Q5QxPIE08p0WGQnQ_G2VQ": {
+   "name": "XOLOMBO MEXI",
+   "theme": "mexican-house"
+  },
+  "UCMwGiqUoEmCvuEzOhOKnDaQ": {
+   "name": "CASA MAGUEY",
+   "theme": "mexican-house"
+  },
+  "UCVvNt0Xayudej3Ro6F07G3w": {
+   "name": "BLACKMAMB44",
+   "theme": "mexican-house"
+  },
+  "UC9ZJLnYnhkqkKdwHfKAwcww": {
+   "name": "Calavera Pulse",
+   "theme": "mexican-house"
+  },
+  "UCBjrcUISLM8OOKqhoWQywag": {
+   "name": "Mexa Groove Club",
+   "theme": "mexican-house"
+  },
+  "UC5gdd8Fod6YPMPYobPYeJew": {
+   "name": "MexiTribe",
+   "theme": "mexican-house"
+  },
+  "UChxCcCy-LL3z03Ns3q96AnQ": {
+   "name": "THE OBSIDIAN CLUB",
+   "theme": "mexican-house",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCAYr_GNIHxHtZQ_orQsiH2A": {
+   "name": "AGAVE SOUND SOCIETY",
+   "theme": "mexican-house",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCgPCL2aV-mzqZjaVKGZulxw": {
+   "name": "Calavera Groove",
+   "theme": "mexican-house",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCkxUT385VKk7_-TWk1ut-sQ": {
+   "name": "THE AZTEC CLUB",
+   "theme": "mexican-house",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCl3cJU3JGk8VUGkNoAIpaHQ": {
+   "name": "Obsidian House Society",
+   "theme": "mexican-house",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCN6bDFhkbGpqR93fMmkhqwQ": {
+   "name": "THE AGAVE ARCHIVE",
+   "theme": "mexican-house",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCRSPl0a7_6B0D2UZINitMhw": {
+   "name": "Cozzee Oldies",
+   "theme": "oldies-another-room"
+  },
+  "UC-dfkq9hxp7qu2LMhY1SpFw": {
+   "name": "Alice's Dream",
+   "theme": "oldies-another-room"
+  },
+  "UCcDfspSb4lS3c2yAshG6u4g": {
+   "name": "Nightscape Jazz",
+   "theme": "oldies-another-room"
+  },
+  "UCPiGPPr8hK6Qskv5Uj2JQiA": {
+   "name": "Vinyl Dream 1950s",
+   "theme": "oldies-another-room"
+  },
+  "UCPRWN9tRDqP4pJCNHItzEIQ": {
+   "name": "Vintage Melody Vault",
+   "theme": "oldies-another-room"
+  },
+  "UChQlXzud5p7pFcvtU3nZo8w": {
+   "name": "Oldies Dream Room",
+   "theme": "oldies-another-room"
+  },
+  "UCLW2RpXNUHQ_TjoTnWKvCSg": {
+   "name": "The Nostalgia Radio",
+   "theme": "oldies-another-room"
+  },
+  "UC2RIBRBi5GqzOaCzMjjToSA": {
+   "name": "NACCHY",
+   "theme": "philosophical-deep-house"
+  },
+  "UC8aYDs3FIorN-sUC7PupXXw": {
+   "name": "Sub-Level",
+   "theme": "philosophical-deep-house",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCL5A988nVnxCBfmyxolooOA": {
+   "name": "Yerai Salguero",
+   "theme": "philosophical-deep-house",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCoq3JIT5wnW1HsN9LezFxFw": {
+   "name": "NOETRA",
+   "theme": "philosophical-deep-house",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UC2OWutYJnkIvKtw2yQwHAwg": {
+   "name": "Mindrift Sessions",
+   "theme": "philosophical-deep-house",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UC9f1WuQnUMCFGQEzr8RL8BQ": {
+   "name": "RUVESCA",
+   "theme": "philosophical-deep-house",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UC2vHcydTrL6ccTZiRSUq2bg": {
+   "name": "Deep Hypno House",
+   "theme": "philosophical-deep-house",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UC2dMQuQwMRq-s03XSes--CQ": {
+   "name": "Reggae Blue Revival",
+   "theme": "reggae-soul"
+  },
+  "UCITHcFdBGjETz8BKrQfD3tg": {
+   "name": "Midnight Reggae Soul",
+   "theme": "reggae-soul"
+  },
+  "UCNMZ0h7alGBitLBgrVSX2Cg": {
+   "name": "Ember Soul Reggae",
+   "theme": "reggae-soul"
+  },
+  "UCGOuV8VhNLv6plZxShcUWCg": {
+   "name": "Velvet Reggae",
+   "theme": "reggae-soul",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCFIF9gFfCEcC4F7hsImF2DQ": {
+   "name": "Reggae Soul Pop",
+   "theme": "reggae-soul",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCH7_-RBHdAsZyWsGllqXq5Q": {
+   "name": "Delta Dub Blues",
+   "theme": "reggae-soul",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UC_lvGDI50kf_ggOoVrURQgQ": {
+   "name": "Reggae Blues Fusion",
+   "theme": "reggae-soul",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCqWuc8seiWhjLV1ysQdeBmw": {
+   "name": "Moonlit Reggae Noir",
+   "theme": "reggae-soul",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCFAqnCti1wHDEJLO8OUGSJQ": {
+   "name": "Whiskey Torch Yard Blues",
+   "theme": "reggae-soul",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCAJTUDSwQg_n1FFllXygzAg": {
+   "name": "SOULFIRE REGGAE",
+   "theme": "reggae-soul",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UCbmsRVI0Ae5WycOUUmzPi7w": {
+   "name": "REGGAE SOUL MEMORIES",
+   "theme": "reggae-soul",
+   "added": "2026-12-07 composio-fallback"
+  },
+  "UC2TLOnpCbF8mt4BrOmzOiRg": {
+   "name": "LUMENLANE",
+   "theme": "vintage-jazz-vinyl"
+  },
+  "UCaiecfXRYOAYWa6TGdHS-Eg": {
+   "name": "Essenza",
+   "theme": "vocal-house-night-drive"
+  }
+ }
+}
