@@ -50,7 +50,7 @@ Her gerçekçi query’yi ayrı kontrol et:
 
 `query_status` sözlüğünü şu şekilde kullan: `completed` = sorgu kutuya girildi, sonuçlar yüklendi, `Playlists` sekmesi tıklandı ve görünür kartlar kaydedildi (kart çıkmadıysa `visible_results=[]`); `access_issue` = sayfa/sonuç/sekme prosedürü tamamlanamadı. Query paketi için aday düzeyi `query_coverage=complete` (planlananların tümü completed), `partial` (bazıları completed, bazıları access_issue), `unknown` (hiçbiri completed) olur. Yüklü boş sonuç `completed` sayılır, ama yalnızca o query’nin görünür sonucunu açıklar; katalog yokluğu kanıtı değildir.
 
-Doğrudan `open.spotify.com/search/<sorgu>/playlists` adresini açmak 1–4. adımlara eşdeğerdir (2026-12-07 testi: aynı adres, aynı kartlar; `DECISIONS.md`). Otomatik kontrol `discovery/spotify_search.js` ile yapılır ve her sorgu için `status`, zaman, locale, oturum ve kartları (Spotify'ın kendi listeleri `spotify_owned` ile ayrılmış) kaydeder. Dış web snippet’i bu kontrolün yerine geçmez. Sonuç sayfasının ülke ve oturum bağlamı kullanıcının hesabıyla aynı olmayabilir; örneğin oturumsuz sandbox locale’si kullanıcı hesabı değildir.
+Doğrudan `open.spotify.com/search/<sorgu>/playlists` adresini açmak 1–4. adımlara eşdeğerdir (2026-12-07 testi: aynı adres, aynı kartlar; `DECISIONS.md`). Otomatik kontrol `discovery/spotify_search.js` ile yapılır ve her sorgu için `status` (`completed`/`suspect`/`access_issue`), zaman, locale, oturum ve kartları (Spotify'ın kendi listeleri `spotify_owned` ile ayrılmış) kaydeder. Dış web snippet’i bu kontrolün yerine geçmez. Sonuç sayfasının ülke ve oturum bağlamı kullanıcının hesabıyla aynı olmayabilir; örneğin oturumsuz sandbox locale’si kullanıcı hesabı değildir.
 
 ### Kart sınıflandırması
 
