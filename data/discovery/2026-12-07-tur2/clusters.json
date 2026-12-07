@@ -1,0 +1,851 @@
+[
+ {
+  "pattern": "gangster trap",
+  "n_channels": 12,
+  "channels": [
+   "NOXVARO",
+   "DONVORA",
+   "NEROX",
+   "Devil Mafifa",
+   "Velvora Syndicate",
+   "Mafia Bass",
+   "MAFIA NOIRX",
+   "MAFIVOLT",
+   "BLACK CODE",
+   "NOIRVEX",
+   "Black Throne Music",
+   "BLACK SYNDICATE"
+  ],
+  "examples": [
+   "NOXVARO | 11851 | 4d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "DONVORA | 38083 | 14d | Mafia Music • No Questions | Dark Minimal Techno • Gangster Trap • Deep Bass • Night Drive",
+   "NOXVARO | 2198 | 1d | MAFIA MUSIC 🔥 NO RULES, NO LIMITS | Dark Minimal Techno • Gangster Trap • Deep Bass",
+   "NOXVARO | 25752 | 12d | MAFIA MUSIC 💀 Empire Of Ashes | Dark Minimal Techno • Gangster Trap • Deep Bass",
+   "NEROX | 9228 | 14d | MAFIA MUSIC 💀 Empire Of Ashes | Dark Minimal Techno • Gangster Trap • Deep Bass"
+  ]
+ },
+ {
+  "pattern": "deep bass",
+  "n_channels": 11,
+  "channels": [
+   "Devil Mafifa",
+   "NOXVARO",
+   "DONVORA",
+   "Velvora Syndicate",
+   "NEROX",
+   "MAFIA NOIRX",
+   "NOIRVEX",
+   "MAFIVOLT",
+   "Mafia Bass",
+   "Black Throne Music",
+   "BLACK SYNDICATE"
+  ],
+  "examples": [
+   "Devil Mafifa | 90471 | 13d | Mafia Music 🚘 ONE WAY TO VEGAS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 11851 | 4d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "DONVORA | 38083 | 14d | Mafia Music • No Questions | Dark Minimal Techno • Gangster Trap • Deep Bass • Night Drive",
+   "Devil Mafifa | 20881 | 8d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 2198 | 1d | MAFIA MUSIC 🔥 NO RULES, NO LIMITS | Dark Minimal Techno • Gangster Trap • Deep Bass"
+  ]
+ },
+ {
+  "pattern": "deep house mix",
+  "n_channels": 10,
+  "channels": [
+   "Essenza",
+   "OISAC Music",
+   "Solaris Shore Deep",
+   "NOETRA",
+   "Sub-Level",
+   "Yerai Salguero",
+   "RUVESCA",
+   "Deep Hypno House",
+   "Mindrift Sessions",
+   "NACCHY"
+  ],
+  "examples": [
+   "Essenza | 60K | 7d ago | Deep House Mix 2027 - Take the Long Way Home • Vocal House for Night Drives #2",
+   "OISAC Music | 204K | 6d ago | DEEP HOUSE MIX 2026 🔥 | LEGENDARY HITS REIMAGINED | 2 HOURS OF NONSTOP MUSIC",
+   "Solaris Shore Deep | 18K | 2w ago | Deep House Mix 2026 | Luxury Sunset Infinity Pool Chill Deep House Music For Summer Relaxa",
+   "Essenza | 240261 | 15d | Deep House Mix 2027 - Take the Long Way Home • Vocal House for Night Drives",
+   "Essenza | 60307 | 8d | Deep House Mix 2027 - Take the Long Way Home • Vocal House for Night Drives #2"
+  ]
+ },
+ {
+  "pattern": "dark minimal techno",
+  "n_channels": 10,
+  "channels": [
+   "Devil Mafifa",
+   "NOXVARO",
+   "DONVORA",
+   "NEROX",
+   "Velvora Syndicate",
+   "MAFIA NOIRX",
+   "NOIRVEX",
+   "MAFIVOLT",
+   "Mafia Bass",
+   "Black Throne Music"
+  ],
+  "examples": [
+   "Devil Mafifa | 90471 | 13d | Mafia Music 🚘 ONE WAY TO VEGAS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 11851 | 4d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "DONVORA | 38083 | 14d | Mafia Music • No Questions | Dark Minimal Techno • Gangster Trap • Deep Bass • Night Drive",
+   "Devil Mafifa | 20881 | 8d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 2198 | 1d | MAFIA MUSIC 🔥 NO RULES, NO LIMITS | Dark Minimal Techno • Gangster Trap • Deep Bass"
+  ]
+ },
+ {
+  "pattern": "criminal energy",
+  "n_channels": 10,
+  "channels": [
+   "Devil Mafifa",
+   "NOXVARO",
+   "NEROX",
+   "Velvora Syndicate",
+   "MAFIA NOIRX",
+   "NOIRVEX",
+   "MAFIVOLT",
+   "DONVORA",
+   "Black Throne Music",
+   "Mafia Bass"
+  ],
+  "examples": [
+   "Devil Mafifa | 90471 | 13d | Mafia Music 🚘 ONE WAY TO VEGAS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 11851 | 4d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "Devil Mafifa | 20881 | 8d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Devil Mafifa | 6196 | 3d | Mafia Music 🚬 THE FAMILY BUSINESS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Devil Mafifa | 18342 | 12d | Mafia Music 🥃 FREE MEN | Dark Minimal Techno • Deep Bass • Criminal Energy"
+  ]
+ },
+ {
+  "pattern": "amy winehouse & damian marley",
+  "n_channels": 8,
+  "channels": [
+   "Midnight Reggae Soul",
+   "Reggae Soul Pop",
+   "Velvet Reggae",
+   "Moonlit Reggae Noir",
+   "REGGAE SOUL MEMORIES",
+   "Whiskey Torch Yard Blues",
+   "Delta Dub Blues",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "Midnight Reggae Soul | 60713 | 12d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music",
+   "Midnight Reggae Soul | 1814 | 1d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music",
+   "Reggae Soul Pop | 21977 | 13d | Amy Winehouse & Damian Marley - Island of Dreams | Best Reggae Blues Pop Romantic Songs 20",
+   "Midnight Reggae Soul | 2986 | 2d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music",
+   "Midnight Reggae Soul | 2695 | 3d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music"
+  ]
+ },
+ {
+  "pattern": "night drive",
+  "n_channels": 8,
+  "channels": [
+   "DONVORA",
+   "NOXVARO",
+   "MAFIVOLT",
+   "Mafia Bass",
+   "MAFIA NOIRX",
+   "NEROX",
+   "Velvora Syndicate",
+   "Black Throne Music"
+  ],
+  "examples": [
+   "DONVORA | 38083 | 14d | Mafia Music • No Questions | Dark Minimal Techno • Gangster Trap • Deep Bass • Night Drive",
+   "NOXVARO | 4826 | 8d | Mafia Music 💵 THE VAULT JOB | Dark Minimal Techno • Gangster Trap • Deep Bass • Night Driv",
+   "MAFIVOLT | 885 | 4d | Mafia Music • LOST HOURS | Dark Minimal Techno • Gangster Trap • Deep Bass • Night Drive",
+   "Mafia Bass | 400 | 2d | MAFIA MUSIC 💰 MONEY KNOWS US | Dark Minimal Techno • Gangster Trap • Deep Bass • Night Dri",
+   "Mafia Bass | 739 | 6d | Mafia Music • No Questions | Dark Minimal Techno • Gangster Trap • Deep Bass • Night Drive"
+  ]
+ },
+ {
+  "pattern": "mafia music",
+  "n_channels": 8,
+  "channels": [
+   "DONVORA",
+   "Velvora Syndicate",
+   "NOXVARO",
+   "NEROX",
+   "Mafia Bass",
+   "MAFIVOLT",
+   "BLACK CODE",
+   "BLACK SYNDICATE"
+  ],
+  "examples": [
+   "DONVORA | 38083 | 14d | Mafia Music • No Questions | Dark Minimal Techno • Gangster Trap • Deep Bass • Night Drive",
+   "Velvora Syndicate | 12229 | 13d | BLACK DYNASTY ☠️ | Minimal Techno · Mafia Music • Deep Bass · Criminal Vibes | Velvora Syn",
+   "NOXVARO | 1844 | 2d | Mafia Music • FOR YOUR EARS ONLY | Dark Minimal Techno 2026 • Deep Bass • Criminal Energy",
+   "NOXVARO | 4667 | 11d | Mafia Music • SAINTS KEEP SECRETS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NEROX | 5121 | 16d | SKYLINE KING ♠️ | Mafia Music • Minimal Techno • Deep Bass • Gentleman Gangster Vibes"
+  ]
+ },
+ {
+  "pattern": "dark techno",
+  "n_channels": 5,
+  "channels": [
+   "Hypnotic Night Sessions",
+   "MAFIA NOIRX",
+   "MAFIVOLT",
+   "NOIRVEX",
+   "Black Throne Music"
+  ],
+  "examples": [
+   "Hypnotic Night Sessions | 34K | 11d ago | Dark Techno 2026 🖤 | SILVER NOIR | Hypnotic Female DJ Mix | Underground Techno",
+   "MAFIA NOIRX | 1389 | 12d | MAFIA MUSIC 🥃 A KING NEVER BEGS | Dark Techno • Gangster Trap • Deep Bass",
+   "MAFIA NOIRX | 1478 | 15d | MAFIA MUSIC ♠️ RULES OF THE UNDERWORLD | Gangster Trap • Dark Techno • Deep Bass",
+   "MAFIVOLT | 741 | 15d | MAFIA MUSIC ♠️ KING OF NO MAN’S LAND | Dark Techno • Criminal Energy • Deep Bass",
+   "NOIRVEX | 408 | 10d | MAFIA MUSIC ♠️ THE SHADOW KING | Dark Techno • Deep Bass • Criminal Energy"
+  ]
+ },
+ {
+  "pattern": "mafia music empire of ashes",
+  "n_channels": 5,
+  "channels": [
+   "NOXVARO",
+   "NEROX",
+   "NOIRVEX",
+   "Velvora Syndicate",
+   "MAFIVOLT"
+  ],
+  "examples": [
+   "NOXVARO | 25752 | 12d | MAFIA MUSIC 💀 Empire Of Ashes | Dark Minimal Techno • Gangster Trap • Deep Bass",
+   "NEROX | 9228 | 14d | MAFIA MUSIC 💀 Empire Of Ashes | Dark Minimal Techno • Gangster Trap • Deep Bass",
+   "NOIRVEX | 445 | 3d | MAFIA MUSIC 💀 Empire Of Ashes | Dark Minimal Techno • Gangster Trap • Deep Bass",
+   "NOIRVEX | 1362 | 11d | MAFIA MUSIC 💀 Empire Of Ashes | Dark Minimal Techno • Gangster Trap • Deep Bass",
+   "Velvora Syndicate | 910 | 12d | MAFIA MUSIC 💀 Empire Of Ashes | Dark Minimal Techno • Gangster Trap • Deep Bass"
+  ]
+ },
+ {
+  "pattern": "amy winehouse inspired soulful classic blues playlist",
+  "n_channels": 5,
+  "channels": [
+   "Velvet Brass Blues",
+   "WILD ROSE BLUES",
+   "Crimson Rose Soul",
+   "Velvet Rose Blues",
+   "Wild Soul Blues"
+  ],
+  "examples": [
+   "Velvet Brass Blues | 13876 | 8d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea",
+   "WILD ROSE BLUES | 14484 | 9d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Vintage Blues & Soulful Female V",
+   "Crimson Rose Soul | 7955 | 10d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "Velvet Rose Blues | 7457 | 10d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "WILD ROSE BLUES | 5158 | 13d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Deep Emotional Blues Full Album "
+  ]
+ },
+ {
+  "pattern": "mafia style",
+  "n_channels": 5,
+  "channels": [
+   "DONVORA",
+   "NEROX",
+   "Mafia Bass",
+   "MAFIVOLT",
+   "NOIRVEX"
+  ],
+  "examples": [
+   "DONVORA | 3675 | 11d | NOIR HEAVEN - Mafia Style [GANGSTER TRAP]",
+   "NEROX | 972 | 5d | Mafia Style • Vendetta Code ♠️ Luxury Minimal Techno 2026 • Gangster Trap • Deep Bass",
+   "DONVORA | 1765 | 10d | Mafia Style • SHADOW PROTOCOL • Gangster Trap • Deep Bass",
+   "Mafia Bass | 709 | 5d | Mafia Style • CITY GHOSTS • Gangster Trap • Deep Bass",
+   "NEROX | 1290 | 12d | MAFIA STYLE • Power Moves | Dark Minimal Techno Mix • Gangster Trap • Deep Bass"
+  ]
+ },
+ {
+  "pattern": "mafia music one way to vegas",
+  "n_channels": 4,
+  "channels": [
+   "Devil Mafifa",
+   "NOXVARO",
+   "MAFIVOLT",
+   "Mafia Bass"
+  ],
+  "examples": [
+   "Devil Mafifa | 90471 | 13d | Mafia Music 🚘 ONE WAY TO VEGAS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 4040 | 6d | Mafia Music 🚘 ONE WAY TO VEGAS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 2979 | 5d | Mafia Music 🚘 ONE WAY TO VEGAS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "MAFIVOLT | 1308 | 3d | Mafia Music 🚘 ONE WAY TO VEGAS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Mafia Bass | 669 | 4d | Mafia Music 🚘 ONE WAY TO VEGAS | Dark Minimal Techno • Deep Bass • Criminal Energy"
+  ]
+ },
+ {
+  "pattern": "philosophical deep house",
+  "n_channels": 4,
+  "channels": [
+   "Yerai Salguero",
+   "NACCHY",
+   "Deep Hypno House",
+   "Mindrift Sessions"
+  ],
+  "examples": [
+   "Yerai Salguero | 51186 | 15d | PURPLE ROOM | Philosophical Deep House — Full Album",
+   "NACCHY | 1494 | 2d | BEFORE THE ANSWER | Philosophical Deep House • Spoken Word | NACCHY",
+   "Deep Hypno House | 222 | 2d | Hypnotic Deep House 🦅 Falcon 🦅 Mix 2026 | Philosophical Deep House | Deep Hypno House",
+   "Mindrift Sessions | 440 | 9d | Why Does Silence Feel So Loud? | Philosophical Deep House",
+   "Mindrift Sessions | 436 | 10d | What If Nothing Was Missing? | Philosophical Deep House"
+  ]
+ },
+ {
+  "pattern": "mafia music the infamous",
+  "n_channels": 4,
+  "channels": [
+   "NOXVARO",
+   "Velvora Syndicate",
+   "MAFIVOLT",
+   "NOIRVEX"
+  ],
+  "examples": [
+   "NOXVARO | 11851 | 4d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "Velvora Syndicate | 1285 | 2d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "Velvora Syndicate | 1106 | 5d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "MAFIVOLT | 938 | 5d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "NOIRVEX | 269 | 2d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E"
+  ]
+ },
+ {
+  "pattern": "mafia music play it again",
+  "n_channels": 4,
+  "channels": [
+   "Devil Mafifa",
+   "NOXVARO",
+   "MAFIVOLT",
+   "Velvora Syndicate"
+  ],
+  "examples": [
+   "Devil Mafifa | 20881 | 8d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 4089 | 7d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "MAFIVOLT | 731 | 6d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Velvora Syndicate | 390 | 6d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy"
+  ]
+ },
+ {
+  "pattern": "timeless blues soul & heartbreak",
+  "n_channels": 4,
+  "channels": [
+   "Velvet Brass Blues",
+   "Crimson Rose Soul",
+   "WILD ROSE BLUES",
+   "Velvet Rose Blues"
+  ],
+  "examples": [
+   "Velvet Brass Blues | 13876 | 8d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea",
+   "Crimson Rose Soul | 638 | 2d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea",
+   "Velvet Brass Blues | 276 | 1d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea",
+   "Velvet Brass Blues | 235 | 2d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea",
+   "Velvet Brass Blues | 314 | 5d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea"
+  ]
+ },
+ {
+  "pattern": "mafia music riders in the fog",
+  "n_channels": 4,
+  "channels": [
+   "Devil Mafifa",
+   "NOXVARO",
+   "Velvora Syndicate",
+   "MAFIVOLT"
+  ],
+  "examples": [
+   "Devil Mafifa | 5187 | 5d | Mafia Music 🐎 RIDERS IN THE FOG | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 1817 | 3d | Mafia Music 🐎 RIDERS IN THE FOG | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Velvora Syndicate | 1482 | 4d | Mafia Music 🐎 RIDERS IN THE FOG | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "MAFIVOLT | 246 | 1d | Mafia Music 🐎 RIDERS IN THE FOG | Dark Minimal Techno • Deep Bass • Criminal Energy"
+  ]
+ },
+ {
+  "pattern": "minimal techno",
+  "n_channels": 4,
+  "channels": [
+   "Velvora Syndicate",
+   "NEROX",
+   "Black Throne Music",
+   "MAFIVOLT"
+  ],
+  "examples": [
+   "Velvora Syndicate | 12229 | 13d | BLACK DYNASTY ☠️ | Minimal Techno · Mafia Music • Deep Bass · Criminal Vibes | Velvora Syn",
+   "NEROX | 5121 | 16d | SKYLINE KING ♠️ | Mafia Music • Minimal Techno • Deep Bass • Gentleman Gangster Vibes",
+   "NEROX | 4651 | 22d | NO ALIBI | Minimal Techno • Criminal Energy • Deep Tech Bass",
+   "Black Throne Music | 292 | 2d | MAFIA MUSIC ♠️ THE GENTLEMAN'S GAME | Minimal Techno • Gangster Trap • Deep Bass",
+   "Velvora Syndicate | 1400 | 11d | SKYLINE KING ♠️ | Mafia Music • Minimal Techno • Deep Bass • Gentleman Gangster Vibes"
+  ]
+ },
+ {
+  "pattern": "mexican house",
+  "n_channels": 4,
+  "channels": [
+   "MexiPulse",
+   "MexiTribe",
+   "Mexa Groove Club",
+   "BLACKMAMB44"
+  ],
+  "examples": [
+   "MexiPulse | 2676 | 4d | 🇲🇽 Mexican House 🔥 – Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiTribe | 1142 | 6d | 🇲🇽 Mexican House🔥– Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiPulse | 427 | 3d | 🇲🇽 Mexican House 🔥 – Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "Mexa Groove Club | 109 | 1d | 🇲🇽 Mexican House 2026 🎧 – Los Mejores Beats para Bailar 🔥🌵",
+   "BLACKMAMB44 | 1001 | 14d | 🇲🇽 Mexican House🔥 – Fiesta Latina con Beats Electrónicos ☀️💃"
+  ]
+ },
+ {
+  "pattern": "whisper of the tide",
+  "n_channels": 4,
+  "channels": [
+   "Moonlit Reggae Noir",
+   "Velvet Reggae",
+   "Reggae Soul Pop",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "Moonlit Reggae Noir | 5495 | 10d | Amy Winehouse & Damian Marley Style - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Gr",
+   "Moonlit Reggae Noir | 869 | 6d | Amy Winehouse & Damian Marley Style - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Gr",
+   "Velvet Reggae | 223 | 4d | Adele & Gregory Isaacs - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Rhythms 2026",
+   "Reggae Soul Pop | 279 | 11d | Adele & Gregory Isaacs - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Grooves 2026",
+   "Velvet Reggae | 304 | 14d | Adele & Gregory Isaacs - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Rhythms 2026"
+  ]
+ },
+ {
+  "pattern": "mafia music gangsters never lose their cool",
+  "n_channels": 4,
+  "channels": [
+   "NOIRVEX",
+   "Velvora Syndicate",
+   "MAFIVOLT",
+   "Black Throne Music"
+  ],
+  "examples": [
+   "NOIRVEX | 718 | 7d | MAFIA MUSIC ♠️ GANGSTERS NEVER LOSE THEIR COOL | Deep Bass • Criminal Energy",
+   "Velvora Syndicate | 992 | 10d | MAFIA MUSIC ♠️ GANGSTERS NEVER LOSE THEIR COOL | Deep Bass • Criminal Energy | Velvora Syn",
+   "Velvora Syndicate | 410 | 9d | MAFIA MUSIC ♠️ GANGSTERS NEVER LOSE THEIR COOL | Deep Bass • Criminal Energy",
+   "MAFIVOLT | 349 | 8d | MAFIA MUSIC ♠️ GANGSTERS NEVER LOSE THEIR COOL | Deep Bass • Criminal Energy",
+   "Black Throne Music | 102 | 7d | MAFIA MUSIC ♠️ GANGSTERS NEVER LOSE THEIR COOL | Deep Bass • Criminal Energy"
+  ]
+ },
+ {
+  "pattern": "deep & tribal house grooves",
+  "n_channels": 4,
+  "channels": [
+   "CASA MAGUEY",
+   "Calavera Groove",
+   "AGAVE SOUND SOCIETY",
+   "Obsidian House Society"
+  ],
+  "examples": [
+   "CASA MAGUEY | 1061 | 21d | AZTEC HOUSE | Deep & Tribal House Grooves • Ancient Mesoamerican Night",
+   "Calavera Groove | 151 | 6d | JALISCO HOUSE | Deep & Tribal House Grooves • Ancient Mesoamerican Night",
+   "AGAVE SOUND SOCIETY | 141 | 26d | AZTEC HOUSE - Deep & Tribal House Grooves • Ancient Mesoamerican Night",
+   "Obsidian House Society | 1 | 4d | CHIAPAS HOUSE | Deep & Tribal House Grooves • Guitars, Trumpets & Desert Nights",
+   "Obsidian House Society | 1 | 13d | RANCHERA HOUSE | Deep & Tribal House Grooves • Through the World of Frida Kahlo"
+  ]
+ },
+ {
+  "pattern": "ancient mesoamerican night",
+  "n_channels": 4,
+  "channels": [
+   "CASA MAGUEY",
+   "Calavera Groove",
+   "AGAVE SOUND SOCIETY",
+   "Obsidian House Society"
+  ],
+  "examples": [
+   "CASA MAGUEY | 1061 | 21d | AZTEC HOUSE | Deep & Tribal House Grooves • Ancient Mesoamerican Night",
+   "Calavera Groove | 151 | 6d | JALISCO HOUSE | Deep & Tribal House Grooves • Ancient Mesoamerican Night",
+   "AGAVE SOUND SOCIETY | 141 | 26d | AZTEC HOUSE - Deep & Tribal House Grooves • Ancient Mesoamerican Night",
+   "Obsidian House Society | 1 | 9d | AZTEC HOUSE | Jungle Rituals & Psychedelic Mexican House • Ancient Mesoamerican Night"
+  ]
+ },
+ {
+  "pattern": "psychedelic folk house",
+  "n_channels": 4,
+  "channels": [
+   "CASA MAGUEY",
+   "Calavera Groove",
+   "AGAVE SOUND SOCIETY",
+   "Obsidian House Society"
+  ],
+  "examples": [
+   "CASA MAGUEY | 480 | 25d | NIGHTS OF JALISCO | Psychedelic Folk House | 118 BPM",
+   "Calavera Groove | 64 | 7d | OAXACA HOUSE | Psychedelic Folk House | 118 BPM",
+   "AGAVE SOUND SOCIETY | 196 | 29d | NIGHTS OF JALISCO - Psychedelic Folk House | 118 BPM",
+   "Obsidian House Society | 1 | 12d | OAXACA HOUSE 🌵 | Psychedelic Folk House • Sunset, Desert & Latin Vibes 118 BPM"
+  ]
+ },
+ {
+  "pattern": "smooth reggae blues pop chill music",
+  "n_channels": 3,
+  "channels": [
+   "Midnight Reggae Soul",
+   "Velvet Reggae",
+   "Reggae Soul Pop"
+  ],
+  "examples": [
+   "Midnight Reggae Soul | 60713 | 12d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music",
+   "Midnight Reggae Soul | 1814 | 1d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music",
+   "Midnight Reggae Soul | 2986 | 2d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music",
+   "Midnight Reggae Soul | 2695 | 3d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music",
+   "Midnight Reggae Soul | 807 | 4d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music"
+  ]
+ },
+ {
+  "pattern": "mafia music the family business",
+  "n_channels": 3,
+  "channels": [
+   "Devil Mafifa",
+   "Velvora Syndicate",
+   "MAFIVOLT"
+  ],
+  "examples": [
+   "Devil Mafifa | 6196 | 3d | Mafia Music 🚬 THE FAMILY BUSINESS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Velvora Syndicate | 336 | 1d | Mafia Music 🚬 THE FAMILY BUSINESS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "MAFIVOLT | 354 | 2d | Mafia Music 🚬 THE FAMILY BUSINESS | Dark Minimal Techno • Deep Bass • Criminal Energy"
+  ]
+ },
+ {
+  "pattern": "emotional deep house mix",
+  "n_channels": 3,
+  "channels": [
+   "Sub-Level",
+   "Yerai Salguero",
+   "Mindrift Sessions"
+  ],
+  "examples": [
+   "Sub-Level | 14756 | 9d | Emotional Deep House Mix 2026 | Healing in Silence | Philosophical & Hypnotic Late Night H",
+   "Yerai Salguero | 2343 | 4d | Emotional Deep House Mix 2026 | Healing in Silence | Philosophical & Hypnotic Late Night H",
+   "Yerai Salguero | 571 | 1d | Emotional Deep House Mix 2026 | Healing in Silence | Philosophical & Hypnotic Late Night H",
+   "Yerai Salguero | 3315 | 6d | Emotional Deep House Mix 2026 | Healing in Silence | Philosophical & Hypnotic Late Night H",
+   "Mindrift Sessions | 535 | 2d | Everything We Never Said | Emotional Deep House Mix 2026"
+  ]
+ },
+ {
+  "pattern": "heartbreak songs & vintage soul",
+  "n_channels": 3,
+  "channels": [
+   "Crimson Rose Soul",
+   "Velvet Rose Blues",
+   "WILD ROSE BLUES"
+  ],
+  "examples": [
+   "Crimson Rose Soul | 7955 | 10d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "Velvet Rose Blues | 7457 | 10d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "Velvet Rose Blues | 54 | 1d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "WILD ROSE BLUES | 148 | 3d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "WILD ROSE BLUES | 214 | 7d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul"
+  ]
+ },
+ {
+  "pattern": "ritmos mexicanos que te harán bailar",
+  "n_channels": 3,
+  "channels": [
+   "MexiPulse",
+   "MexiTribe",
+   "Mexa Groove Club"
+  ],
+  "examples": [
+   "MexiPulse | 2676 | 4d | 🇲🇽 Mexican House 🔥 – Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiTribe | 1142 | 6d | 🇲🇽 Mexican House🔥– Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiPulse | 427 | 3d | 🇲🇽 Mexican House 🔥 – Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiPulse | 351 | 5d | 🇲🇽 Mexican House 🔥 – Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiTribe | 237 | 9d | 🇲🇽 Mexican House🔥– Ritmos Mexicanos que Te Harán Bailar 🌴☀️| MexiTribe"
+  ]
+ },
+ {
+  "pattern": "philosophical deep house mix",
+  "n_channels": 3,
+  "channels": [
+   "Sub-Level",
+   "NACCHY",
+   "Mindrift Sessions"
+  ],
+  "examples": [
+   "Sub-Level | 3501 | 6d | Philosophical Deep House Mix 2026 | For Overthinkers at 3 AM | Emotional & Hypnotic Deep H",
+   "NACCHY | 3365 | 9d | THE INVISIBLE THREAD II | WOODEN MINDS – Philosophical Deep House Mix | NACCHY",
+   "NACCHY | 1781 | 7d | QUESTION EVERYTHING | Philosophical Deep House Mix | NACCHY",
+   "Mindrift Sessions | 2467 | 13d | The Quiet Noise Inside | Philosophical Deep House Mix 2026"
+  ]
+ },
+ {
+  "pattern": "amy winehouse & damian marley style",
+  "n_channels": 3,
+  "channels": [
+   "Moonlit Reggae Noir",
+   "Reggae Blue Revival",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "Moonlit Reggae Noir | 5495 | 10d | Amy Winehouse & Damian Marley Style - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Gr",
+   "Moonlit Reggae Noir | 869 | 6d | Amy Winehouse & Damian Marley Style - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Gr",
+   "Moonlit Reggae Noir | 1273 | 9d | Amy Winehouse & Damian Marley Style – Golden Midnight | Timeless Reggae Blues Pop Chill Gr",
+   "Reggae Blue Revival | 972 | 10d | Rainy Caribbean Soul 🌧️ | Reggae Blue Revival | Amy Winehouse & Damian Marley Style",
+   "Reggae Blue Revival | 64 | 1d | Rainy Caribbean Soul 🌧️ | Reggae Blue Revival | Amy Winehouse & Damian Marley Style"
+  ]
+ },
+ {
+  "pattern": "reggae blues pop timeless grooves",
+  "n_channels": 3,
+  "channels": [
+   "Moonlit Reggae Noir",
+   "Reggae Soul Pop",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "Moonlit Reggae Noir | 5495 | 10d | Amy Winehouse & Damian Marley Style - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Gr",
+   "Moonlit Reggae Noir | 869 | 6d | Amy Winehouse & Damian Marley Style - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Gr",
+   "Reggae Soul Pop | 279 | 11d | Adele & Gregory Isaacs - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Grooves 2026",
+   "Reggae Blues Fusion | 25 | 4d | Amy Winehouse & Damian Marley Style - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Gr",
+   "Reggae Blues Fusion | 19 | 14d | Amy Winehouse & Damian Marley Style - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Gr"
+  ]
+ },
+ {
+  "pattern": "amy winehouse & damian marley inspired",
+  "n_channels": 3,
+  "channels": [
+   "Ember Soul Reggae",
+   "Reggae Blue Revival",
+   "SOULFIRE REGGAE"
+  ],
+  "examples": [
+   "Ember Soul Reggae | 5935 | 12d | Amy Winehouse & Damian Marley Inspired | Quiet Reggae Blues Ballads of Love, Truth & Stayi",
+   "Ember Soul Reggae | 463 | 1d | Amy Winehouse & Damian Marley Inspired | Vintage Reggae Blues, Buried Letters & Daybreak T",
+   "Ember Soul Reggae | 787 | 2d | Amy Winehouse & Damian Marley Inspired | Quiet Reggae Blues Ballads of Love, Truth & Stayi",
+   "Ember Soul Reggae | 696 | 7d | Amy Winehouse & Damian Marley Inspired | Reggae Blues Duets of Mercy, Truth & Second Chanc",
+   "Ember Soul Reggae | 790 | 8d | Amy Winehouse & Damian Marley Inspired | Vintage Reggae Blues, Lost Letters & Quiet Mercy"
+  ]
+ },
+ {
+  "pattern": "velvet current",
+  "n_channels": 3,
+  "channels": [
+   "Moonlit Reggae Noir",
+   "REGGAE SOUL MEMORIES",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "Moonlit Reggae Noir | 950 | 3d | Amy Winehouse & Damian Marley - Velvet Current 🔊 | Reggae Blues Pop Timeless Groove 2026",
+   "REGGAE SOUL MEMORIES | 383 | 7d | Amy Winehouse & Damian Marley - Velvet Current 🔊 | Reggae Blues Pop Timeless Groove 2026",
+   "Moonlit Reggae Noir | 280 | 13d | Amy Winehouse & Damian Marley - Velvet Current 🔊 | Reggae Blues Pop Timeless Groove 2026",
+   "Reggae Blues Fusion | 49 | 8d | Amy Winehouse & Damian Marley - Velvet Current 🔊 | Reggae Blues Pop Timeless Groove 2026"
+  ]
+ },
+ {
+  "pattern": "reggae blues pop timeless groove",
+  "n_channels": 3,
+  "channels": [
+   "Moonlit Reggae Noir",
+   "REGGAE SOUL MEMORIES",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "Moonlit Reggae Noir | 950 | 3d | Amy Winehouse & Damian Marley - Velvet Current 🔊 | Reggae Blues Pop Timeless Groove 2026",
+   "REGGAE SOUL MEMORIES | 1587 | 13d | Amy Winehouse & Damian Marley - Dub Regret 🔊 | Reggae Blues Pop Timeless Groove 2026",
+   "Moonlit Reggae Noir | 453 | 7d | Amy Winehouse & Damian Marley - Lowdown Lion 🔊 | Reggae Blues Pop Timeless Groove 2026",
+   "REGGAE SOUL MEMORIES | 577 | 9d | Amy Winehouse & Damian Marley - Golden Blues 🔊 | Reggae Blues Pop Timeless Groove 2026",
+   "REGGAE SOUL MEMORIES | 383 | 7d | Amy Winehouse & Damian Marley - Velvet Current 🔊 | Reggae Blues Pop Timeless Groove 2026"
+  ]
+ },
+ {
+  "pattern": "gangster music & deep bass mix",
+  "n_channels": 3,
+  "channels": [
+   "Velvora Syndicate",
+   "NEROX",
+   "NOIRVEX"
+  ],
+  "examples": [
+   "Velvora Syndicate | 523 | 3d | MAFIA FAMILY BUSINESS | Gangster Music & Deep Bass Mix | Velvora Syndicate",
+   "NEROX | 1136 | 7d | Nameless Empire | Gangster Music & Deep Bass Mix",
+   "Velvora Syndicate | 473 | 7d | MAFIA AFTER DARK | Gangster Music & Deep Bass Mix | Velvora Syndicate",
+   "NOIRVEX | 378 | 6d | MAFIA AFTER DARK 💸 MONEY HAS NO LIMITS | Gangster Music & Deep Bass Mix"
+  ]
+ },
+ {
+  "pattern": "heavy bass",
+  "n_channels": 3,
+  "channels": [
+   "MAFIA NOIRX",
+   "Mafia Bass",
+   "BLACK SYNDICATE"
+  ],
+  "examples": [
+   "MAFIA NOIRX | 1070 | 7d | MAFIA MUSIC 🚬 THE LAST BOSS | Dark Minimal Techno • Criminal Energy • Heavy Bass",
+   "MAFIA NOIRX | 2032 | 14d | MAFIA NIGHTS 🥃 TRUST NO ONE | Criminal Energy • Dark Minimal Techno • Heavy Bass",
+   "MAFIA NOIRX | 1680 | 13d | MAFIA MUSIC 🥀 NO QUESTIONS ASKED | Dark Minimal Techno • Gangster Sound • Heavy Bass",
+   "Mafia Bass | 861 | 13d | BLACK LEATHER BLUES | Mafia Style • Gangster Trap • Heavy Bass",
+   "BLACK SYNDICATE | 5 | 4d | BLACK LEATHER BLUES   Mafia Style • Gangster Trap • Heavy Bass"
+  ]
+ },
+ {
+  "pattern": "city ghosts",
+  "n_channels": 3,
+  "channels": [
+   "Mafia Bass",
+   "DONVORA",
+   "NOIRVEX"
+  ],
+  "examples": [
+   "Mafia Bass | 709 | 5d | Mafia Style • CITY GHOSTS • Gangster Trap • Deep Bass",
+   "DONVORA | 416 | 7d | Mafia Style • CITY GHOSTS • Gangster Trap • Deep Bass",
+   "NOIRVEX | 349 | 9d | Mafia Style • CITY GHOSTS • Gangster Trap • Deep Bass"
+  ]
+ },
+ {
+  "pattern": "hypnotic deep house mix",
+  "n_channels": 3,
+  "channels": [
+   "Mindrift Sessions",
+   "Mirage Afro House",
+   "RUVESCA"
+  ],
+  "examples": [
+   "Mindrift Sessions | 1662 | 12d | Night Drive Through the Unknown | Hypnotic Deep House Mix",
+   "Mindrift Sessions | 505 | 7d | After Midnight, Before the Answers | Hypnotic Deep House Mix",
+   "Mirage Afro House | 661 | 12d | Turkish Afro House 2026 🌙 Istanbul After Hours | Hypnotic Deep House Mix",
+   "RUVESCA | 140 | 29d | Hypnotic Deep House Mix 2027 | After Hours"
+  ]
+ },
+ {
+  "pattern": "late night blues & heartbreak songs",
+  "n_channels": 3,
+  "channels": [
+   "Crimson Rose Soul",
+   "WILD ROSE BLUES",
+   "Velvet Rose Blues"
+  ],
+  "examples": [
+   "Crimson Rose Soul | 723 | 8d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Late Night Blues & Heartbreak So",
+   "WILD ROSE BLUES | 56 | 1d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Late Night Blues & Heartbreak So",
+   "WILD ROSE BLUES | 412 | 19d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Late Night Blues & Heartbreak So",
+   "Velvet Rose Blues | 227 | 13d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Late Night Blues & Heartbreak So",
+   "Velvet Rose Blues | 24 | 2d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Late Night Blues & Heartbreak So"
+  ]
+ },
+ {
+  "pattern": "mexican psychedelia tropical soul & vintage latin grooves",
+  "n_channels": 3,
+  "channels": [
+   "THE AZTEC CLUB",
+   "Calavera Groove",
+   "THE AGAVE ARCHIVE"
+  ],
+  "examples": [
+   "THE AZTEC CLUB | 918 | 13d | YUCATÁN SUNSET | Mexican Psychedelia, Tropical Soul & Vintage Latin Grooves",
+   "Calavera Groove | 32 | 1d | JALISCO NIGHTS | Mexican Psychedelia, Tropical Soul & Vintage Latin Grooves",
+   "Calavera Groove | 128 | 12d | MARIACHI HOUSE | Mexican Psychedelia, Tropical Soul & Vintage Latin Grooves",
+   "THE AGAVE ARCHIVE | 9 | 26d | YUCATÁN SUNSET | Mexican Psychedelia, Tropical Soul & Vintage Latin Grooves"
+  ]
+ },
+ {
+  "pattern": "aztec house",
+  "n_channels": 3,
+  "channels": [
+   "CASA MAGUEY",
+   "AGAVE SOUND SOCIETY",
+   "Obsidian House Society"
+  ],
+  "examples": [
+   "CASA MAGUEY | 1061 | 21d | AZTEC HOUSE | Deep & Tribal House Grooves • Ancient Mesoamerican Night",
+   "AGAVE SOUND SOCIETY | 141 | 26d | AZTEC HOUSE - Deep & Tribal House Grooves • Ancient Mesoamerican Night",
+   "Obsidian House Society | 1 | 9d | AZTEC HOUSE | Jungle Rituals & Psychedelic Mexican House • Ancient Mesoamerican Night"
+  ]
+ },
+ {
+  "pattern": "rainy night chill",
+  "n_channels": 3,
+  "channels": [
+   "REGGAE SOUL MEMORIES",
+   "Moonlit Reggae Noir",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "REGGAE SOUL MEMORIES | 226 | 9d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy ",
+   "Moonlit Reggae Noir | 103 | 5d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy ",
+   "REGGAE SOUL MEMORIES | 182 | 12d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy ",
+   "Moonlit Reggae Noir | 186 | 15d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy ",
+   "Reggae Blues Fusion | 7 | 1d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy "
+  ]
+ },
+ {
+  "pattern": "inspired by damian marley & amy winehouse",
+  "n_channels": 3,
+  "channels": [
+   "REGGAE SOUL MEMORIES",
+   "Moonlit Reggae Noir",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "REGGAE SOUL MEMORIES | 226 | 9d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy ",
+   "Moonlit Reggae Noir | 103 | 5d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy ",
+   "REGGAE SOUL MEMORIES | 182 | 12d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy ",
+   "Moonlit Reggae Noir | 186 | 15d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy ",
+   "Reggae Blues Fusion | 7 | 1d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy "
+  ]
+ },
+ {
+  "pattern": "latin psychedelia & desert house",
+  "n_channels": 3,
+  "channels": [
+   "CASA MAGUEY",
+   "AGAVE SOUND SOCIETY",
+   "Calavera Groove"
+  ],
+  "examples": [
+   "CASA MAGUEY | 404 | 17d | TEQUILA CLUB | Latin Psychedelia & Desert House",
+   "AGAVE SOUND SOCIETY | 173 | 19d | TEQUILA CLUB - Latin Psychedelia & Desert House",
+   "Calavera Groove | 18 | 5d | MARIACHI HOUSE | Latin Psychedelia & Desert House"
+  ]
+ },
+ {
+  "pattern": "ranchera house",
+  "n_channels": 3,
+  "channels": [
+   "CASA MAGUEY",
+   "Obsidian House Society",
+   "THE AGAVE ARCHIVE"
+  ],
+  "examples": [
+   "CASA MAGUEY | 453 | 19d | RANCHERA HOUSE | Hacienda, Desert & Deep House",
+   "Obsidian House Society | 1 | 13d | RANCHERA HOUSE | Deep & Tribal House Grooves • Through the World of Frida Kahlo",
+   "THE AGAVE ARCHIVE | 4 | 19d | RANCHERA HOUSE | Hacienda, Desert & Deep House"
+  ]
+ },
+ {
+  "pattern": "118 bpm",
+  "n_channels": 3,
+  "channels": [
+   "CASA MAGUEY",
+   "Calavera Groove",
+   "AGAVE SOUND SOCIETY"
+  ],
+  "examples": [
+   "CASA MAGUEY | 480 | 25d | NIGHTS OF JALISCO | Psychedelic Folk House | 118 BPM",
+   "Calavera Groove | 64 | 7d | OAXACA HOUSE | Psychedelic Folk House | 118 BPM",
+   "AGAVE SOUND SOCIETY | 196 | 29d | NIGHTS OF JALISCO - Psychedelic Folk House | 118 BPM"
+  ]
+ },
+ {
+  "pattern": "guitars trumpets & desert nights",
+  "n_channels": 3,
+  "channels": [
+   "Calavera Groove",
+   "Obsidian House Society",
+   "THE AGAVE ARCHIVE"
+  ],
+  "examples": [
+   "Calavera Groove | 81 | 9d | oaxaca HOUSE 🇲🇽 Deep Mexican Grooves • Guitars, Trumpets & Desert Nights",
+   "Obsidian House Society | 1 | 4d | CHIAPAS HOUSE | Deep & Tribal House Grooves • Guitars, Trumpets & Desert Nights",
+   "THE AGAVE ARCHIVE | 2 | 8d | MARIACHI HOUSE 🇲🇽 Deep Mexican Grooves • Guitars, Trumpets & Desert Nights"
+  ]
+ },
+ {
+  "pattern": "romantic mexican house mix",
+  "n_channels": 3,
+  "channels": [
+   "THE AZTEC CLUB",
+   "AGAVE SOUND SOCIETY",
+   "THE AGAVE ARCHIVE"
+  ],
+  "examples": [
+   "THE AZTEC CLUB | 75 | 14d | A Night in Taxco | Romantic Mexican House Mix",
+   "AGAVE SOUND SOCIETY | 37 | 15d | CEMPASÚCHIL Y SERENATAS • Moonlit Guitar Serenades | Romantic Mexican House Mix",
+   "THE AGAVE ARCHIVE | 3 | 15d | A Night in Taxco | Romantic Mexican House Mix"
+  ]
+ }
+]

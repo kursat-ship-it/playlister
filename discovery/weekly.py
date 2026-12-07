@@ -125,11 +125,18 @@ def step_outliers(ctx):
                              views=r['views'], vpd=round(r['views'] / age), median=med, ratio=round(r['views'] / max(med, 1), 1)))
     rows.sort(key=lambda r: -(min(r['ratio'], 50) * r['vpd']))
     jdump(rows, ctx['p']('outliers.json'))
-    seeds = [r['id'] for r in rows if r['ratio'] >= 3 and r['views'] >= 3000][:ctx['args'].seeds]
+    # Playlisti açılmış/kapatılmış temaların kanalları tohum olmaz (yoksa rutin aynı temaları yeniden bulur)
+    done = {t for t, v in ctx['theme_status'].items() if v.get('status') in ('opened', 'closed')}
+    for r in rows:
+        r['theme'] = ctx['watch'].get(r['cid'], {}).get('theme')
+        r['theme_done'] = r['theme'] in done
+    seeds = [r['id'] for r in rows if r['ratio'] >= 3 and r['views'] >= 3000
+             and (ctx['args'].include_done or not r['theme_done'])][:ctx['args'].seeds]
     jdump(seeds, ctx['p']('chain_seeds.json'))
-    print(f'[outliers] {len(rows)} aday, {len(seeds)} tohum')
+    print(f'[outliers] {len(rows)} aday, {len(seeds)} tohum (açılmış/kapalı temalar hariç: {len(done)})')
     for r in rows[:15]:
-        print(f"   x{r['ratio']:<6} {r['vpd']:>7}/g  {str(r['channel'])[:20]:20} | {r['title'][:80]}")
+        mark = '  [tema tamam]' if r['theme_done'] else ''
+        print(f"   x{r['ratio']:<6} {r['vpd']:>7}/g  {str(r['channel'])[:20]:20} | {r['title'][:80]}{mark}")
 
 
 # 3 ---------------------------------------------------------------- chain
@@ -176,7 +183,26 @@ def step_chain(ctx):
         time.sleep(12)
     jdump(res, ctx['p']('chain.json'))
     jdump(pending, ctx['p']('chain_pending.json'))
+    if pending:  # 429 yedeği: Composio YOUTUBE_SEARCH_YOU_TUBE için hazır argümanlar
+        jdump(fallback_queries(ctx, pending), ctx['p']('fallback_queries.json'))
     print(f'[chain] {len(res)} tohum okundu, {len(pending)} bekliyor (chain_pending.json)')
+
+
+def fallback_queries(ctx, vids):
+    """Bekleyen tohumların en ayırt edici başlık parçası -> YouTube Data API arama argümanı."""
+    titles = {r['id']: r['title'] for r in jload(ctx['p']('outliers.json'), []) or []}
+    after = (ctx['today'] - datetime.timedelta(days=30)).isoformat() + 'T00:00:00Z'
+    generic = re.compile(r'^(deep house|house|techno|jazz|blues|soul|r&b|chill|lofi|ambient)( mix| music| playlist)?$')
+    out = []
+    for vid in vids:
+        segs = [x for x in segments(titles.get(vid, '')) if not generic.match(x)]
+        if not segs:
+            continue
+        seg = max(segs, key=lambda x: len(x.split()))
+        out.append({'seed': vid, 'title': titles.get(vid), 'arguments': {
+            'q': f'"{seg}"', 'type': 'video', 'order': 'viewCount', 'videoDuration': 'long',
+            'publishedAfter': after, 'maxResults': 25}})
+    return out
 
 
 # 4 ---------------------------------------------------------------- clusters
@@ -187,7 +213,7 @@ EMOJI = re.compile(r'[^\w\s&\'×x\.]', re.U)
 def segments(title):
     segs = []
     for s in SEP.split(title or ''):
-        s = re.sub(r'\b(19|20)\d\d\b|\bvol\.?\s*\d+|#\d+|\(.*?\)', '', EMOJI.sub(' ', s.lower()))
+        s = re.sub(r'\b(19|20)\d\d\b|\bvol\.?\s*\d+|\(.*?\)', '', EMOJI.sub(' ', re.sub(r'#\d+', '', s.lower())))
         s = re.sub(r'\s+', ' ', s).strip(" -.'")
         if 2 <= len(s.split()) <= 9 and s not in STOP:
             segs.append(s)
@@ -257,10 +283,12 @@ def main():
     ap.add_argument('--seed-ids', nargs='*', help='chain için elle tohum video id')
     ap.add_argument('--patterns', nargs='*', help='suggest için elle kalıp')
     ap.add_argument('--extra-channels', help='outliers için ek kanal json (cid -> {...})')
+    ap.add_argument('--include-done', action='store_true', help='playlisti açılmış/kapalı temaları da tohum yap')
     ap.add_argument('--out', default=os.path.join(HERE, '..', 'data', 'discovery'))
     a = ap.parse_args()
     out = os.path.join(a.out, a.date); os.makedirs(out, exist_ok=True)
-    ctx = dict(args=a, today=datetime.date.fromisoformat(a.date), watch=json.load(open(os.path.join(HERE, 'watchlist.json')))['channels'],
+    wl = json.load(open(os.path.join(HERE, 'watchlist.json')))
+    ctx = dict(args=a, today=datetime.date.fromisoformat(a.date), watch=wl['channels'], theme_status=wl.get('theme_status', {}),
                p=lambda f: os.path.join(out, f))
     for s in a.steps:
         STEPS[s](ctx)
