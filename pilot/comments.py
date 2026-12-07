@@ -5,10 +5,11 @@ Usage: python comments.py [N=15] [YYYY-MM-DD]
 """
 import json, os, sys, re, time, random, datetime
 import yt_dlp
+import profiles
 BASE = os.path.dirname(os.path.abspath(__file__))
 TOPN = int(sys.argv[1]) if len(sys.argv) > 1 else 15
 DAY = sys.argv[2] if len(sys.argv) > 2 else datetime.date.today().isoformat()
-DDIR = os.path.join(BASE, "data", DAY)
+DDIR = profiles.day_dir(DAY)
 CF = f"{DDIR}/comments_raw.json"
 raw = json.load(open(CF)) if os.path.exists(CF) else {}
 PLATFORM = re.compile(r"spotify|apple music|soundcloud|deezer|tidal|bandcamp|where (can|do) i (listen|find|stream|get)|download|streaming service|on (amazon|youtube) music", re.I)

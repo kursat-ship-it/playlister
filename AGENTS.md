@@ -2,9 +2,9 @@
 
 ## Görev ve güncel amaç
 
-Bu repo, kullanıcının kendi Spotify hesabında elle oluşturacağı playlistler için **arama niyeti ve görünür rekabet açısından araştırılmış fikirler** üretmeye hazırlanıyor. YouTube set/mix videoları keşif girdisidir; isimlendirme her zaman DJ/video başlığına kilitlenmemelidir. Önce insanların İngilizce yazabileceği genel ama anlamlı bir dinleme ihtiyacını (tema + tür, mood + kullanım bağlamı) ara; DJ/seri/tarih adını yalnızca ikincil arama ipucu olarak ekle.
+Bu repo, kullanıcının kendi Spotify hesabında elle oluşturacağı playlistler için **arama niyeti ve görünür rekabet açısından araştırılmış fikirler** üretmeye hazırlanıyor. YouTube set/mix videoları keşif girdisidir; isimlendirme her zaman DJ/video başlığına kilitlenmemelidir. Önce insanların İngilizce yazabileceği genel ama anlamlı bir dinleme ihtiyacını (tema + tür, mood + kullanım bağlamı) ara; DJ/seri/tarih adını yalnızca ikincil arama ipucu olarak ekle. İstisna (10 Kasım 2026 kullanıcı kararı): **tanınmış** bir DJ’in setinde birebir video başlığı playlist adı olarak önerilebilir; ölçüt ve sınırları `docs/DECISIONS.md` içindedir.
 
-Her yeni çalışmaya başlamadan önce `README.md`, `AGENTS.md`, `docs/DECISIONS.md`, `docs/MVP_KAPSAMI.md`, `docs/RESEARCH_PLAYBOOK.md`, `docs/RETROSPEKTIF_2026-11-04.md`, `docs/NEXT_RESEARCH_TASK.md`, `docs/PROJE_PLANI.md` ve yalnız gerekiyorsa tarihsel pilot raporunu bu sırayla oku. Eski bir pilot raporunun dili ile en son kullanıcı kararı çelişirse **en yeni kullanıcı kararı** geçerlidir. Mevcut pilot, geniş arama talebi doğrulaması değil, tarihsel set-led denemedir.
+Her yeni çalışmaya başlamadan önce `README.md`, `AGENTS.md`, `docs/DECISIONS.md`, `docs/MVP_KAPSAMI.md`, `docs/RESEARCH_PLAYBOOK.md`, `docs/RETROSPEKTIF_2026-11-04.md`, `docs/ORGANIK_BUYUME.md`, `docs/NEXT_RESEARCH_TASK.md`, `docs/PROJE_PLANI.md`, kod değiştireceksen `pilot/README.md` ve yalnız gerekiyorsa tarihsel pilot raporunu bu sırayla oku. Eski bir pilot raporunun dili ile en son kullanıcı kararı çelişirse **en yeni kullanıcı kararı** geçerlidir. Mevcut pilot, geniş arama talebi doğrulaması değil, tarihsel set-led denemedir.
 
 ## Kullanıcı tercihleri
 
@@ -26,7 +26,7 @@ Her yeni çalışmaya başlamadan önce `README.md`, `AGENTS.md`, `docs/DECISION
 8. Kanıt zayıfsa beşliyi doldurma; `beklet`, `ele` veya `yetersiz kanıt` seç.
 
 Detaylı, tekrarlanabilir akış `docs/RESEARCH_PLAYBOOK.md` içindedir.
-Bir sonraki araştırma işinin tam kapsamı ve teslimi `docs/NEXT_RESEARCH_TASK.md` içindedir; kullanıcı yeni yönlendirme vermedikçe uygulama kodu yazmak yerine o manuel pilotla başla.
+Kullanıcı 10 Kasım 2026’da reponun hedefe göre **geliştirilmesini** istedi (`docs/DECISIONS.md`); `pilot/` hattında kod yazmak kapsamdadır. Manuel theme-led pilotun kapsamı `docs/NEXT_RESEARCH_TASK.md` içinde durur ve Spotify UI kontrolü için hâlâ geçerlidir; yöntem özeti `docs/ORGANIK_BUYUME.md` içindedir.
 
 ## Veri ve rapor disiplini
 
@@ -41,9 +41,18 @@ Bir sonraki araştırma işinin tam kapsamı ve teslimi `docs/NEXT_RESEARCH_TASK
 
 Spotify hesabına giriş yapma, playlist oluşturma/düzenleme veya kullanıcı hesabında değişiklik yapma. Geniş scraping, sürekli ranking izleme, audio indirme veya izinsiz ses/parça tanıma yapma. API sırlarını, tokenları ve kişisel oturum bilgilerini repoya yazma. Herhangi bir API, kalıcı veri saklama, scheduler veya otomasyon uygulamasından önce güncel resmi platform politikalarını/izinleri yeniden doğrula; eski plan notları kendi başına erişim izni değildir.
 
+## `pilot/` kodu
+
+- Tür seçimi `PROFILE` ortam değişkeniyle (`pilot/profiles.py`). Varsayılan `downtempo` profili 4 Kasım pilotunun yollarını (`candidates.txt`, `pilot/data/<tarih>/`) korur; bu davranışı bozma.
+- Ağa çıkan adımlar: `suggest.py`, `yt_scan.py`, `comments.py`. `score.py`, `rising.py`, `opportunities.py`, `pick_candidates.py` ağsız çalışır ve eski snapshot üzerinde yeniden üretilebilir.
+- Kod hiçbir adımda Spotify’a istek atmaz veya Spotify rekabeti hakkında sonuç yazmaz; `opportunities.py` yalnız elle doldurulacak kontrol listesi üretir.
+- Tek snapshot’tan gelen hız `estimate`, iki snapshot arası fark `measured` olarak etiketlenir; ikisini karıştırma.
+- Değişiklikten sonra: `cd pilot && python3 -m unittest discover -s tests`. Çalışma ortamı YouTube/Google’a erişemiyorsa bunu raporda açıkça yaz; eski veriden türetilmiş çıktıyı yeni gözlem gibi sunma.
+- `run_daily.sh` elle çalıştırılır. Cron/scheduler eklemeden önce aşağıdaki güvenlik maddesi geçerlidir.
+
 ## Değişiklik yaparken
 
 - Kaynak belgeyi güncelle ve README başlangıç haritasını, eğer repo yapısı/iş akışı değişiyorsa aynı commit içinde düzelt.
 - Yeni araştırmayı `data/<YYYY-MM-DD>/` ve `reports/<YYYY-MM-DD>/` altında sakla; ham gözlemle sentezi ayır.
 - Metrik/rekabet kararı için her iddiayı yakınında kaynağa bağla; başarının, Spotify arama hacminin veya organik sıralamanın garanti edildiğini yazma.
-- Kod/uygulama yoksa bunu açıkça söyle; araştırma dokümanlarını çalışan ürün gibi sunma.
+- `pilot/` bir araştırma hattıdır, ürün değildir; çıktısını doğrulanmış fırsat veya çalışan radar gibi sunma.
