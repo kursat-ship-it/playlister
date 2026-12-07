@@ -39,9 +39,11 @@ def build(day, profile=None):
         o["spotify_check"] = {"query_coverage": "unknown", "queries": []}     # filled in by hand, see worksheet
     # Naming rule (user, 2026-11-10): theme videos -> shared phrase; known DJ sets -> the video's exact title.
     themes = [o["phrase"] for o in ops if o["intent_level"] in ("medium_tail", "context_only")]
-    sets, modes = [], {}
+    sets, modes, unnamed = [], {}, []
     for v in hot:
         n = rl.naming_mode(v, themes, sug)
+        if n["mode"] == "none":
+            unnamed.append(v)
         modes[n["mode"]] = modes.get(n["mode"], 0) + 1
         if n["mode"] in ("exact_title", "hold_unknown_set"):
             sets.append({**{k: v[k] for k in ("url", "title", "channel", "views", "age_days", "vpd", "vpd_basis", "ratio", "label")},
@@ -54,7 +56,7 @@ def build(day, profile=None):
     # no shared phrase still becomes a candidate when it has evidence of its own: it travelled far beyond its channel
     # (views >= SOLO_MIN_RATIO x subscribers) or its phrase is something people already autocomplete.
     solo = []
-    for o in rl.mine_phrases([v for v in hot if rl.naming_mode(v, themes, sug)["mode"] == "none"], genre, generic, sug,
+    for o in rl.mine_phrases(unnamed, genre, generic, sug,
                              min_channels=1, top=200, solo=True):
         best = o["top_videos"][0]
         strong_ratio = (best["ratio"] or 0) >= SOLO_MIN_RATIO

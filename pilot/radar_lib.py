@@ -12,7 +12,7 @@ Vocabulary
                  i.e. search/recommendation demand for the topic rather than a loyal fan base.
 None of these is Spotify demand. They only say which YouTube titles are worth a manual Spotify check.
 """
-import csv, datetime, math, re, statistics
+import csv, datetime, math, re, statistics, unicodedata
 
 MIN_DUR = 15 * 60          # long-form only: sets, mixes, playlist videos
 MIN_VPD = 300              # below this a video is noise for our purpose
@@ -135,8 +135,13 @@ NON_LISTENING = re.compile(r"\b(what|why|how|who|meaning|definition|examples?|tu
 COMPOUNDS = {("trip", "hop"), ("hip", "hop")}
 
 
+def is_latin(s):
+    """ASCII or Latin-script letters (café, música, türkü, brasilidades); drops other scripts (Devanagari, Cyrillic, CJK...)."""
+    return all(c.isascii() or not c.isalpha() or unicodedata.name(c, "").startswith("LATIN") for c in s)
+
+
 def is_listening_query(q, max_words=7):
-    return q.isascii() and len(q.split()) <= max_words and not NON_LISTENING.search(q)
+    return is_latin(q) and len(q.split()) <= max_words and not NON_LISTENING.search(q)
 
 
 def tokens(text):
@@ -146,7 +151,7 @@ def tokens(text):
     t = re.sub(r"r\s?(?:&|n|'n')\s?b\b", "r&b", t)
     t = re.sub(r"lo[\s\-]?fi", "lofi", t)
     t = re.sub(r"[^\w&' ]+", " ", t, flags=re.UNICODE)
-    return [w.strip("'") for w in t.split() if w.strip("'") not in ("", "&") and not NOISE.match(w.strip("'")) and w.isascii()]
+    return [w.strip("'") for w in t.split() if w.strip("'") not in ("", "&") and not NOISE.match(w.strip("'")) and is_latin(w)]
 
 
 def units(tk):
@@ -239,7 +244,7 @@ def mine_phrases(videos, genre_re, generic, suggest_agg=None, min_channels=2, to
             "strength": round(sum(v["score"] for v in vs[:5]) / 5, 1),
             "yt_suggest": s.get("yt_hits", 0) > 0, "google_suggest": s.get("google_hits", 0) > 0,
             "suggest_variants": [a["query"] for a in variants[:5]],
-            "contexts": sorted(ctx.items(), key=lambda kv: -kv[1])[:6],
+            "contexts": sorted(ctx.items(), key=lambda kv: (-kv[1], kv[0]))[:6],   # ties alphabetical: same output every run
             "top_videos": [{k: v[k] for k in ("url", "title", "channel", "views", "age_days", "vpd", "vpd_basis",
                                               "accel", "ratio", "label")} for v in vs[:5]],
         })

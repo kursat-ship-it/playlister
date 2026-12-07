@@ -5,6 +5,7 @@ Comment demand (if data/<date>/comments.json exists, made by comments.py) is mer
 """
 import json, os, sys, glob, csv, math, re, datetime, statistics as st
 import profiles
+from radar_lib import clamp
 BASE = os.path.dirname(os.path.abspath(__file__))
 DAY = sys.argv[1] if len(sys.argv) > 1 else datetime.date.today().isoformat()
 DDIR = profiles.day_dir(DAY)
@@ -34,8 +35,6 @@ def on_query(title, mods):
 def age(v):
     try: return max((today - datetime.datetime.strptime(v["upload_date"], "%Y%m%d").date()).days, 1)
     except Exception: return None
-
-def clamp(x): return max(0.0, min(1.0, x))
 
 rows = []
 for q, r in S.items():
@@ -93,6 +92,8 @@ for q, r in S.items():
                         "followers": v.get("channel_follower_count"), "ratio": round(v["_ratio"], 1) if v["_ratio"] else None,
                         "likes": v.get("like_count")} for v in best],
     })
+if not rows:
+    raise SystemExit(f"{DDIR}/searches.json has no queries to score; run yt_scan.py first.")
 key = "score_final100" if COM else "score_pre75"
 rows.sort(key=lambda x: -x[key])
 json.dump(rows, open(f"{DDIR}/ranking.json", "w"), indent=1)

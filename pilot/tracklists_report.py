@@ -2,25 +2,17 @@
 """Build candidates_tracklists.md/.json from tracklist_raw.json (+ real-artist bonus from tracklist_wide_raw.json)."""
 import json, re, datetime, sys
 DAY = sys.argv[1] if len(sys.argv) > 1 else datetime.date.today().isoformat()
-exec(open('tracklists_parse.py').read().split('res = {}')[0].replace('DAY = sys.argv[1] if len(sys.argv) > 1 else datetime.date.today().isoformat()', f'DAY = "{DAY}"'))
+from tracklists_lib import find_tracklist, ai_disclosed
 TODAY = datetime.datetime.strptime(DAY, '%Y-%m-%d').date()
 DEM = re.compile(r'spotify|apple music|soundcloud|bandcamp|streaming|tracklist|track list|song name|name of (the|this)|what.{0,20}(song|track)|\bID\b|where can i|upload', re.I)
 NAMES = {"1_dark_trip_hop": "Dark trip hop / Gorillaz Demon Days vibe", "2_dark_noir_jazz": "Dark jazz / noir jazz trip hop",
          "3_dub_420": "Trip hop reggae / dub / 420 chill", "4_folktronica": "Folktronica / organic downtempo"}
 def build(x):
-    src, tl = None, []
-    if len(x.get('chapters') or []) >= 3:
-        src, tl = 'chapters', [(str(datetime.timedelta(seconds=int(c['start_time']))), c['title']) for c in x['chapters']]
-    if not tl:
-        tl = lines_tracks(x.get('description')); src = 'description' if tl else None
-    if not tl:
-        for c in sorted(x['comments'], key=lambda c: (not c.get('pinned'), not c.get('author_is_uploader'), -(c.get('likes') or 0))):
-            t = lines_tracks(c.get('text'))
-            if len(t) >= 4: src, tl = f"comment ({'pinned' if c.get('pinned') else 'uploader' if c.get('author_is_uploader') else 'viewer'}, {c.get('likes')} likes)", t; break
+    src, tl = find_tracklist(x)
     age = (TODAY - datetime.datetime.strptime(x['upload_date'], '%Y%m%d').date()).days
     subs = x.get('channel_follower_count'); views = x.get('view_count') or 0
     art = sum(1 for _, t in tl if re.search(r'\s[-–—]\s', t))
-    ai = bool(AI.search((x.get('title') or '') + ' ' + (x.get('description') or '')))
+    ai = ai_disclosed(x)
     flag = ('REAL ARTISTS (Artist - Title)' if tl and art >= len(tl) * 0.6 else
             'AI originals (disclosed by channel)' if ai else 'channel originals / unnamed artists (no artist names; AI likely, not disclosed)' if tl or 'live' not in (x.get('title') or '').lower() else 'real artist, live set (no per-track list)')
     dem = [c['text'].replace('\n', ' ')[:160] for c in sorted(x['comments'], key=lambda c: -(c.get('likes') or 0)) if DEM.search(c.get('text') or '')]
