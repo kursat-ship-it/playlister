@@ -14,6 +14,10 @@ Adımlar (hepsi ücretsiz, hesapsız):
                 >=3 farklı kanal = "kopya kümesi" (yükselen tema işareti). Her kümeye risk
                 bayrağı eklenir (benzer adlı kanallar, AI ibaresi); eleme yapılmaz. Yeni kanallar
                 watchlist_candidates.json'a yazılır.
+  4b. refresh — yeni kümelerin kanallarını watchlist.json'a ekler, açılmış/kapalı temaların ve 30 gündür sessiz
+                kanalları emekliye ayırır (izleme listesi her tur kendini yeniler).
+  2b. probes  — tohum döndürme: seed_decks.json'dan her tur farklı 2 deste (bölge/dil, başlık kalıbı, dönem, aktivite)
+                -> Composio arama argümanları (probe_queries.json); sonuçlar ingest ile zincire tohum olur.
   5. suggest  — kümelerin kalıplarını YouTube ve Google ("spotify <kalıp>") otomatik
                 tamamlamasıyla doğrular.
 Spotify rekabeti ayrıca: node spotify_search.js <queries.json> <out.json>
@@ -22,7 +26,7 @@ Kullanım: python3 weekly.py [--date YYYY-MM-DD] [--seeds 15] [adım ...]
           429 sonrası: Composio sonuçlarını kaydet ->  weekly.py ingest --ingest sonuc.json  ->  weekly.py clusters suggest
 Çıktı: ../data/discovery/<tarih>/
 """
-import argparse, collections, csv, datetime, glob, json, os, re, statistics, sys, time, unicodedata
+import argparse, collections, csv, datetime, glob, html, json, os, re, statistics, sys, time, unicodedata
 import urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -189,9 +193,9 @@ def step_outliers(ctx):
     cids = list(ctx['watch']) + [c for c in (jload(extra, {}) if extra else {})]
     if not ctx['args'].include_done:
         # açılmış/kapatılmış temaların kanalları tohum olmayacağı için yt-dlp ile hiç çekilmez (RSS izlemesi sürer)
-        skip = {c for c in cids if ctx['watch'].get(c, {}).get('theme') in done}
+        skip = {c for c in cids if ctx['watch'].get(c, {}).get('theme') in done or ctx['watch'].get(c, {}).get('active') is False}
         cids = [c for c in cids if c not in skip]
-        print(f'[outliers] {len(skip)} kanal atlandı (açılmış/kapalı tema), {len(cids)} kanal taranıyor')
+        print(f'[outliers] {len(skip)} kanal atlandı (açılmış/kapalı tema ya da emekli), {len(cids)} kanal taranıyor')
     with ThreadPoolExecutor(8) as ex:
         flat = dict(ex.map(flat_channel, cids))
     jdump(flat, ctx['p']('channels_flat.json'))
@@ -276,6 +280,14 @@ def related(vid):
 STATE_429_HOURS = 24
 
 
+def state_update(path, **kv):
+    """state.json'u ezmeden günceller (429 zamanı, tohum döndürme imleçleri aynı dosyada)."""
+    st = jload(path, {}) or {}
+    st.update(kv)
+    jdump(st, path)
+    return st
+
+
 def recent_429(state_path, now):
     st = jload(state_path, {}) or {}
     try:
@@ -304,23 +316,65 @@ def step_chain(ctx):
             print(f'[chain] {vid} HATA {ex}'); pending.append(vid)
             if '429' in str(ex):
                 fails += 1
-                jdump({'last_429': now.isoformat()}, ctx['state'])
+                state_update(ctx['state'], last_429=now.isoformat())
         time.sleep(12)
     jdump(res, ctx['p']('chain.json'))
     jdump(pending, ctx['p']('chain_pending.json'))
-    if pending:  # 429 yedeği: Composio YOUTUBE_SEARCH_YOU_TUBE için hazır argümanlar
+    if pending:  # 429 yedekleri, sırayla (kullanıcı kararı): 1) Composio ifade araması (ücretsiz) 2) TinyFish 3) Apify
         jdump(fallback_queries(ctx, pending), ctx['p']('fallback_queries.json'))
-    print(f'[chain] {len(res)} tohum okundu, {len(pending)} bekliyor (chain_pending.json)')
+        jdump(tinyfish_jobs(pending), ctx['p']('tinyfish_jobs.json'))
+        jdump(apify_job(pending, ctx['args'].apify_seeds), ctx['p']('apify_job.json'))
+    print(f'[chain] {len(res)} tohum okundu, {len(pending)} bekliyor -> sırayla: fallback_queries.json (ücretsiz), '
+          f'tinyfish_jobs.json, apify_job.json')
+
+
+TF_GOAL = ('Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related '
+           'videos shown next to or below the main video ("Up next"). Scroll the sidebar once if needed. Return up to 20 recommended '
+           'videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.')
+TF_SCHEMA = {'type': 'object', 'required': ['videos'], 'properties': {'videos': {'type': 'array', 'items': {'type': 'object', 'properties': {
+    k: {'type': 'string'} for k in ('video_id', 'title', 'channel_name', 'views_text', 'age_text')}}}}}
+
+
+def tinyfish_jobs(vids):
+    """2. yedek. TinyFish run_web_automation argümanları: gerçek tarayıcı watch sayfasındaki önerileri okur (~35 sn, ~3 adım ≈ 0,05 $/tohum).
+    Proxy/stealth yok. Sonuçları {tohum_id: sonuç} olarak kaydet; kanal kimliği gelmez, ingest details_needed.json yazar."""
+    return [{'seed': v, 'tool': 'TinyFish run_web_automation', 'arguments': {
+        'url': f'https://www.youtube.com/watch?v={v}&hl=en&gl=US', 'goal': TF_GOAL, 'browser_profile': 'lite',
+        'agent_config': {'max_duration_seconds': 300}, 'output_schema': TF_SCHEMA}} for v in vids]
+
+
+APIFY_ACTOR = 'sian.agency/youtube-related-videos-crawler'
+APIFY_BRANCH = 10
+APIFY_ROW_USD = 0.015      # ücretsiz plan, 2026-12-07
+APIFY_START_USD = 0.02
+
+
+def apify_job(vids, n):
+    """3. yedek (TinyFish da takılırsa). Composio APIFY_RUN_ACTOR_SYNC_GET_DATASET_ITEMS argümanı: ilk n bekleyen tohumun önerilen videoları (tek çalıştırma).
+    Maliyet üst sınırı maxTotalChargeUsd ile sabit; kullanıcının Apify ücretsiz kredisinden düşer."""
+    seeds = vids[:n]
+    cap = round(APIFY_START_USD + APIFY_ROW_USD * len(seeds) * (APIFY_BRANCH + 1), 2)
+    return {'tool_slug': 'APIFY_RUN_ACTOR_SYNC_GET_DATASET_ITEMS', 'seeds': seeds, 'max_usd': cap, 'arguments': {
+        'actorId': APIFY_ACTOR, 'maxTotalChargeUsd': cap, 'timeout': 280, 'waitForFinish': 280,
+        'fields': 'videoId,videoTitle,channelId,channelTitle,discoveredVia,publishedTimeText,itemType,depth',
+        'input': {'seedVideoIds': ','.join(seeds), 'maxDepth': 1, 'maxBranchPerNode': APIFY_BRANCH,
+                  'maxNodes': len(seeds) * (APIFY_BRANCH + 1), 'includeShorts': False, 'includePlaylists': False,
+                  'geo': 'US', 'lang': 'en'}}}
 
 
 def fallback_queries(ctx, vids):
     """Bekleyen tohumların en ayırt edici başlık parçası -> YouTube Data API arama argümanı."""
     outl = jload(ctx['p']('outliers.json'), []) or []
     titles = {r['id']: r['title'] for r in outl}
+    for lst in (jload(ctx['p']('chain.json'), {}) or {}).values():   # tohum döndürmeden gelen tohumların başlıkları
+        for x in lst or []:
+            if x.get('id') and x.get('title'):
+                titles.setdefault(x['id'], x['title'])
     after = (ctx['today'] - datetime.timedelta(days=30)).isoformat() + 'T00:00:00Z'
     generic = re.compile(r'^(deep house|house|techno|jazz|blues|soul|r&b|chill|lofi|ambient)( mix| music| playlist)?$')
     # hangi parça kaç farklı kanalın başlığında geçiyor (outliers + RSS): ortak ifade = tema, tek kanallık = video adı
     corpus = [(r.get('cid'), norm(r.get('title'))) for r in outl + (jload(ctx['p']('rss_recent.json'), []) or [])]
+    corpus += [(x.get('cid'), norm(x.get('title'))) for lst in (jload(ctx['p']('chain.json'), {}) or {}).values() for x in lst or []]
     out, seen = [], set()
     for vid in vids:
         segs = [x for x in segments(titles.get(vid, '')) if not generic.match(x)]
@@ -332,49 +386,90 @@ def fallback_queries(ctx, vids):
         if seg in seen:
             continue
         seen.add(seg)
-        out.append({'seed': vid, 'title': titles.get(vid), 'phrase_channels': spread[seg], 'arguments': {
+        out.append({'seed': vid, 'title': titles.get(vid), 'phrase_channels': spread[seg], 'tool_slug': 'YOUTUBE_SEARCH_YOU_TUBE', 'arguments': {
             'q': f'"{seg}"', 'type': 'video', 'order': 'viewCount', 'videoDuration': 'long',
             'publishedAfter': after, 'maxResults': 25}})
     return out
 
 
-# 3b --------------------------------------------------------------- ingest (429 yedeğinin sonucu)
-def _walk_items(o, search, stats):
+# 3b --------------------------------------------------------------- ingest (429 yedeği + tohum döndürme sonuçları)
+GROUP_KEY = re.compile(r'[\w-]{11}|probe:.+|tf:.+')
+
+
+def _walk_items(o, search, stats, apify=None, tf=None):
     if isinstance(o, dict):
         i = o.get('id')
+        if apify is not None and o.get('discoveredVia') and o.get('videoId') and o.get('depth', 1) >= 1:   # Apify önerilen satırı
+            apify.append(o)
         if isinstance(i, dict) and i.get('videoId') and isinstance(o.get('snippet'), dict):
             search.append(o)
-        elif isinstance(i, str) and isinstance(o.get('statistics'), dict):
-            stats[i] = o['statistics']
+        elif isinstance(i, str) and (isinstance(o.get('statistics'), dict) or isinstance(o.get('snippet'), dict)):
+            stats.setdefault(i, {}).update(o.get('statistics') or {})
+            if isinstance(o.get('snippet'), dict):
+                stats[i]['_snippet'] = o['snippet']
+        elif tf is not None and isinstance(o.get('video_id'), str) and 'title' in o:     # TinyFish sonucu
+            tf.append(o)
         for v in o.values():
-            _walk_items(v, search, stats)
+            _walk_items(v, search, stats, apify, tf)
     elif isinstance(o, list):
         for v in o:
-            _walk_items(v, search, stats)
+            _walk_items(v, search, stats, apify, tf)
 
 
-def ingest_file(path):
+def ingest_file(path, details=None):
     """YouTube Data API (Composio YOUTUBE_SEARCH_YOU_TUBE / GET_VIDEO_DETAILS_BATCH) yanıtlarını chain.json girişlerine çevirir.
-    Dosya: tek yanıt, yanıt listesi ya da {tohum_video_id: yanıt}. İzlenmeler aynı dosyadaki ayrıntı yanıtlarından gelir."""
+    Dosya: tek yanıt, yanıt listesi ya da {anahtar: yanıt}; anahtar tohum video id'si ya da 'probe:<deste>:<etiket>' (tohum
+    döndürme). İzlenmeler ayrıntı yanıtlarından gelir (aynı dosyada ya da details sözlüğünde: video_id -> statistics).
+    Apify önerilen video satırları (discoveredVia = tohum) dosyanın neresinde olursa olsun tohumlarına göre gruplanır.
+    TinyFish sonuçları ({tohum_id: {videos: [...]}}) kanal kimliğini ayrıntı yanıtındaki snippet'ten alır."""
     data = jload(path)
     if data is None:
         raise SystemExit(f'[ingest] {path} okunamadı (JSON değil)')
-    groups = data.items() if isinstance(data, dict) and data and all(re.fullmatch(r'[\w-]{11}', k) for k in data) \
+    groups = data.items() if isinstance(data, dict) and data and all(GROUP_KEY.fullmatch(k) for k in data) \
         else [('ingest:' + os.path.basename(path), data)]
-    out = {}
+    out, allstats = {}, dict(details or {})
+    rows = []
+    _walk_items(data, [], {}, rows)
+    for r in rows:
+        if r.get('itemType', 'video') != 'video' or not r.get('channelId'):
+            continue
+        lst = out.setdefault(r['discoveredVia'], [])
+        if all(x['id'] != r['videoId'] for x in lst):
+            lst.append(dict(id=r['videoId'], title=html.unescape(r.get('videoTitle') or ''), cid=r['channelId'],
+                            meta=[r.get('channelTitle') or '', '', r.get('publishedTimeText') or '']))
+    if rows:
+        return out
+    parsed = []
     for key, part in groups:
-        search, stats = [], {}
-        _walk_items(part, search, stats)
+        search, stats, tf = [], {}, []
+        _walk_items(part, search, stats, None, tf)
+        allstats.update(stats)
+        parsed.append((key, search, tf))
+    for key, search, tf in parsed:
         seen = set()
         for it in search:
             vid, sn = it['id']['videoId'], it['snippet']
             if vid in seen:
                 continue
             seen.add(vid)
-            views = (stats.get(vid) or {}).get('viewCount')
-            out.setdefault(key, []).append(dict(id=vid, title=sn.get('title'), cid=sn.get('channelId'),
-                                                meta=[sn.get('channelTitle') or '', f'{views} views' if views else '', sn.get('publishedAt', '')[:10]]))
+            views = (allstats.get(vid) or {}).get('viewCount')
+            out.setdefault(key, []).append(dict(id=vid, title=html.unescape(sn.get('title') or ''), cid=sn.get('channelId'),   # Data API &amp; döndürür
+                                                meta=[html.unescape(sn.get('channelTitle') or ''), f'{views} views' if views else '', sn.get('publishedAt', '')[:10]]))
+        for it in tf:
+            vid = it['video_id']
+            if vid in seen:
+                continue
+            seen.add(vid)
+            st = allstats.get(vid) or {}
+            sn = st.get('_snippet') or {}
+            views = st.get('viewCount')
+            out.setdefault(key.replace('tf:', ''), []).append(dict(
+                id=vid, title=it.get('title'), cid=sn.get('channelId'),
+                meta=[it.get('channel_name') or sn.get('channelTitle') or '', f'{views} views' if views else '', it.get('age_text') or '']))
     return out
+
+
+PROBE_SEEDS_PER_QUERY = 3
 
 
 def step_ingest(ctx):
@@ -382,14 +477,74 @@ def step_ingest(ctx):
     if not files:
         raise SystemExit('[ingest] dosya ver: weekly.py ingest --ingest sonuc1.json [sonuc2.json ...]')
     res = jload(ctx['p']('chain.json'), {}) or {}
-    n = 0
+    # tüm dosyalardaki ayrıntı yanıtları (kanal kimliği, izlenme) her dosyada kullanılabilsin
+    details = {}
     for f in files:
-        for k, v in ingest_file(f).items():
+        st = {}
+        _walk_items(jload(f), [], st, None, [])
+        details.update(st)
+    n, new_seeds = 0, []
+    for f in files:
+        for k, v in ingest_file(f, details).items():
             res[k] = v; n += len(v)
+            if k.startswith('probe:'):   # tohum döndürme: her sorgunun ilk birkaç (gürültüsüz) videosu zincirin yeni tohumu
+                new_seeds += [x['id'] for x in v if not NOISE.search(x.get('title') or '')][:PROBE_SEEDS_PER_QUERY]
     jdump(res, ctx['p']('chain.json'))
     pend = [v for v in (jload(ctx['p']('chain_pending.json'), []) or []) if v not in res]
     jdump(pend, ctx['p']('chain_pending.json'))
-    print(f'[ingest] {len(files)} dosya, {n} video chain.json\'a eklendi; şimdi: weekly.py clusters suggest')
+    if new_seeds:
+        seeds = jload(ctx['p']('chain_seeds.json'), []) or []
+        add = [s for s in dict.fromkeys(new_seeds) if s not in seeds and s not in res]
+        jdump(seeds + add, ctx['p']('chain_seeds.json'))
+        print(f'[ingest] tohum döndürme: {len(add)} yeni zincir tohumu chain_seeds.json\'a eklendi (sonra: weekly.py chain)')
+    no_cid = sorted({x['id'] for v in res.values() for x in v or [] if not x.get('cid')})
+    if no_cid:   # TinyFish kanal kimliği vermez: Composio GET_VIDEO_DETAILS_BATCH ile tamamla (50 video = 1 kota birimi)
+        jdump([{'tool_slug': 'YOUTUBE_GET_VIDEO_DETAILS_BATCH', 'arguments': {'id': no_cid[i:i + 50], 'parts': ['snippet', 'statistics']}}
+               for i in range(0, len(no_cid), 50)], ctx['p']('details_needed.json'))
+        print(f'[ingest] {len(no_cid)} videonun kanal kimliği yok -> details_needed.json (yanıtı ingest\'e ek dosya olarak ver)')
+    elif os.path.exists(ctx['p']('details_needed.json')):
+        os.remove(ctx['p']('details_needed.json'))
+    print(f'[ingest] {len(files)} dosya, {n} video chain.json\'a eklendi; şimdi: weekly.py clusters refresh suggest')
+
+
+# 3c --------------------------------------------------------------- probes (tohum döndürme)
+PROBE_NOISE = ' -christmas -xmas -navidad -natal -noel'
+PROBE_DAYS = 14
+
+
+def step_probes(ctx):
+    """Her tur farklı bir kapıdan girer: seed_decks.json'daki destelerden sıradaki 2'si, her birinden sıradaki öğeler.
+    Tür kelimesi yok; bölge/dil, başlık kalıbı, dönem, aktivite. Çıktı: Composio YOUTUBE_SEARCH_YOU_TUBE argümanları (probe_queries.json)."""
+    cfg = jload(ctx['args'].decks or os.path.join(HERE, 'seed_decks.json'), {}) or {}
+    decks = cfg.get('decks', {})
+    names = sorted(decks)
+    if not names:
+        print('[probes] deste yok'); return
+    st = jload(ctx['state'], {}) or {}
+    rot = st.get('rotation') or {'next_deck': 0, 'cursor': {}}
+    k = min(ctx['args'].decks_per_run, len(names))
+    chosen = ctx['args'].deck or [names[(rot['next_deck'] + i) % len(names)] for i in range(k)]
+    after = (ctx['today'] - datetime.timedelta(days=PROBE_DAYS)).isoformat() + 'T00:00:00Z'
+    out = []
+    for d in chosen:
+        deck = decks[d]; items = deck['items']; n = min(deck.get('per_run', 6), len(items))
+        c = rot['cursor'].get(d, 0) % len(items)
+        for it in (items + items)[c:c + n]:
+            args = {'q': it['q'] + PROBE_NOISE, 'type': 'video', 'order': 'viewCount', 'videoDuration': 'long',
+                    'videoCategoryId': '10', 'publishedAfter': after, 'maxResults': 25}
+            args.update({x: it[x] for x in ('regionCode', 'relevanceLanguage') if it.get(x)})
+            out.append({'key': f"probe:{d}:{it['label']}", 'tool_slug': 'YOUTUBE_SEARCH_YOU_TUBE', 'arguments': args})
+        rot['cursor'][d] = (c + n) % len(items)
+    if not ctx['args'].deck:
+        rot['next_deck'] = (rot['next_deck'] + k) % len(names)
+    rot.setdefault('history', []).append({'date': ctx['today'].isoformat(), 'decks': chosen, 'items': [o['key'] for o in out]})
+    rot['history'] = rot['history'][-20:]
+    state_update(ctx['state'], rotation=rot)
+    jdump(out, ctx['p']('probe_queries.json'))
+    print(f"[probes] bu tur desteler: {', '.join(chosen)} -> {len(out)} sorgu (probe_queries.json). "
+          f"Composio ile çalıştır, yanıtları {{key: yanıt}} olarak kaydet -> weekly.py ingest --ingest dosya -> chain")
+    for o in out:
+        print(f"   {o['key']:32} q={o['arguments']['q'].replace(PROBE_NOISE, '')}  {o['arguments'].get('regionCode', '')}")
 
 
 # 4 ---------------------------------------------------------------- clusters
@@ -471,15 +626,85 @@ def step_clusters(ctx):
     for c in clusters:
         for v in vids:
             if v['cid'] not in watch and c['pattern'] in segments(v['title']):
-                cand.setdefault(v['cid'], {'name': v['channel'], 'patterns': []})
-                if c['pattern'] not in cand[v['cid']]['patterns']:
-                    cand[v['cid']]['patterns'].append(c['pattern'])
+                e = cand.setdefault(v['cid'], {'name': v['channel'], 'patterns': [], 'best_cluster': 0, 'best_independent': 0})
+                if c['pattern'] not in e['patterns']:
+                    e['patterns'].append(c['pattern'])
+                if c['n_channels'] > e['best_cluster']:
+                    e['best_cluster'], e['best_independent'] = c['n_channels'], c['independent_channels']
     jdump(cand, ctx['p']('watchlist_candidates.json'))
     print(f'[clusters] {len(clusters)} yeni kalıp (>=3 kanal), {len(allc) - len(clusters)} açılmış/kapalı tema kalıbı '
           f'(clusters_done.json), {len(cand)} yeni aday kanal')
     for c in clusters[:25]:
         flag = f"  [risk: {', '.join(c['risk'])}]" if c['risk'] else ''
         print(f"   {c['n_channels']:>2} kanal ({c['independent_channels']} bağımsız) | {c['pattern']}{flag}")
+
+
+# 4b --------------------------------------------------------------- refresh (izleme listesi kendini yeniler)
+REFRESH_MAX_ADD = 40
+PER_THEME = 4
+INACTIVE_DAYS = 30
+
+
+def slug(t):
+    return re.sub(r'[\W_]+', '-', norm(t)).strip('-')[:48] or 'tema'   # CJK/Kiril harfleri korunur
+
+
+def step_refresh(ctx):
+    """Her tur: (1) yeni kopya kümelerinin (zincir, Composio, tohum döndürme) kanallarını watchlist.json'a ekler,
+    (2) açılmış/kapalı temaların kanallarını ve 30 gündür yükleme yapmayanları emekliye ayırır (active=false: tohum olmaz,
+    RSS ile izlenmeye devam eder; yükleme gelirse yeniden etkinleşir). --dry-run yazmaz, yalnız refresh.json üretir."""
+    with open(ctx['wl_path']) as f:
+        wl = json.load(f)
+    watch = wl['channels']
+    today = ctx['today'].isoformat()
+    done = done_themes(ctx)
+    before = sum(1 for v in watch.values() if v.get('active', True))
+    rss = jload(ctx['p']('rss_raw.json'), {}) or {}
+    retired, revived = [], []
+    for cid, v in watch.items():
+        if v.get('theme') in done:
+            if v.get('active', True):
+                v.update(active=False, retired=today, reason='tema açıldı/kapandı'); retired.append(cid)
+            continue
+        vids = rss.get(cid)
+        if not isinstance(vids, list):
+            continue   # RSS okunmadı/hata: dokunma
+        fresh = any((ctx['today'] - datetime.date.fromisoformat(x['pub'])).days <= INACTIVE_DAYS for x in vids)
+        if not fresh and v.get('active', True):
+            v.update(active=False, retired=today, reason=f'{INACTIVE_DAYS} gündür yükleme yok'); retired.append(cid)
+        elif fresh and v.get('active') is False:
+            v['active'] = True; v.pop('retired', None); v.pop('reason', None); revived.append(cid)
+    cand = jload(ctx['p']('watchlist_candidates.json'), {}) or {}
+    pool = sorted(((cid, c) for cid, c in cand.items() if cid.startswith('UC') and cid not in watch
+                   and c.get('best_independent', 0) >= 3 and c.get('patterns')),
+                  key=lambda x: (-x[1].get('best_cluster', 0), x[1]['name'] or ''))
+    # çeşitlilik: tek bir büyük küme listeyi doldurmasın; tema başına en çok PER_THEME kanal, temalar sırayla
+    by_theme = collections.OrderedDict()
+    for cid, c in pool:
+        by_theme.setdefault(c['patterns'][0], []).append((cid, c))
+    picked = []
+    for i in range(PER_THEME):
+        for lst in by_theme.values():
+            if i < len(lst) and len(picked) < ctx['args'].max_add:
+                picked.append(lst[i])
+    added = []
+    for cid, c in picked:
+        watch[cid] = {'name': c['name'], 'theme': slug(c['patterns'][0]), 'added': today,
+                      'source': f"auto:refresh ({c['patterns'][0][:40]})", 'active': True}
+        added.append(cid)
+    after = sum(1 for v in watch.values() if v.get('active', True))
+    summary = {'date': today, 'active_before': before, 'active_after': after, 'added': {c: watch[c]['theme'] for c in added},
+               'retired': {c: watch[c].get('reason') for c in retired}, 'revived': revived,
+               'skipped_candidates': len(pool) - len(added), 'dry_run': bool(ctx['args'].dry_run)}
+    jdump(summary, ctx['p']('refresh.json'))
+    if not ctx['args'].dry_run:
+        wl['updated'] = today
+        jdump(wl, ctx['wl_path'])
+        ctx['watch'].clear(); ctx['watch'].update(watch)
+    print(f"[refresh] etkin kanal {before} -> {after}: +{len(added)} yeni (kümelerden), -{len(retired)} emekli, {len(revived)} geri döndü"
+          f"{' (dry-run, yazılmadı)' if ctx['args'].dry_run else ''}")
+    for cid in added[:15]:
+        print(f"   + {watch[cid]['name'][:30]:30} {watch[cid]['theme']}")
 
 
 # 5 ---------------------------------------------------------------- suggest
@@ -503,8 +728,9 @@ def step_suggest(ctx):
         print(f"   {p:40} YT:{len(v['youtube']):>2}  Google/Spotify:{len(v['google_spotify'])}  {', '.join(v['youtube'][:4])}")
 
 
-STEPS = {'rss': step_rss, 'outliers': step_outliers, 'chain': step_chain, 'ingest': step_ingest, 'clusters': step_clusters, 'suggest': step_suggest}
-DEFAULT_STEPS = ['rss', 'outliers', 'chain', 'clusters', 'suggest']
+STEPS = {'rss': step_rss, 'outliers': step_outliers, 'probes': step_probes, 'chain': step_chain, 'ingest': step_ingest,
+         'clusters': step_clusters, 'refresh': step_refresh, 'suggest': step_suggest}
+DEFAULT_STEPS = ['rss', 'outliers', 'probes', 'chain', 'clusters', 'refresh', 'suggest']
 
 
 def run_dir(base, date, steps, resume):
@@ -532,12 +758,19 @@ def main():
     ap.add_argument('--ingest', nargs='*', help='ingest adımı için Data API/Composio yanıt dosyaları')
     ap.add_argument('--force-chain', action='store_true', help='son 24 saatte 429 alınmış olsa da watch sayfalarını dene')
     ap.add_argument('--resume', action='store_true', help='rss ile başlayan turu o günün dolu klasörüne yaz')
+    ap.add_argument('--apify-seeds', type=int, default=8, help='chain 429 alırsa Apify işine konacak tohum sayısı (≈0,17 $/tohum)')
+    ap.add_argument('--decks', help='probes için deste dosyası (varsayılan seed_decks.json)')
+    ap.add_argument('--deck', nargs='*', help='probes: sırayı atlayıp bu desteleri kullan (imleç yine ilerler)')
+    ap.add_argument('--decks-per-run', type=int, default=2, help='probes: her tur kaç deste (varsayılan 2)')
+    ap.add_argument('--max-add', type=int, default=REFRESH_MAX_ADD, help='refresh: bir turda eklenecek en çok kanal')
+    ap.add_argument('--dry-run', action='store_true', help='refresh: watchlist.json\'a yazma')
     ap.add_argument('--out', default=os.path.join(HERE, '..', 'data', 'discovery'))
     a = ap.parse_args()
     out = run_dir(a.out, a.date, a.steps, a.resume)
-    with open(os.path.join(HERE, 'watchlist.json')) as f:
+    wl_path = os.path.join(HERE, 'watchlist.json')
+    with open(wl_path) as f:
         wl = json.load(f)
-    ctx = dict(args=a, today=datetime.date.fromisoformat(a.date), watch=wl['channels'], theme_status=wl.get('theme_status', {}),
+    ctx = dict(args=a, wl_path=wl_path, today=datetime.date.fromisoformat(a.date), watch=wl['channels'], theme_status=wl.get('theme_status', {}),
                p=lambda f: os.path.join(out, f), snap=os.path.join(a.out, 'video_snapshots.csv'), state=os.path.join(a.out, 'state.json'))
     for s in a.steps:
         STEPS[s](ctx)

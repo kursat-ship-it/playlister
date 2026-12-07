@@ -50,6 +50,8 @@ Aracın uygulaması (`pilot/radar_lib.py: naming_mode`):
 
 - **Keşif testi sonrası (kullanıcı seçimi, 7 Aralık 15:02 +03:00):** yabancı göz testinin doğrudan düzeltmeleri uygulanır ve açılan listelerin save sayısı haftalık kaydedilir (`discovery/followers.js`). **Yapılmayanlar:** tür × aktivite arama ızgarası (bırakılan tür havuzuna dönüş olur) ve YouTube/Spotify "boşluk skoru" (MVP'nin birleşik skor yasağı) seçilmedi.
 
+- **Her turda yeni tema (kullanıcı isteği, 7 Aralık ~15:37 +03:00):** rutin "az ve tanıdık" şey bulmamalı. Uygulanan: (1) izleme listesi her tur yeni kopya kümelerinin kanallarıyla kendini genişletir, açılmış/kapalı temaların ve sessiz kanalların kanalları emekliye ayrılır (`weekly.py refresh`); (2) tohum döndürme: her tur farklı bir kapı (bölge/dil, başlık kalıbı, dönem, aktivite desteleri, `seed_decks.json`) — tür kelimesi havuzu değildir. "Önerilen videolar" Data API'de olmadığı için 429 yedeği Composio ifade aramasıdır; proxy/kimlik gizleme yok. Son karar (7 Aralık 16:00 +03:00): yedek sırası önce ücretsiz yollar (watch sayfası, Composio arama), takılırsa TinyFish (≈0,05 $/tohum), o da olmazsa Apify önerilen video tarayıcısı (≈0,17 $/tohum, aylık 5 $ ücretsiz kredi).
+
 ### Gelir modeli notu
 
 Submission’ı kullanıcı yürütür; repo bu akışı içermez. Spotify koşulları yerleşim karşılığı ödeme almayı yasaklar; izinli yol değerlendirme/geri bildirim için ödeme yapan platformlardır. Ayrıntı ve belirsizlikler `ORGANIK_BUYUME.md` içinde.

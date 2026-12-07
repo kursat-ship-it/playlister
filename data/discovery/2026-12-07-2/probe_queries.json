@@ -1,0 +1,158 @@
+[
+ {
+  "key": "probe:activity:studying",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"for studying\" -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-23T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:activity:driving",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"for driving\" -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-23T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:activity:cooking",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"for cooking\" -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-23T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:activity:reading",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"for reading\" -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-23T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:activity:gaming",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"for gaming\" -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-23T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:activity:gym",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"workout\" playlist -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-23T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:era:1920s",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "1920s -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-23T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:era:1930s",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "1930s -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-23T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:era:1940s",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "1940s -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-23T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:era:1950s",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "1950s -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-23T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:era:1960s",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "1960s -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-23T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:era:1970s",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "1970s -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-23T00:00:00Z",
+   "maxResults": 25
+  }
+ }
+]

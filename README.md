@@ -26,7 +26,7 @@ Gerektiğinde: [`docs/RESEARCH_PLAYBOOK.md`](docs/RESEARCH_PLAYBOOK.md) (Spotify
 
 ## Repo düzeni
 
-- `discovery/`: haftalık keşif rutini (`weekly.py`, `watchlist.json`, Spotify arama betiği); bkz. [`discovery/README.md`](discovery/README.md).
+- `discovery/`: haftalık keşif rutini (`weekly.py`, kendini yenileyen `watchlist.json`, tohum döndürme desteleri `seed_decks.json`, Spotify arama betiği); bkz. [`discovery/README.md`](discovery/README.md).
 - `docs/`: güncel kararlar, gereksinimler, araştırma playbook’u ve yöntem; eski plan/retrospektif/görev `docs/archive/` altında.
 - `reports/<tarih>/`: kullanıcıya sunulan tarihli araştırma sonuçları.
 - `data/<tarih>/`: aynı araştırmanın ham/yapılandırılmış kayıtları; ilgili `README.md` veri dosyalarının statüsünü açıklar.

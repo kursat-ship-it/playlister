@@ -1,0 +1,77 @@
+{
+ "_note": "Tohum döndürme desteleri (weekly.py probes). Tür kelimesi YOK: her deste farklı bir kapıdan girer. Her tur sıradaki 2 deste seçilir, her desteden sıradaki 'per_run' öğe alınır; deste bitince başa döner. Öğe eklemek serbest, sırayı değiştirmek imleçleri kaydırır.",
+ "decks": {
+  "region": {
+   "per_run": 6,
+   "items": [
+    {"label": "BR pt", "q": "playlist", "regionCode": "BR", "relevanceLanguage": "pt"},
+    {"label": "JP ja", "q": "BGM", "regionCode": "JP", "relevanceLanguage": "ja"},
+    {"label": "KR ko", "q": "플레이리스트", "regionCode": "KR", "relevanceLanguage": "ko"},
+    {"label": "FR fr", "q": "playlist", "regionCode": "FR", "relevanceLanguage": "fr"},
+    {"label": "DE de", "q": "playlist", "regionCode": "DE", "relevanceLanguage": "de"},
+    {"label": "TR tr", "q": "playlist", "regionCode": "TR", "relevanceLanguage": "tr"},
+    {"label": "MX es", "q": "mix", "regionCode": "MX", "relevanceLanguage": "es"},
+    {"label": "ES es", "q": "playlist", "regionCode": "ES", "relevanceLanguage": "es"},
+    {"label": "IT it", "q": "playlist", "regionCode": "IT", "relevanceLanguage": "it"},
+    {"label": "ID id", "q": "playlist", "regionCode": "ID", "relevanceLanguage": "id"},
+    {"label": "PH en", "q": "playlist", "regionCode": "PH", "relevanceLanguage": "en"},
+    {"label": "NG en", "q": "mix", "regionCode": "NG", "relevanceLanguage": "en"},
+    {"label": "ZA en", "q": "mix", "regionCode": "ZA", "relevanceLanguage": "en"},
+    {"label": "GB en", "q": "playlist", "regionCode": "GB", "relevanceLanguage": "en"},
+    {"label": "IN hi", "q": "playlist", "regionCode": "IN", "relevanceLanguage": "hi"},
+    {"label": "TH th", "q": "playlist", "regionCode": "TH", "relevanceLanguage": "th"},
+    {"label": "VN vi", "q": "playlist", "regionCode": "VN", "relevanceLanguage": "vi"},
+    {"label": "PL pl", "q": "playlist", "regionCode": "PL", "relevanceLanguage": "pl"},
+    {"label": "SA ar", "q": "playlist", "regionCode": "SA", "relevanceLanguage": "ar"},
+    {"label": "GR el", "q": "playlist", "regionCode": "GR", "relevanceLanguage": "el"},
+    {"label": "AR es", "q": "enganchados", "regionCode": "AR", "relevanceLanguage": "es"},
+    {"label": "RU ru", "q": "плейлист", "regionCode": "RU", "relevanceLanguage": "ru"},
+    {"label": "NL nl", "q": "playlist", "regionCode": "NL", "relevanceLanguage": "nl"},
+    {"label": "SE sv", "q": "playlist", "regionCode": "SE", "relevanceLanguage": "sv"}
+   ]
+  },
+  "format": {
+   "per_run": 6,
+   "items": [
+    {"label": "pov", "q": "\"pov\" playlist"},
+    {"label": "songs for when", "q": "\"songs for when\""},
+    {"label": "a playlist for", "q": "\"a playlist for\""},
+    {"label": "it's okay to", "q": "\"it's okay to\" playlist"},
+    {"label": "you're the main character", "q": "\"main character\" playlist"},
+    {"label": "music to feel", "q": "\"music to feel\""},
+    {"label": "if you", "q": "\"if you\" playlist"},
+    {"label": "songs that", "q": "\"songs that\" playlist"},
+    {"label": "playing in another room", "q": "\"in another room\""},
+    {"label": "inspired", "q": "\"inspired\" playlist"},
+    {"label": "core aesthetic", "q": "core aesthetic playlist"},
+    {"label": "this is what", "q": "\"this is what\" playlist"},
+    {"label": "for people who", "q": "\"for people who\" playlist"},
+    {"label": "romanticize", "q": "romanticize playlist"},
+    {"label": "lock in", "q": "\"lock in\" playlist"},
+    {"label": "era", "q": "\"era\" playlist"}
+   ]
+  },
+  "era": {
+   "per_run": 6,
+   "items": [
+    {"label": "1920s", "q": "1920s"}, {"label": "1930s", "q": "1930s"}, {"label": "1940s", "q": "1940s"},
+    {"label": "1950s", "q": "1950s"}, {"label": "1960s", "q": "1960s"}, {"label": "1970s", "q": "1970s"},
+    {"label": "1980s", "q": "1980s"}, {"label": "1990s", "q": "1990s"}, {"label": "2000s", "q": "2000s"},
+    {"label": "y2k", "q": "y2k"}, {"label": "medieval", "q": "medieval"}, {"label": "baroque", "q": "baroque"},
+    {"label": "victorian", "q": "victorian"}, {"label": "retro future", "q": "retrofuturism"}, {"label": "soviet", "q": "soviet"},
+    {"label": "ancient", "q": "ancient"}
+   ]
+  },
+  "activity": {
+   "per_run": 6,
+   "items": [
+    {"label": "studying", "q": "\"for studying\""}, {"label": "driving", "q": "\"for driving\""}, {"label": "cooking", "q": "\"for cooking\""},
+    {"label": "reading", "q": "\"for reading\""}, {"label": "gaming", "q": "\"for gaming\""}, {"label": "gym", "q": "\"workout\" playlist"},
+    {"label": "sleeping", "q": "\"for sleeping\""}, {"label": "cleaning", "q": "\"for cleaning\""}, {"label": "painting", "q": "\"for painting\""},
+    {"label": "coding", "q": "\"for coding\""}, {"label": "running", "q": "\"for running\""}, {"label": "walking", "q": "\"walking\" playlist"},
+    {"label": "dinner party", "q": "\"dinner party\""}, {"label": "getting ready", "q": "\"getting ready\""}, {"label": "yoga", "q": "\"for yoga\""},
+    {"label": "barber shop", "q": "\"barbershop\" playlist"}, {"label": "shop / store", "q": "\"for shop\" OR \"store music\""}, {"label": "wedding", "q": "\"wedding\" playlist"}
+   ]
+  }
+ }
+}

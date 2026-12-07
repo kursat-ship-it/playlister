@@ -1,0 +1,33 @@
+{
+ "rotation": {
+  "next_deck": 2,
+  "cursor": {
+   "activity": 6,
+   "era": 6
+  },
+  "history": [
+   {
+    "date": "2026-12-07",
+    "decks": [
+     "activity",
+     "era"
+    ],
+    "items": [
+     "probe:activity:studying",
+     "probe:activity:driving",
+     "probe:activity:cooking",
+     "probe:activity:reading",
+     "probe:activity:gaming",
+     "probe:activity:gym",
+     "probe:era:1920s",
+     "probe:era:1930s",
+     "probe:era:1940s",
+     "probe:era:1950s",
+     "probe:era:1960s",
+     "probe:era:1970s"
+    ]
+   }
+  ]
+ },
+ "last_429": "2026-12-07T12:43:12.146419+00:00"
+}
