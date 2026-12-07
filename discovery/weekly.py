@@ -320,9 +320,29 @@ def step_chain(ctx):
         time.sleep(12)
     jdump(res, ctx['p']('chain.json'))
     jdump(pending, ctx['p']('chain_pending.json'))
-    if pending:  # 429 yedeği: Composio YOUTUBE_SEARCH_YOU_TUBE için hazır argümanlar (ortak ifade araması)
+    if pending:  # 429 yedekleri: Apify önerilen video tarayıcısı (gerçek öneriler) + Composio ifade araması
+        jdump(apify_job(pending, ctx['args'].apify_seeds), ctx['p']('apify_job.json'))
         jdump(fallback_queries(ctx, pending), ctx['p']('fallback_queries.json'))
-    print(f'[chain] {len(res)} tohum okundu, {len(pending)} bekliyor (chain_pending.json, fallback_queries.json)')
+    print(f'[chain] {len(res)} tohum okundu, {len(pending)} bekliyor (chain_pending.json, apify_job.json, fallback_queries.json)')
+
+
+APIFY_ACTOR = 'sian.agency/youtube-related-videos-crawler'
+APIFY_BRANCH = 10
+APIFY_ROW_USD = 0.015      # ücretsiz plan, 2026-12-07
+APIFY_START_USD = 0.02
+
+
+def apify_job(vids, n):
+    """Composio APIFY_RUN_ACTOR_SYNC_GET_DATASET_ITEMS argümanı: ilk n bekleyen tohumun önerilen videoları (tek çalıştırma).
+    Maliyet üst sınırı maxTotalChargeUsd ile sabit; kullanıcının Apify ücretsiz kredisinden düşer."""
+    seeds = vids[:n]
+    cap = round(APIFY_START_USD + APIFY_ROW_USD * len(seeds) * (APIFY_BRANCH + 1), 2)
+    return {'tool_slug': 'APIFY_RUN_ACTOR_SYNC_GET_DATASET_ITEMS', 'seeds': seeds, 'max_usd': cap, 'arguments': {
+        'actorId': APIFY_ACTOR, 'maxTotalChargeUsd': cap, 'timeout': 280, 'waitForFinish': 280,
+        'fields': 'videoId,videoTitle,channelId,channelTitle,discoveredVia,publishedTimeText,itemType,depth',
+        'input': {'seedVideoIds': ','.join(seeds), 'maxDepth': 1, 'maxBranchPerNode': APIFY_BRANCH,
+                  'maxNodes': len(seeds) * (APIFY_BRANCH + 1), 'includeShorts': False, 'includePlaylists': False,
+                  'geo': 'US', 'lang': 'en'}}}
 
 
 def fallback_queries(ctx, vids):
@@ -359,30 +379,44 @@ def fallback_queries(ctx, vids):
 GROUP_KEY = re.compile(r'[\w-]{11}|probe:.+')
 
 
-def _walk_items(o, search, stats):
+def _walk_items(o, search, stats, apify=None):
     if isinstance(o, dict):
         i = o.get('id')
+        if apify is not None and o.get('discoveredVia') and o.get('videoId') and o.get('depth', 1) >= 1:   # Apify önerilen satırı
+            apify.append(o)
         if isinstance(i, dict) and i.get('videoId') and isinstance(o.get('snippet'), dict):
             search.append(o)
         elif isinstance(i, str) and isinstance(o.get('statistics'), dict):
             stats[i] = o['statistics']
         for v in o.values():
-            _walk_items(v, search, stats)
+            _walk_items(v, search, stats, apify)
     elif isinstance(o, list):
         for v in o:
-            _walk_items(v, search, stats)
+            _walk_items(v, search, stats, apify)
 
 
 def ingest_file(path, details=None):
     """YouTube Data API (Composio YOUTUBE_SEARCH_YOU_TUBE / GET_VIDEO_DETAILS_BATCH) yanıtlarını chain.json girişlerine çevirir.
     Dosya: tek yanıt, yanıt listesi ya da {anahtar: yanıt}; anahtar tohum video id'si ya da 'probe:<deste>:<etiket>' (tohum
-    döndürme). İzlenmeler ayrıntı yanıtlarından gelir (aynı dosyada ya da details sözlüğünde: video_id -> statistics)."""
+    döndürme). İzlenmeler ayrıntı yanıtlarından gelir (aynı dosyada ya da details sözlüğünde: video_id -> statistics).
+    Apify önerilen video satırları (discoveredVia = tohum) dosyanın neresinde olursa olsun tohumlarına göre gruplanır."""
     data = jload(path)
     if data is None:
         raise SystemExit(f'[ingest] {path} okunamadı (JSON değil)')
     groups = data.items() if isinstance(data, dict) and data and all(GROUP_KEY.fullmatch(k) for k in data) \
         else [('ingest:' + os.path.basename(path), data)]
     out, allstats = {}, dict(details or {})
+    rows = []
+    _walk_items(data, [], {}, rows)
+    for r in rows:
+        if r.get('itemType', 'video') != 'video' or not r.get('channelId'):
+            continue
+        lst = out.setdefault(r['discoveredVia'], [])
+        if all(x['id'] != r['videoId'] for x in lst):
+            lst.append(dict(id=r['videoId'], title=html.unescape(r.get('videoTitle') or ''), cid=r['channelId'],
+                            meta=[r.get('channelTitle') or '', '', r.get('publishedTimeText') or '']))
+    if rows:
+        return out
     parsed = []
     for key, part in groups:
         search, stats = [], {}
@@ -684,6 +718,7 @@ def main():
     ap.add_argument('--ingest', nargs='*', help='ingest adımı için Data API/Composio yanıt dosyaları')
     ap.add_argument('--force-chain', action='store_true', help='son 24 saatte 429 alınmış olsa da watch sayfalarını dene')
     ap.add_argument('--resume', action='store_true', help='rss ile başlayan turu o günün dolu klasörüne yaz')
+    ap.add_argument('--apify-seeds', type=int, default=8, help='chain 429 alırsa Apify işine konacak tohum sayısı (≈0,17 $/tohum)')
     ap.add_argument('--decks', help='probes için deste dosyası (varsayılan seed_decks.json)')
     ap.add_argument('--deck', nargs='*', help='probes: sırayı atlayıp bu desteleri kullan (imleç yine ilerler)')
     ap.add_argument('--decks-per-run', type=int, default=2, help='probes: her tur kaç deste (varsayılan 2)')

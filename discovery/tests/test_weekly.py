@@ -10,7 +10,7 @@ TODAY = datetime.date(2026, 12, 14)
 def ctx_for(tmp, watch=None, theme_status=None, **args):
     a = types.SimpleNamespace(include_done=False, seeds=15, extra_channels=None, seed_ids=None, patterns=None,
                               ingest=None, force_chain=False, resume=False, decks=None, deck=None,
-                              decks_per_run=2, max_add=40, dry_run=False)
+                              decks_per_run=2, max_add=40, dry_run=False, apify_seeds=8)
     a.__dict__.update(args)
     return dict(args=a, today=TODAY, watch=watch or {}, theme_status=theme_status or {},
                 wl_path=os.path.join(tmp, 'watchlist.json'), p=lambda f: os.path.join(tmp, f), snap=os.path.join(tmp, 'video_snapshots.csv'), state=os.path.join(tmp, 'state.json'))
@@ -225,6 +225,25 @@ class ChainFallbacks(unittest.TestCase):
             w.step_chain(ctx)
             self.assertEqual(w.jload(ctx['p']('chain_pending.json')), ['AAAAAAAAAAA'])
             self.assertEqual(w.jload(ctx['p']('fallback_queries.json'))[0]['tool_slug'], 'YOUTUBE_SEARCH_YOU_TUBE')
+            job = w.jload(ctx['p']('apify_job.json'))
+            self.assertEqual(job['arguments']['input']['seedVideoIds'], 'AAAAAAAAAAA')
+            self.assertEqual(job['arguments']['maxTotalChargeUsd'], 0.18)                     # 0,02 + 0,015 × 11
+
+    def test_apify_rows_grouped_by_seed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ctx = ctx_for(tmp)
+            rows = {'data': {'items': [
+                {'videoId': 'SEEDSEEDSEE', 'depth': 0, 'itemType': 'seed'},
+                {'videoId': 'REL00000001', 'videoTitle': 'Delta Blues 1930s &amp; more', 'channelId': 'UCa', 'channelTitle': 'A',
+                 'discoveredVia': 'SEEDSEEDSEE', 'depth': 1, 'itemType': 'video', 'publishedTimeText': '2d ago'},
+                {'videoId': 'REL00000002', 'videoTitle': 'x', 'discoveredVia': 'SEEDSEEDSEE', 'depth': 1, 'itemType': 'video'}]}}
+            f = os.path.join(tmp, 'a.json'); w.jdump(rows, f)
+            w.jdump(['SEEDSEEDSEE'], ctx['p']('chain_pending.json'))
+            ctx['args'].ingest = [f]
+            w.step_ingest(ctx)
+            got = w.jload(ctx['p']('chain.json'))['SEEDSEEDSEE']
+            self.assertEqual([(x['id'], x['title'], x['cid']) for x in got], [('REL00000001', 'Delta Blues 1930s & more', 'UCa')])
+            self.assertEqual(w.jload(ctx['p']('chain_pending.json')), [])
 
 
 class Refresh(unittest.TestCase):
