@@ -320,25 +320,9 @@ def step_chain(ctx):
         time.sleep(12)
     jdump(res, ctx['p']('chain.json'))
     jdump(pending, ctx['p']('chain_pending.json'))
-    if pending:  # 429 yedekleri: TinyFish gerçek tarayıcı (önerilenler) + Composio YOUTUBE_SEARCH_YOU_TUBE (ortak ifade araması)
+    if pending:  # 429 yedeği: Composio YOUTUBE_SEARCH_YOU_TUBE için hazır argümanlar (ortak ifade araması)
         jdump(fallback_queries(ctx, pending), ctx['p']('fallback_queries.json'))
-        jdump(tinyfish_jobs(pending), ctx['p']('tinyfish_jobs.json'))
-    print(f'[chain] {len(res)} tohum okundu, {len(pending)} bekliyor (chain_pending.json, tinyfish_jobs.json, fallback_queries.json)')
-
-
-TF_GOAL = ('Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related '
-           'videos shown next to or below the main video ("Up next"). Scroll the sidebar once if needed. Return up to 20 recommended '
-           'videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.')
-TF_SCHEMA = {'type': 'object', 'required': ['videos'], 'properties': {'videos': {'type': 'array', 'items': {'type': 'object', 'properties': {
-    k: {'type': 'string'} for k in ('video_id', 'title', 'channel_name', 'views_text', 'age_text')}}}}}
-
-
-def tinyfish_jobs(vids):
-    """TinyFish run_web_automation argümanları: gerçek tarayıcı watch sayfasındaki önerileri okur (~35 sn, ~3 adım ≈ 0,05 $/tohum).
-    Proxy/stealth kullanılmaz. Yanıtları {tohum_id: sonuç} olarak kaydedip ingest'e ver."""
-    return [{'seed': v, 'tool': 'TinyFish run_web_automation', 'arguments': {
-        'url': f'https://www.youtube.com/watch?v={v}&hl=en&gl=US', 'goal': TF_GOAL, 'browser_profile': 'lite',
-        'agent_config': {'max_duration_seconds': 300}, 'output_schema': TF_SCHEMA}} for v in vids]
+    print(f'[chain] {len(res)} tohum okundu, {len(pending)} bekliyor (chain_pending.json, fallback_queries.json)')
 
 
 def fallback_queries(ctx, vids):
@@ -372,32 +356,27 @@ def fallback_queries(ctx, vids):
 
 
 # 3b --------------------------------------------------------------- ingest (429 yedeği + tohum döndürme sonuçları)
-GROUP_KEY = re.compile(r'[\w-]{11}|probe:.+|tf:.+')
+GROUP_KEY = re.compile(r'[\w-]{11}|probe:.+')
 
 
-def _walk_items(o, search, stats, tf):
+def _walk_items(o, search, stats):
     if isinstance(o, dict):
         i = o.get('id')
         if isinstance(i, dict) and i.get('videoId') and isinstance(o.get('snippet'), dict):
             search.append(o)
-        elif isinstance(i, str) and (isinstance(o.get('statistics'), dict) or isinstance(o.get('snippet'), dict)):
-            stats.setdefault(i, {}).update(o.get('statistics') or {})
-            if isinstance(o.get('snippet'), dict):
-                stats[i]['_snippet'] = o['snippet']
-        elif isinstance(o.get('video_id'), str) and 'title' in o:           # TinyFish run_web_automation sonucu
-            tf.append(o)
+        elif isinstance(i, str) and isinstance(o.get('statistics'), dict):
+            stats[i] = o['statistics']
         for v in o.values():
-            _walk_items(v, search, stats, tf)
+            _walk_items(v, search, stats)
     elif isinstance(o, list):
         for v in o:
-            _walk_items(v, search, stats, tf)
+            _walk_items(v, search, stats)
 
 
 def ingest_file(path, details=None):
-    """YouTube Data API (Composio YOUTUBE_SEARCH_YOU_TUBE / GET_VIDEO_DETAILS_BATCH) ve TinyFish (önerilen videolar) yanıtlarını
-    chain.json girişlerine çevirir. Dosya: tek yanıt, yanıt listesi ya da {anahtar: yanıt}; anahtar tohum video id'si,
-    'probe:<deste>:<etiket>' (tohum döndürme) ya da 'tf:<id>'. İzlenme ve kanal kimliği ayrıntı yanıtlarından gelir
-    (aynı dosyada ya da details sözlüğünde: video_id -> {viewCount, _snippet})."""
+    """YouTube Data API (Composio YOUTUBE_SEARCH_YOU_TUBE / GET_VIDEO_DETAILS_BATCH) yanıtlarını chain.json girişlerine çevirir.
+    Dosya: tek yanıt, yanıt listesi ya da {anahtar: yanıt}; anahtar tohum video id'si ya da 'probe:<deste>:<etiket>' (tohum
+    döndürme). İzlenmeler ayrıntı yanıtlarından gelir (aynı dosyada ya da details sözlüğünde: video_id -> statistics)."""
     data = jload(path)
     if data is None:
         raise SystemExit(f'[ingest] {path} okunamadı (JSON değil)')
@@ -406,11 +385,11 @@ def ingest_file(path, details=None):
     out, allstats = {}, dict(details or {})
     parsed = []
     for key, part in groups:
-        search, stats, tf = [], {}, []
-        _walk_items(part, search, stats, tf)
+        search, stats = [], {}
+        _walk_items(part, search, stats)
         allstats.update(stats)
-        parsed.append((key, search, tf))
-    for key, search, tf in parsed:
+        parsed.append((key, search))
+    for key, search in parsed:
         seen = set()
         for it in search:
             vid, sn = it['id']['videoId'], it['snippet']
@@ -420,18 +399,6 @@ def ingest_file(path, details=None):
             views = (allstats.get(vid) or {}).get('viewCount')
             out.setdefault(key, []).append(dict(id=vid, title=html.unescape(sn.get('title') or ''), cid=sn.get('channelId'),   # Data API &amp; döndürür
                                                 meta=[html.unescape(sn.get('channelTitle') or ''), f'{views} views' if views else '', sn.get('publishedAt', '')[:10]]))
-        for it in tf:
-            vid = it['video_id']
-            if vid in seen:
-                continue
-            seen.add(vid)
-            st = allstats.get(vid) or {}
-            sn = st.get('_snippet') or {}
-            views = st.get('viewCount')
-            out.setdefault(key, []).append(dict(id=vid, title=it.get('title'), cid=sn.get('channelId'),
-                                                meta=[it.get('channel_name') or sn.get('channelTitle') or '',
-                                                      f'{views} views' if views else (it.get('views_text') or '') + ' views',
-                                                      (it.get('age_text') or '') + (' ago' if it.get('age_text') and 'ago' not in it['age_text'] else '')]))
     return out
 
 
@@ -447,7 +414,7 @@ def step_ingest(ctx):
     details = {}
     for f in files:
         st = {}
-        _walk_items(jload(f), [], st, [])
+        _walk_items(jload(f), [], st)
         details.update(st)
     n, new_seeds = 0, []
     for f in files:
@@ -463,11 +430,6 @@ def step_ingest(ctx):
         add = [s for s in dict.fromkeys(new_seeds) if s not in seeds and s not in res]
         jdump(seeds + add, ctx['p']('chain_seeds.json'))
         print(f'[ingest] tohum döndürme: {len(add)} yeni zincir tohumu chain_seeds.json\'a eklendi (sonra: weekly.py chain)')
-    no_cid = sorted({x['id'] for v in res.values() for x in v or [] if not x.get('cid')})
-    if no_cid:   # TinyFish kanal kimliği vermez: Composio GET_VIDEO_DETAILS_BATCH ile tamamla (50 video = 1 kota birimi)
-        jdump([{'tool_slug': 'YOUTUBE_GET_VIDEO_DETAILS_BATCH', 'arguments': {'id': no_cid[i:i + 50], 'parts': ['snippet', 'statistics']}}
-               for i in range(0, len(no_cid), 50)], ctx['p']('details_needed.json'))
-        print(f'[ingest] {len(no_cid)} videonun kanal kimliği yok -> details_needed.json (yanıtı ingest\'e ek dosya olarak ver)')
     print(f'[ingest] {len(files)} dosya, {n} video chain.json\'a eklendi; şimdi: weekly.py clusters refresh suggest')
 
 
@@ -559,11 +521,10 @@ def step_clusters(ctx):
     vids = []
     for lst in chain.values():
         for x in lst or []:
-            meta = [m for m in (x.get('meta') or []) if m]
-            cid = x.get('cid') or (f'name:{meta[0]}' if meta else None)   # TinyFish: kimlik yoksa kanal adı
-            if not cid:
+            if not x.get('cid'):
                 continue
-            vids.append(dict(title=x.get('title') or '', cid=cid, channel=meta[0] if meta else '', views=meta[1] if len(meta) > 1 else '',
+            meta = [m for m in (x.get('meta') or []) if m]
+            vids.append(dict(title=x.get('title') or '', cid=x['cid'], channel=meta[0] if meta else '', views=meta[1] if len(meta) > 1 else '',
                              age=next((m for m in meta if 'ago' in m), '')))
     vids += [dict(title=r['title'], cid=r['cid'], channel=r['channel'], views=r['views'], age=f"{r['days']}d") for r in rss]
     seg = collections.defaultdict(lambda: {'channels': {}, 'examples': [], 'ai': set()})
@@ -615,7 +576,7 @@ def slug(t):
 
 
 def step_refresh(ctx):
-    """Her tur: (1) yeni kopya kümelerinin (zincir, TinyFish, Composio, tohum döndürme) kanallarını watchlist.json'a ekler,
+    """Her tur: (1) yeni kopya kümelerinin (zincir, Composio, tohum döndürme) kanallarını watchlist.json'a ekler,
     (2) açılmış/kapalı temaların kanallarını ve 30 gündür yükleme yapmayanları emekliye ayırır (active=false: tohum olmaz,
     RSS ile izlenmeye devam eder; yükleme gelirse yeniden etkinleşir). --dry-run yazmaz, yalnız refresh.json üretir."""
     with open(ctx['wl_path']) as f:

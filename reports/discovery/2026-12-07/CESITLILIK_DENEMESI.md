@@ -38,3 +38,7 @@ Aktivite/dönem desteleri büyük, eski kanalları getiriyor (en çok izlenen s�
 - Composio: bu tur ≈ 44 araç çağrısı (12 döndürme + 30 yedek + 1 ayrıntı + test). Ücretsiz plan kotası içinde.
 - TinyFish: 3 çalıştırma ≈ 0,10-0,15 $ (cüzdan 11,06 $ → 11,01 $ ilk çalıştırmadan sonra). 15 tohumluk tam bir tur ≈ 0,75 $.
 - YouTube Data API kotası Composio'nun uygulamasına ait; bu tur ≈ 4.300 birim.
+
+## Sonradan karar (15:55 +03:00)
+
+Kullanıcı TinyFish'in rutine eklenmemesini istedi. `tinyfish_jobs.json` ve TinyFish ingest desteği koddan çıkarıldı; 429 yedeği yalnız Composio ifade aramasıdır. Bu denemedeki `tinyfish_results.json` yalnız tarihsel kayıt olarak duruyor.

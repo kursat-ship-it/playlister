@@ -195,50 +195,35 @@ class Probes(unittest.TestCase):
 
 
 class IngestSources(unittest.TestCase):
-    def test_probe_results_become_seeds_and_tinyfish_gets_channel_ids(self):
+    def test_probe_results_become_seeds_with_views_from_details(self):
         with tempfile.TemporaryDirectory() as tmp:
             ctx = ctx_for(tmp)
             probe = {'probe:region:BR pt': {'data': {'items': [
                 {'id': {'videoId': f'PROBEVID00{i}'}, 'snippet': {'title': t, 'channelId': f'UCp{i}', 'channelTitle': f'P{i}'}}
-                for i, t in enumerate(['Natal Christmas hits', 'Samba de domingo', 'Pagode na laje', 'Bossa na varanda', 'Forró'])]}}}
-            tf = {'SEEDSEEDSEE': {'result': {'videos': [{'video_id': 'TFVIDEO0001', 'title': 'Quiet Dystopia | x', 'channel_name': 'QD',
-                                                         'views_text': '121K', 'age_text': '4mo ago'}]}}}
-            det = {'details': {'items': [{'id': 'TFVIDEO0001', 'snippet': {'channelId': 'UCqd', 'channelTitle': 'QD'}, 'statistics': {'viewCount': '121000'}}]}}
+                for i, t in enumerate(['Natal Christmas hits', 'Samba &amp; domingo', 'Pagode na laje', 'Bossa na varanda', 'Forró'])]}}}
+            det = {'details': {'items': [{'id': 'PROBEVID001', 'statistics': {'viewCount': '121000'}}]}}
             files = []
-            for n, d in (('p.json', probe), ('t.json', tf), ('d.json', det)):
+            for n, d in (('p.json', probe), ('d.json', det)):
                 files.append(os.path.join(tmp, n)); w.jdump(d, files[-1])
             w.jdump(['x'], ctx['p']('chain_seeds.json'))
             ctx['args'].ingest = files
             w.step_ingest(ctx)
-            chain = w.jload(ctx['p']('chain.json'))
-            self.assertEqual(chain['SEEDSEEDSEE'][0]['cid'], 'UCqd')
-            self.assertEqual(chain['SEEDSEEDSEE'][0]['meta'][1], '121000 views')
+            got = w.jload(ctx['p']('chain.json'))['probe:region:BR pt']
+            self.assertEqual(got[1]['title'], 'Samba & domingo')            # &amp; çözülür
+            self.assertEqual(got[1]['meta'][1], '121000 views')             # izlenme başka dosyadaki ayrıntıdan
             # Noel videosu tohum olmaz, sorgu başına ilk 3
             self.assertEqual(w.jload(ctx['p']('chain_seeds.json')), ['x', 'PROBEVID001', 'PROBEVID002', 'PROBEVID003'])
-            self.assertFalse(os.path.exists(ctx['p']('details_needed.json')))
-
-    def test_missing_channel_ids_listed_for_details_batch(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            ctx = ctx_for(tmp)
-            f = os.path.join(tmp, 't.json')
-            w.jdump({'tf:SEEDSEEDSEE': {'videos': [{'video_id': 'TFVIDEO0002', 'title': 't', 'channel_name': 'C'}]}}, f)
-            ctx['args'].ingest = [f]
-            w.step_ingest(ctx)
-            need = w.jload(ctx['p']('details_needed.json'))
-            self.assertEqual(need[0]['arguments']['id'], ['TFVIDEO0002'])
 
 
 class ChainFallbacks(unittest.TestCase):
-    def test_pending_seeds_get_tinyfish_jobs(self):
+    def test_pending_seeds_get_composio_fallback(self):
         with tempfile.TemporaryDirectory() as tmp:
             ctx = ctx_for(tmp)
             w.state_update(ctx['state'], last_429=datetime.datetime.now(datetime.timezone.utc).isoformat())
             w.jdump(['AAAAAAAAAAA'], ctx['p']('chain_seeds.json'))
             w.jdump([{'id': 'AAAAAAAAAAA', 'cid': 'C', 'title': 'Some Rising Theme | Long Mix For Nights'}], ctx['p']('outliers.json'))
             w.step_chain(ctx)
-            jobs = w.jload(ctx['p']('tinyfish_jobs.json'))
-            self.assertEqual(jobs[0]['arguments']['url'], 'https://www.youtube.com/watch?v=AAAAAAAAAAA&hl=en&gl=US')
-            self.assertEqual(jobs[0]['arguments']['browser_profile'], 'lite')
+            self.assertEqual(w.jload(ctx['p']('chain_pending.json')), ['AAAAAAAAAAA'])
             self.assertEqual(w.jload(ctx['p']('fallback_queries.json'))[0]['tool_slug'], 'YOUTUBE_SEARCH_YOU_TUBE')
 
 
