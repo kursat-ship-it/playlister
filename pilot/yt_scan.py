@@ -19,6 +19,10 @@ FLAT = dict(quiet=True, no_warnings=True, extract_flat="in_playlist", skip_downl
 SP = {"M": "CAMSBAgEGAI%3D", "Y": "CAMSBAgFGAI%3D"}
 N = {"R": 30, "M": 40, "Y": 40}; DETAIL = {"R": 10, "M": 8, "Y": 15}
 lock = threading.Lock()
+# YouTube answers watch-page requests from some networks (cloud/datacenter IPs, heavy use) with
+# "Sign in to confirm you're not a bot". That is not worked around here: the run stops and says so.
+BLOCK_LIMIT = 8                      # blocked videos in one run before giving up
+BLOCKED = threading.Event(); blocked_ids = set()
 cache = json.load(open(CACHE_F)) if os.path.exists(CACHE_F) else {}
 
 def flat(url, n):
@@ -32,9 +36,13 @@ def flat(url, n):
             print("flat err", url, ex, file=sys.stderr); time.sleep(5 * (a + 1))
     return None
 
+def is_bot_check(msg):
+    return "Sign in to confirm" in msg or "not a bot" in msg
+
 def detail(vid):
     with lock:
         if vid in cache: return cache[vid]
+    if BLOCKED.is_set(): return None
     info = None
     for a in range(3):
         try:
@@ -46,8 +54,13 @@ def detail(vid):
             break
         except Exception as ex:
             msg = str(ex); print("detail err", vid, msg[:120], file=sys.stderr)
-            if "Sign in" in msg or "bot" in msg: time.sleep(30)
-            elif "unavailable" in msg.lower() or "private" in msg.lower(): break
+            if is_bot_check(msg):
+                # not cached: a blocked video is "not observed", so a later run fetches it again
+                with lock:
+                    blocked_ids.add(vid)
+                    if len(blocked_ids) >= BLOCK_LIMIT: BLOCKED.set()
+                return None
+            if "unavailable" in msg.lower() or "private" in msg.lower(): break
             time.sleep(3 * (a + 1))
     time.sleep(0.3 + random.random() * 0.4)
     with lock:
@@ -73,6 +86,10 @@ def main():
         with ThreadPoolExecutor(4) as ex: list(ex.map(detail, ids))
         out[q] = res
         json.dump(out, open(out_f, "w")); json.dump(cache, open(CACHE_F, "w"))
+        if BLOCKED.is_set():
+            # keep the searches of this query out of searches.json so the rerun repeats it with its details
+            del out[q]; json.dump(out, open(out_f, "w"))
+            break
         print(f"[{qi+1}/{len(qs)}] {q}: R={len(res['R'] or [])} M={len(res['M'] or [])} Y={len(res['Y'] or [])} details={len(ids)} cache={len(cache)}", flush=True)
     # snapshot log for future true-slope measurement
     snap = profiles.snapshots_file(); new = not os.path.exists(snap)
@@ -84,4 +101,8 @@ def main():
         if new: w.writerow(["date", "video_id", "views", "likes", "comments", "followers", "upload_date"])
         for v in cache.values():
             if v and (TODAY, v["id"]) not in done: w.writerow([TODAY, v["id"], v["view_count"], v["like_count"], v["comment_count"], v["channel_follower_count"], v["upload_date"]])
+    if BLOCKED.is_set():
+        raise SystemExit(f"STOPPED: YouTube asked {len(blocked_ids)} times to sign in ('not a bot' check) after {len(out)}/{len(qs)} queries. "
+                         "This network is being refused video pages; the snapshot is incomplete, so the later steps were not run. "
+                         "What was fetched is saved; rerun later or from a home connection and it continues where it stopped.")
 if __name__ == "__main__": main()

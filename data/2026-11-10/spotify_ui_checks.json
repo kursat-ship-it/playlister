@@ -1,0 +1,3973 @@
+{
+ "observed_on": "2026-11-10",
+ "source_checklist": "pilot/data/2026-11-04/spotify_checklist.md",
+ "procedure": "open.spotify.com/search açıldı, sorgu arama kutusuna yazıldı ve Enter basıldı, sonuçlar beklendi, Playlists sekmesine tıklandı, yalnız bu sekmede görünen kartlar (ilk ekran, yaklaşık 30) kaydedildi. Her sorgunun ilk 5 kartının playlist sayfası açılıp sahip, save sayısı, parça sayısı ve ilk parçalar okundu.",
+ "session": {
+  "state": "oturumsuz (logged out)",
+  "browser": "headless Chromium, tarayıcı dili en-US",
+  "ui_language": "en",
+  "market": "bilinmiyor: bulut sunucusunun IP bölgesi, kullanıcının hesabı/ülkesi değil"
+ },
+ "limits": [
+  "Görünür kartlar yalnız bu sorgu, bu oturum ve bu an için geçerlidir; katalog yokluğu veya rekabet yokluğu kanıtı değildir.",
+  "Save sayısı playlistin takipçisidir; sorgunun arama hacmi değildir. Spotify arama hacmi ölçülmedi.",
+  "İlk 5 dışındaki kartların sayfası açılmadı; sınıfları unknown.",
+  "Mix kartlarının (Spotify) save sayısı sayfada görünmüyor."
+ ],
+ "packages": {
+  "dub trip hop (tek kanallı aday)": [
+   "trip hop mix",
+   "dub trip hop",
+   "dub trip hop mix",
+   "Night Ride Heavy Bass Dub Trip Hop Regga"
+  ],
+  "dark trip hop (#2)": [
+   "trip hop mix",
+   "dark trip hop",
+   "late night trip hop dark jazz",
+   "Byose Trip gorillaz demon days era vibe",
+   "Gorillaz Demon Days Era Vibe – Dark Trip-Hop AI | Psycho Mix - Gorillaz Inspired"
+  ],
+  "trip hop reggae (tek kanallı aday)": [
+   "trip hop mix",
+   "trip hop reggae",
+   "chill trip hop reggae",
+   "420 Chill Music | Deep Underground Dub • Trip-Hop Reggae • Psychedelic Gaming Sessions"
+  ]
+ },
+ "query_coverage": {
+  "dub trip hop": "complete",
+  "dark trip hop": "complete",
+  "trip hop reggae": "complete"
+ },
+ "queries": [
+  {
+   "query": "trip hop mix",
+   "attempt": 1,
+   "observed_at": "2026-11-10T09:27:58.257Z",
+   "steps": {
+    "query_typed": true,
+    "results_loaded": true,
+    "playlists_tab_clicked": true
+   },
+   "url_after_click": "https://open.spotify.com/search/trip%20hop%20mix/playlists",
+   "query_status": "completed",
+   "visible_results": [
+    {
+     "position": 1,
+     "url": "https://open.spotify.com/playlist/5OBuyFGKkG8Yl8JEOdfMxq",
+     "name": "The Best of Trip Hop",
+     "owner": "kymberleykennedy",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:12.627Z",
+     "saves": 59085,
+     "songs": 180,
+     "first_tracks": [
+      "Teardrop — Massive Attack, Elizabeth Fraser",
+      "Roads — Portishead",
+      "6 Underground — Sneaker Pimps",
+      "Hell Is Round The Corner — Tricky, Martina Topley-Bird",
+      "The Sea — Morcheeba"
+     ],
+     "description": "The best trip hop music. Celebrating the downtempo Bristol sound of the 90s with Portishead, Massive Attack, Morcheeba, Tricky, DJ Shadow, Sneaker Pimps and more. Sound-tracking solitary wanderers in a haze of smoke and film noir vibes. Curated by KENNEDY",
+     "class": "genre_adjacent",
+     "class_note": "Geniş trip hop klasikleri"
+    },
+    {
+     "position": 2,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIcZYNGsUzyIX",
+     "name": "90s Trip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:20.127Z",
+     "saves": null,
+     "songs": 50,
+     "first_tracks": [
+      "Angel — Massive Attack, Horace Andy",
+      "6 Underground — Sneaker Pimps",
+      "Glory Box - Live — Portishead",
+      "The Sensual Woman — The Herbaliser",
+      "Sexy Boy — Air"
+     ],
+     "description": "90s Trip Hop music for you. Also try trip hop, downtempo, acid jazz, electronica, lounge",
+     "class": "spotify_created",
+     "class_note": "Spotify Mix"
+    },
+    {
+     "position": 3,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIcydY8Oe1zLx",
+     "name": "Dark Trip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:15.231Z",
+     "saves": null,
+     "songs": 50,
+     "first_tracks": [
+      "Angel — Massive Attack, Horace Andy",
+      "Roads — Portishead",
+      "Half Life — Sneaker Pimps",
+      "Excess — Tricky",
+      "Bloodstain — UNKLE, Alice Temple"
+     ],
+     "description": "Dark Trip Hop music for you. Also try trip hop, downtempo, electronica, acid jazz, lounge",
+     "class": "spotify_created",
+     "class_note": "Spotify Mix; Massive Attack, Portishead, Tricky"
+    },
+    {
+     "position": 4,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1DWVXbA4kjkg6G",
+     "name": "Trip Hop",
+     "owner": "Spotify",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:33.676Z",
+     "saves": 653893,
+     "songs": 75,
+     "first_tracks": [
+      "Unfinished Sympathy - 2012 Mix/Master — Massive Attack, Shara Nelson",
+      "Sour Times — Portishead",
+      "Aftermath — Tricky, Martina Topley-Bird",
+      "What Does Your Soul Look Like , Pt. 4 — DJ Shadow",
+      "Les Nuits — Nightmares On Wax"
+     ],
+     "description": "Atmospheric textures & downtempo beats. Cover: Beth Gibbons of Portishead",
+     "class": "spotify_created",
+     "class_note": "Spotify editoryal"
+    },
+    {
+     "position": 5,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EId08MqF9uRfD",
+     "name": "Chill Trip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:41.395Z",
+     "saves": null,
+     "songs": 50,
+     "first_tracks": [
+      "Teardrop — Massive Attack, Elizabeth Fraser",
+      "You Wish — Nightmares On Wax",
+      "Glory Box — Portishead",
+      "Cherry Blossom Girl — Air",
+      "6 Underground — Sneaker Pimps"
+     ],
+     "description": "Chill Trip Hop music for you. Also try trip hop, downtempo, lounge, electronica, acid jazz",
+     "class": "spotify_created",
+     "class_note": "Spotify Mix"
+    },
+    {
+     "position": 6,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIdeKoPVVe8zq",
+     "name": "Trip Pop Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 7,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIhOPf8ksF9Pa",
+     "name": "Psychedelic Trip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 8,
+     "url": "https://open.spotify.com/playlist/5lo6xaCORhF3VeCjvc0hhy",
+     "name": "trip hop lounge",
+     "owner": "anyreason",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 9,
+     "url": "https://open.spotify.com/playlist/6egQkFohvbsnSYn1dYqkAq",
+     "name": "downtempo / triphop",
+     "owner": "cibomatto1999",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 10,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIfnUnYz1EQAs",
+     "name": "Underground Hip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 11,
+     "url": "https://open.spotify.com/playlist/0XdESyBZ4zUxyD8Tp8CSxN",
+     "name": "modern triphop",
+     "owner": "jacquelynr",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 12,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIgrFPyKnaFfE",
+     "name": "Lo-Fi Trip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 13,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIekav49ZM1aO",
+     "name": "Chill Lounge Trip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 14,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIdvLNH1GtIs1",
+     "name": "Road Trip Hip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 15,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIeIG8v8jtIEV",
+     "name": "Instrumental Trip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 16,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIerw1AiQfOZF",
+     "name": "Downtempo Trip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 17,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIhlfdlyixXm6",
+     "name": "2000s Trip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 18,
+     "url": "https://open.spotify.com/playlist/7p2UmC8v1U19ffrCqdHQ8q",
+     "name": "Hype Christian Hip-Hop Gym Workout Mix 2026 💪",
+     "owner": "Christian McKinney",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 19,
+     "url": "https://open.spotify.com/playlist/1s0xl5QEycOGLXi4ftteHM",
+     "name": "Dark Jazz & Noir Trip-Hop // Atmospheric Music for Lonely Night Drives",
+     "owner": "Mik",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 20,
+     "url": "https://open.spotify.com/playlist/7JTj0tF5es1HbbGzf4dp2e",
+     "name": "Noir Jazz & Cinematic Trip-Hop // Music for Midnight Driving",
+     "owner": "Luis Roma",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 21,
+     "url": "https://open.spotify.com/playlist/2OREnfoTb7NhOsJujV1cnQ",
+     "name": "The Ultimate Trip Hop Collection",
+     "owner": "Aran Sheehy",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 22,
+     "url": "https://open.spotify.com/playlist/3oCmhqYDhfyi2uZ9aZn3t2",
+     "name": "Happy Tripping 🌈 | Trippy Mix | Psychedelic Mix | Good Vibes | LSD Peaceful Trip | Happy Psychadelia",
+     "owner": "Gordon",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 23,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIetaOvb0yaXt",
+     "name": "Downtempo Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 24,
+     "url": "https://open.spotify.com/playlist/7G5552u4lNldCrprVHzkMm",
+     "name": "Ambient, chill & downtempo trip",
+     "owner": "H-MUSIC FR",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 25,
+     "url": "https://open.spotify.com/playlist/4D5tSXr0UQLt12NPlaYh70",
+     "name": "'90s Trip Hop",
+     "owner": "New Bands for Old Heads",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 26,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIVOPlIgDi9uv",
+     "name": "Snow Strippers Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 27,
+     "url": "https://open.spotify.com/playlist/31dXLha6pw2ZQrO6CKGjrf",
+     "name": "Trip Hop Mixx",
+     "owner": "Dino Schweiger",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 28,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIgE7PLhrLk9D",
+     "name": "Alternative Hip Hop Rap Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 29,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIgDkXDmMS1rQ",
+     "name": "Underground Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 30,
+     "url": "https://open.spotify.com/playlist/26IFz7WfDTvvBzrUGaJqJJ",
+     "name": "Retro Throwback Party — 80s/90s Rap & Dance",
+     "owner": "Cynthia Taylor",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    }
+   ]
+  },
+  {
+   "query": "dub trip hop",
+   "attempt": 1,
+   "observed_at": "2026-11-10T09:28:16.274Z",
+   "steps": {
+    "query_typed": true,
+    "results_loaded": true,
+    "playlists_tab_clicked": true
+   },
+   "url_after_click": "https://open.spotify.com/search/dub%20trip%20hop/playlists",
+   "query_status": "completed",
+   "visible_results": [
+    {
+     "position": 1,
+     "url": "https://open.spotify.com/playlist/7ezPV1yc8oyULfB5epnvoF",
+     "name": "Trip Hop Dub Lounge",
+     "owner": "antediluvian",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:49.085Z",
+     "saves": 3216,
+     "songs": 116,
+     "first_tracks": [
+      "Treasures — Thievery Corporation",
+      "Del Ray — Sola Rosa",
+      "Move On — Dub Princess & Isaac Chambers",
+      "Dub Steppa Feat. Subatomic Sound System — Thomas Blondet",
+      "Open Book — Dub Garden"
+     ],
+     "description": "At the nexus of Trip Hop and Dub. Thievery Corporation, Dub Garden, Noisehaper and many others, serving up mesmerizing beats, soulful vocals, timbales, space noises, lots of reverb and the occasional sitar.",
+     "class": "theme_competitor",
+     "class_note": "Açıklama: trip hop ile dub kesişimi; Thievery Corporation, Sola Rosa"
+    },
+    {
+     "position": 2,
+     "url": "https://open.spotify.com/playlist/2FzfoB3iqPh5jcPoXDnawk",
+     "name": "Dub and trip hop",
+     "owner": "Remster pellerin",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:55.805Z",
+     "saves": 4,
+     "songs": 132,
+     "first_tracks": [
+      "Bushmaster — Noiseshaper",
+      "Dunk — Noiseshaper",
+      "Underwater Love — Jerome Isma-Ae",
+      "Natural High — Tosca",
+      "Sunstarson — Noiseshaper"
+     ],
+     "description": "Playlist converted by Soundiiz from another music platform! Checkout Soundiiz.com",
+     "class": "theme_competitor",
+     "class_note": "Aynı tema, zayıf (Soundiiz aktarımı)"
+    },
+    {
+     "position": 3,
+     "url": "https://open.spotify.com/playlist/0g3pGMmX6UXQGfbvoA6VhG",
+     "name": "Best of Trip Hop",
+     "owner": "H1 Massive",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:32:03.747Z",
+     "saves": 7761,
+     "songs": 87,
+     "first_tracks": [
+      "SuperBloom — Life On Other Planets, Fiona Silver",
+      "Simularcum — NoBeats",
+      "Dy-Na-Mi-Tee — Ms. Dynamite",
+      "babylon dayz - Vocal — SSLy Scout",
+      "Black Milk — Massive Attack, Elizabeth Fraser"
+     ],
+     "description": "The best vocal focused trip hop, Dub, & Downtempo songs. The sensual and darker side of trip hop for your intimate moments. (Massive Attack, Tricky, Morcheeba, Portishead) sbmt.to/h1-massive Updated Weekly.",
+     "class": "genre_adjacent",
+     "class_note": "Vokal ağırlıklı trip hop/dub/downtempo"
+    },
+    {
+     "position": 4,
+     "url": "https://open.spotify.com/playlist/7IVbW9u7QVIPieB3acmM3w",
+     "name": "St Germain Des Pres Cafe/Chill /Dubtronica/ Downtempo/ Acid Jazz/Dub/Trip Hop/Chill",
+     "owner": "Jennifer Webb",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:32:11.565Z",
+     "saves": 184,
+     "songs": 1045,
+     "first_tracks": [
+      "One day — Two Banks Of Four",
+      "High Noon — Peter Kruder, Richard Dorfmeister",
+      "Deep Ocean — Patchworks Presents Mr. Day",
+      "Saint-Germain Deep House Mix — Bruce Leers",
+      "Feeling Good — The Mighty Bop"
+     ],
+     "description": null,
+     "class": "genre_adjacent",
+     "class_note": "Çok geniş chill/lounge karışımı"
+    },
+    {
+     "position": 5,
+     "url": "https://open.spotify.com/playlist/5OBuyFGKkG8Yl8JEOdfMxq",
+     "name": "The Best of Trip Hop",
+     "owner": "kymberleykennedy",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:12.627Z",
+     "saves": 59085,
+     "songs": 180,
+     "first_tracks": [
+      "Teardrop — Massive Attack, Elizabeth Fraser",
+      "Roads — Portishead",
+      "6 Underground — Sneaker Pimps",
+      "Hell Is Round The Corner — Tricky, Martina Topley-Bird",
+      "The Sea — Morcheeba"
+     ],
+     "description": "The best trip hop music. Celebrating the downtempo Bristol sound of the 90s with Portishead, Massive Attack, Morcheeba, Tricky, DJ Shadow, Sneaker Pimps and more. Sound-tracking solitary wanderers in a haze of smoke and film noir vibes. Curated by KENNEDY",
+     "class": "genre_adjacent",
+     "class_note": "Geniş trip hop klasikleri"
+    },
+    {
+     "position": 6,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1DWVXbA4kjkg6G",
+     "name": "Trip Hop",
+     "owner": "Spotify",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:33.676Z",
+     "saves": 653893,
+     "songs": 75,
+     "first_tracks": [
+      "Unfinished Sympathy - 2012 Mix/Master — Massive Attack, Shara Nelson",
+      "Sour Times — Portishead",
+      "Aftermath — Tricky, Martina Topley-Bird",
+      "What Does Your Soul Look Like , Pt. 4 — DJ Shadow",
+      "Les Nuits — Nightmares On Wax"
+     ],
+     "description": "Atmospheric textures & downtempo beats. Cover: Beth Gibbons of Portishead",
+     "class": "spotify_created",
+     "class_note": "Spotify editoryal"
+    },
+    {
+     "position": 7,
+     "url": "https://open.spotify.com/playlist/3CmF38ZPAW670fLGaE1rMR",
+     "name": "[ TRIP HOP ]",
+     "owner": "JM Jourdan",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 8,
+     "url": "https://open.spotify.com/playlist/5lo6xaCORhF3VeCjvc0hhy",
+     "name": "trip hop lounge",
+     "owner": "anyreason",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 9,
+     "url": "https://open.spotify.com/playlist/2OREnfoTb7NhOsJujV1cnQ",
+     "name": "The Ultimate Trip Hop Collection",
+     "owner": "Aran Sheehy",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 10,
+     "url": "https://open.spotify.com/playlist/6XVW8jWWo4bbUFdwgT00WF",
+     "name": "Groove Salad // Trip Hop / Psybient / Lounge / Soma / Downtempo / Ambient / World Beat",
+     "owner": "Billy Kilbey",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 11,
+     "url": "https://open.spotify.com/playlist/4D5tSXr0UQLt12NPlaYh70",
+     "name": "'90s Trip Hop",
+     "owner": "New Bands for Old Heads",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 12,
+     "url": "https://open.spotify.com/playlist/3SxepVV2uxa9A13MwY7mUv",
+     "name": "Take A Trip Hop Dub-ble Trouble Turn the Tables B-Side Breaks Mix",
+     "owner": "Paul Bugarin",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 13,
+     "url": "https://open.spotify.com/playlist/6egQkFohvbsnSYn1dYqkAq",
+     "name": "downtempo / triphop",
+     "owner": "cibomatto1999",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 14,
+     "url": "https://open.spotify.com/playlist/36UDdI3bm67SPgbKmdEsOO",
+     "name": "Trip Hop / Abstract Hip Hop / Electro alternative",
+     "owner": "Bastien Angelé",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 15,
+     "url": "https://open.spotify.com/playlist/6KXoKv9vKdJVE9QRXsiD2K",
+     "name": "90s-2000s Trip-Hop, Downtempo, Electronica and beyond",
+     "owner": "jourdannh",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 16,
+     "url": "https://open.spotify.com/playlist/1p2ZaqSj4mWQqh0YFZfhek",
+     "name": "Hot girl dubstep",
+     "owner": "Audrey",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 17,
+     "url": "https://open.spotify.com/playlist/7GNYcRVi09pgvFvUH32M9L",
+     "name": "Trippy Dubstep (Chill)",
+     "owner": "Zach Walden",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 18,
+     "url": "https://open.spotify.com/playlist/6WfhU1HslO7MJg13hnaHGj",
+     "name": "Trip Hop Dubmix",
+     "owner": "1 SD Music Group",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 19,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1DX5Q27plkaOQ3",
+     "name": "Dubstep Don",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 20,
+     "url": "https://open.spotify.com/playlist/1VDMFSo3wehYYP5FKl19rw",
+     "name": "Dubstep meets Triphop",
+     "owner": "Krapfen",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 21,
+     "url": "https://open.spotify.com/playlist/70d6PFXjEVsjUNHHBmkvqL",
+     "name": "Dark and Sensual",
+     "owner": "kafsonas",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:31.199Z",
+     "saves": 1375,
+     "songs": 217,
+     "first_tracks": [
+      "Tranen — Buunshin",
+      "Momentum — Azaleh, Dawncall",
+      "Sense — Lowxy",
+      "Nebula — Ecepta",
+      "Interlude — Zyphyr"
+     ],
+     "description": "Dark and Sensual bedroom music... Play randomly. Future Garage Bass Dubstep Industrial Trip Hop Deep Dub Chill Step Goth Slow Beat Instrumental Ambient Downtempo Hip Hop RnB Trap Electronic Romantic Bdsm Kinky Dungeon Fuck Bedroom Babymaking Love Sex Stoner High Hot Strip Pole Slutty music",
+     "class": "genre_adjacent",
+     "class_note": "Karışık karanlık elektronik"
+    },
+    {
+     "position": 22,
+     "url": "https://open.spotify.com/playlist/2CrA9d2V9KtppGMNmkwt2h",
+     "name": "tripping & hopping",
+     "owner": "Julie Saint James",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 23,
+     "url": "https://open.spotify.com/playlist/2VVpXn2dn0YInLLg4ZhHiQ",
+     "name": "Night Drive Reggae",
+     "owner": "Midnight Selections",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:46.259Z",
+     "saves": 8484,
+     "songs": 106,
+     "first_tracks": [
+      "Breath of Freedom — JahBeard",
+      "Work - Radio Edit — 1neKyne",
+      "Here - Reggae Remix — Artikal Sound System, Boostive, Divina, Seji Komo",
+      "Zoe A Di One — Zoe Ravaz",
+      "Fly Jam — Llovió Colibrí"
+     ],
+     "description": "🌙 Deep reggae, dub,downtempo,trip-hop and roots sounds for night driving and chill moments. Late-night mood, dark vibes, smooth cruising.Updated weekly.",
+     "class": "theme_competitor",
+     "class_note": "Açıklama: reggae, dub, downtempo, trip-hop gece sürüşü; haftalık güncelleniyor"
+    },
+    {
+     "position": 24,
+     "url": "https://open.spotify.com/playlist/0EzXPdNQloBOKwVV25LNt5",
+     "name": "Best Of Ninja Tune",
+     "owner": "Pit Nvz",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 25,
+     "url": "https://open.spotify.com/playlist/63nq7GKLQUDKtiC7hcM8tO",
+     "name": "Neo Exotica",
+     "owner": "The Lucky Tiki",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 26,
+     "url": "https://open.spotify.com/playlist/0MbwKjkuau1uSJv9DUnNPP",
+     "name": "Calm Flow State for Work or Study - Trance, Psybient, Lo-fi, Instrumental",
+     "owner": "Justin Larsen",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 27,
+     "url": "https://open.spotify.com/playlist/7yu7pZzJ8SZrB9NBU7tAvt",
+     "name": "⛩️ Tokyo Lounge",
+     "owner": "Husnul Bahri",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 28,
+     "url": "https://open.spotify.com/playlist/28lQ5f5yG7bsixjCRkDiPV",
+     "name": "downtempo",
+     "owner": "1820p",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 29,
+     "url": "https://open.spotify.com/playlist/7FuISXp2Qtjexqmx36pXTy",
+     "name": "Bumps, Beats n Growls",
+     "owner": "John E 5",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 30,
+     "url": "https://open.spotify.com/playlist/0OdRKT1z4VhGI4xIng6we3",
+     "name": "Close Frens Mix",
+     "owner": "gtspotifyy",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    }
+   ]
+  },
+  {
+   "query": "dub trip hop mix",
+   "attempt": 1,
+   "observed_at": "2026-11-10T09:28:32.188Z",
+   "steps": {
+    "query_typed": true,
+    "results_loaded": true,
+    "playlists_tab_clicked": true
+   },
+   "url_after_click": "https://open.spotify.com/search/dub%20trip%20hop%20mix/playlists",
+   "query_status": "completed",
+   "visible_results": [
+    {
+     "position": 1,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIcZYNGsUzyIX",
+     "name": "90s Trip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:20.127Z",
+     "saves": null,
+     "songs": 50,
+     "first_tracks": [
+      "Angel — Massive Attack, Horace Andy",
+      "6 Underground — Sneaker Pimps",
+      "Glory Box - Live — Portishead",
+      "The Sensual Woman — The Herbaliser",
+      "Sexy Boy — Air"
+     ],
+     "description": "90s Trip Hop music for you. Also try trip hop, downtempo, acid jazz, electronica, lounge",
+     "class": "spotify_created",
+     "class_note": "Spotify Mix"
+    },
+    {
+     "position": 2,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIdcuJtYB2hLQ",
+     "name": "Dubstep Hip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:32:20.036Z",
+     "saves": null,
+     "songs": 50,
+     "first_tracks": [
+      "Purple Lamborghini (with Rick Ross) — E",
+      "Donnie Brasco — Know Good",
+      "ROOSTER — E",
+      "Better Than You — E",
+      "Fracture — E"
+     ],
+     "description": "Dubstep Hip Hop music for you. Also try dubstep, edm, electronic, bass music, trap",
+     "class": "spotify_created",
+     "class_note": "Spotify Mix; dubstep, konu dışı"
+    },
+    {
+     "position": 3,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIcydY8Oe1zLx",
+     "name": "Dark Trip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:15.231Z",
+     "saves": null,
+     "songs": 50,
+     "first_tracks": [
+      "Angel — Massive Attack, Horace Andy",
+      "Roads — Portishead",
+      "Half Life — Sneaker Pimps",
+      "Excess — Tricky",
+      "Bloodstain — UNKLE, Alice Temple"
+     ],
+     "description": "Dark Trip Hop music for you. Also try trip hop, downtempo, electronica, acid jazz, lounge",
+     "class": "spotify_created",
+     "class_note": "Spotify Mix; Massive Attack, Portishead, Tricky"
+    },
+    {
+     "position": 4,
+     "url": "https://open.spotify.com/playlist/5ndcGpyaxiiZVic1HWkcR1",
+     "name": "later night dub [trip-hop mix]",
+     "owner": "starling",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:32:28.098Z",
+     "saves": 1,
+     "songs": 29,
+     "first_tracks": [
+      "Come Near Me — Massive Attack, Ghostpoet",
+      "Roads — Portishead",
+      "2 Wicky — Hooverphonic",
+      "Man Next Door — Massive Attack, Horace Andy",
+      "Diving — Sneaker Pimps"
+     ],
+     "description": "the smoother side of the late night dub",
+     "class": "theme_competitor",
+     "class_note": "Aynı tema, zayıf; Massive Attack, Portishead"
+    },
+    {
+     "position": 5,
+     "url": "https://open.spotify.com/playlist/1iHa65M39Xg8LEwf3wCrtn",
+     "name": "Mo'Wax trip hop mixtape",
+     "owner": "Arthurion",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:32:34.609Z",
+     "saves": 48,
+     "songs": 13,
+     "first_tracks": [
+      "Lost & Found - Medley — DJ Shadow",
+      "357 Magnum Force — La Funk Mob, Boombass",
+      "In/Flux — DJ Shadow",
+      "Kemuri — DJ KRUSH",
+      "Karmacoma - UNKLE Situation — Massive Attack, UNKLE"
+     ],
+     "description": "missing songs: 2000-RPM,What's that sound (dub cut)-Sam Fever and the R.O.T.L.A,Freedom now-Patterson,Cantona Style-The Prunes,Intermission pt.2-The Prunes,Sorti des Ombres-RPM ft Ménélik,Do you Understand-Sam Fever and the R.O.T.L.A,Flow-RPM,Sketch-Attica Blues,Slipper suite-Palm skin prod.",
+     "class": "genre_adjacent",
+     "class_note": "Mo'Wax etiketi derlemesi"
+    },
+    {
+     "position": 6,
+     "url": "https://open.spotify.com/playlist/3SxepVV2uxa9A13MwY7mUv",
+     "name": "Take A Trip Hop Dub-ble Trouble Turn the Tables B-Side Breaks Mix",
+     "owner": "Paul Bugarin",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 7,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIfnUnYz1EQAs",
+     "name": "Underground Hip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 8,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIeh9ieKsgN2r",
+     "name": "Dubstep Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 9,
+     "url": "https://open.spotify.com/playlist/3zurzSfoLIkIGfAZFEkWuy",
+     "name": "Trip Hop • Triphop • Dub | Cinematic Underground Mix",
+     "owner": "Chez Martin",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 10,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIfUNscc5aDF1",
+     "name": "Dubstep Trap Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 11,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIdKb2XH8BabF",
+     "name": "EDM Hip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 12,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIgaefi2i0bSL",
+     "name": "Dubstep Rap Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 13,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIcsZ2jQYPafc",
+     "name": "Detroit Hip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 14,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIg0Wl2AwVkXv",
+     "name": "EDM Trap Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 15,
+     "url": "https://open.spotify.com/playlist/6WfhU1HslO7MJg13hnaHGj",
+     "name": "Trip Hop Dubmix",
+     "owner": "1 SD Music Group",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 16,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIgE7PLhrLk9D",
+     "name": "Alternative Hip Hop Rap Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 17,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIVOPlIgDi9uv",
+     "name": "Snow Strippers Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 18,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIcZoq5SCKfHI",
+     "name": "Dubstep EDM Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 19,
+     "url": "https://open.spotify.com/playlist/6egQkFohvbsnSYn1dYqkAq",
+     "name": "downtempo / triphop",
+     "owner": "cibomatto1999",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 20,
+     "url": "https://open.spotify.com/playlist/6w01lvKTxkcRWzqptNyQX8",
+     "name": "Trip Hop • Triphop • Dub | Cinematic Underground Mix",
+     "owner": "Rufussino",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 21,
+     "url": "https://open.spotify.com/playlist/48uwZYRxSByxTUbf7dXD9l",
+     "name": "Club🎧Faded Mix💜💙🔊 ~REMIX YOUR🫨MIND~",
+     "owner": "Tallyn Love😍🎧",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 22,
+     "url": "https://open.spotify.com/playlist/5lb0S4rXz5TefUk3WRsDEt",
+     "name": "Electronic Dance / Trip Hop Mix / Downtempo / Dubstep",
+     "owner": "Cris Paguro",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 23,
+     "url": "https://open.spotify.com/playlist/2ApD5fkYNalHgjCFO7CNL1",
+     "name": "Shibuya Kei and J Hip Hop 90s -00s",
+     "owner": "Matías Hernández Cárdenas",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 24,
+     "url": "https://open.spotify.com/playlist/0KN2Fz1lDNEhyqRlnWoxNR",
+     "name": "Deep Dub Lounge | Downtempo Nu-Jazz Trip-Hop Chillout Beats Deep Bass Background",
+     "owner": "Daily New Music",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 25,
+     "url": "https://open.spotify.com/playlist/0OdRKT1z4VhGI4xIng6we3",
+     "name": "Close Frens Mix",
+     "owner": "gtspotifyy",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 26,
+     "url": "https://open.spotify.com/playlist/7FuISXp2Qtjexqmx36pXTy",
+     "name": "Bumps, Beats n Growls",
+     "owner": "John E 5",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 27,
+     "url": "https://open.spotify.com/playlist/4Bp4jvKuuw6RatXlfA6MBF",
+     "name": "Chill out lounge - alternative arts mix",
+     "owner": "ieuan ॐ",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 28,
+     "url": "https://open.spotify.com/playlist/6GuPDcr6wE2IbctOmdSEij",
+     "name": "Experimental Wonders",
+     "owner": "Deion Lamar",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 29,
+     "url": "https://open.spotify.com/playlist/1ZeIs6LefOF3JjIRerrUV1",
+     "name": "Record City",
+     "owner": "ajahni",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    }
+   ]
+  },
+  {
+   "query": "Night Ride Heavy Bass Dub Trip Hop Regga",
+   "attempt": 1,
+   "observed_at": "2026-11-10T09:28:47.834Z",
+   "steps": {
+    "query_typed": true,
+    "results_loaded": true,
+    "playlists_tab_clicked": true
+   },
+   "url_after_click": "https://open.spotify.com/search/Night%20Ride%20Heavy%20Bass%20Dub%20Trip%20Hop%20Regga/playlists",
+   "query_status": "completed",
+   "visible_results": [
+    {
+     "position": 1,
+     "url": "https://open.spotify.com/playlist/26a25cTCMik40skVhiU5a5",
+     "name": "Dark Dubstep Bass Drops Heavy EDM Night Drive",
+     "owner": "Sock Pile Studios",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:32:41.612Z",
+     "saves": 234,
+     "songs": 303,
+     "first_tracks": [
+      "Light In The Dark - Cyclops Remix — Seven Lions, Wooli, Trivecta, JIM, Cyclops",
+      "Another Castle — uncszn",
+      "Got Away (feat. Royal & the Serpent) — Subtronics, ILLENIUM, Royal & the Serpent",
+      "Harder, Better, Faster, Stronger - Electro Swing Version — NESynth",
+      "Brass Knuckles & Bowties — uncszn"
+     ],
+     "description": "Deep dubstep selection with heavy drops, gritty textures, and late night energy. Ideal for driving, gaming, or getting lost in bass-driven sound design.",
+     "class": "word_match_only",
+     "class_note": "Dubstep"
+    },
+    {
+     "position": 2,
+     "url": "https://open.spotify.com/playlist/79OBFfg4zP3KIA5ccVRpam",
+     "name": "RIDDIM DUBSTEP BANGERS 🔥 Heavy Bass Drops",
+     "owner": "nick.",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:32:49.823Z",
+     "saves": 26724,
+     "songs": 168,
+     "first_tracks": [
+      "Badboi — Ecraze, Zetta",
+      "Moshpit — E",
+      "fuze — Skrillex, ISOxo",
+      "The Rave — SAZID",
+      "SEE YOU DROP — Ray Volpe"
+     ],
+     "description": "New Riddim Dubstep 2026 - Tearout - Brostep - Agressive EDM - Hard Trap - Heavy Bass Drops - Virtual Riot - Skrillex New Album - Excision - Dubstep Bangers - New Dubstep Banger - New Riddim Banger - metal edm mix",
+     "class": "word_match_only",
+     "class_note": "Riddim dubstep"
+    },
+    {
+     "position": 3,
+     "url": "https://open.spotify.com/playlist/1k6wyPRnkhmIrRrIK2yUZu",
+     "name": "Heavy Bass Rave/EDM Music",
+     "owner": "Katie Cassell",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:32:56.619Z",
+     "saves": 2252,
+     "songs": 247,
+     "first_tracks": [
+      "Lock In — Subtronics, Wooli",
+      "SEE YOU DROP — Ray Volpe",
+      "Internet Friends — E",
+      "Final Breath — Subtronics, A Little Sound",
+      "Into Pieces (feat. Grabbitz) — Subtronics, Grabbitz"
+     ],
+     "description": null,
+     "class": "word_match_only",
+     "class_note": "EDM"
+    },
+    {
+     "position": 4,
+     "url": "https://open.spotify.com/playlist/0ZDchp9dNsBmfZqcoqDa9P",
+     "name": "Dubstep Night Drive Bass",
+     "owner": "Sock Pile Studios",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:33:04.754Z",
+     "saves": 87,
+     "songs": 87,
+     "first_tracks": [
+      "Hell on Earth — Rezz, YULTRON",
+      "Another Castle — uncszn",
+      "REMEMBER ME — Zingara, ALLEYCVT",
+      "Last Exit — Memory Machine, Void Kid, Full Circle Avenue",
+      "Brass Knuckles & Bowties — uncszn"
+     ],
+     "description": "Dark dubstep and midtempo bass designed for night driving and city lights. Controlled drops and steady rhythm.",
+     "class": "word_match_only",
+     "class_note": "Dubstep"
+    },
+    {
+     "position": 5,
+     "url": "https://open.spotify.com/playlist/1PcUO33atUhbplPyh6wJtw",
+     "name": "RIDDIM RATS🐀🖤",
+     "owner": "kaylaa_maylaa",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:33:12.354Z",
+     "saves": 7473,
+     "songs": 33,
+     "first_tracks": [
+      "Pop, Lock & Drop It — Izzy Vadim, Huey",
+      "Mass Destruction — AlienPark, Usaybflow",
+      "Itchy Scratchy — Subtronics",
+      "ZOOM — Big Florida, Benda",
+      "Play It Twice — INFEKT"
+     ],
+     "description": null,
+     "class": "word_match_only",
+     "class_note": "Riddim"
+    },
+    {
+     "position": 6,
+     "url": "https://open.spotify.com/playlist/5ZjZaCRNoshq6H3HlFpfEU",
+     "name": "HEAVY BASS HOUSE",
+     "owner": "Peter Bruno",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 7,
+     "url": "https://open.spotify.com/playlist/5O2ZJs20VUL0hI6MQ7XVrL",
+     "name": "Heavy Bass LoFi",
+     "owner": "Night Crew",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 8,
+     "url": "https://open.spotify.com/playlist/0s8tfHVdQa8duFMev3ZlgD",
+     "name": "Dub Reggae",
+     "owner": "constantinex",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 9,
+     "url": "https://open.spotify.com/playlist/7ysCgGt3dZvJ65j3tT83yQ",
+     "name": "Deep Chill - Heavy Bass",
+     "owner": "Pagsy",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 10,
+     "url": "https://open.spotify.com/playlist/1bGqie6UHT3iIocWVHR9Sj",
+     "name": "reggae roots & dub",
+     "owner": "Emillyy",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 11,
+     "url": "https://open.spotify.com/playlist/1lEoeFYRaEqRc6JSHklWZh",
+     "name": "Dubstrumentals! Instrumental Bass Heavy Dub",
+     "owner": "Subatomic Sound System",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 12,
+     "url": "https://open.spotify.com/playlist/4lW15ZLj1TZa0HbfKS8zYq",
+     "name": "Heavy Bass Reggae",
+     "owner": "Maria",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 13,
+     "url": "https://open.spotify.com/playlist/6xo6Pr528QIucumzKcMXOu",
+     "name": "DUBSTEP & HEAVY BASS |Weekly Updated|",
+     "owner": "The FifthGuys",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 14,
+     "url": "https://open.spotify.com/playlist/4KVFToBsOLoGMQNsuv4Mw3",
+     "name": "HEAVY DUB REGGAE 🔊",
+     "owner": "Rasta Teacher",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 15,
+     "url": "https://open.spotify.com/playlist/4vtQxILpv1HNu5hww4M8ze",
+     "name": "Midnight Club 3: DUB Edition + DUB Edition REMIX Soundtrack",
+     "owner": "magickassassin",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 16,
+     "url": "https://open.spotify.com/playlist/3nYrxfOz8pxBXQdddhyU5Z",
+     "name": "Heavy Metalstep 2026 – Metal x Dubstep x Riddim",
+     "owner": "Overdraver Team",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 17,
+     "url": "https://open.spotify.com/playlist/3dbZSgQU3ovIZWp3Jjowgw",
+     "name": "DUB, DUBSTEP & REGGAE",
+     "owner": "OMEGA NEBULA",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 18,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1DX5Q27plkaOQ3",
+     "name": "Dubstep Don",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 19,
+     "url": "https://open.spotify.com/playlist/7dsEcozaeRiJa1UmTWHXlq",
+     "name": "Dubstep Mashups Remixes",
+     "owner": "Andrew John Cook",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 20,
+     "url": "https://open.spotify.com/playlist/4RvEbjbJdnavyTEmlCoALV",
+     "name": "Reggae Dubstep",
+     "owner": "Brad",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 21,
+     "url": "https://open.spotify.com/playlist/2Ib0zYhUem5fZiGAkc73wS",
+     "name": "Dub Reggae Bass Addict",
+     "owner": "greenlioncrew-us",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 22,
+     "url": "https://open.spotify.com/playlist/4iONZutGcS7JOK8inL47e7",
+     "name": "NASTY RIDDIM | NEW DUBSTEP 👽",
+     "owner": "fenn",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 23,
+     "url": "https://open.spotify.com/playlist/7mlCJmsV11waMrkWLJxrAS",
+     "name": "Dubstep Remixes Of Popular Songs",
+     "owner": "Moose024",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 24,
+     "url": "https://open.spotify.com/playlist/787jB0snKR0KUinLRBFjL9",
+     "name": "Midnight Club Dub Edition (Hip-Hop)",
+     "owner": "James.Michael",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 25,
+     "url": "https://open.spotify.com/playlist/1KyerRfWzPDMr1evOIT4Hm",
+     "name": "Gangsta Dubstep Mashups",
+     "owner": "Popz Duby",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 26,
+     "url": "https://open.spotify.com/playlist/38KbybQIykgGa5IS9EfzpG",
+     "name": "Heavy Dub Roots Reggae",
+     "owner": "Samuel Romero",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 27,
+     "url": "https://open.spotify.com/playlist/7o0LSC9hfHC6Ib0dIdfC4Z",
+     "name": "Lofi Reggae Dub Instrumental",
+     "owner": "Joel Loopez",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 28,
+     "url": "https://open.spotify.com/playlist/0Z5yGMiEMIJJj4LlAxw5Jn",
+     "name": "PSYCHEDELIC REGGAE & DUB",
+     "owner": "Silky Tunes",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:36:29.280Z",
+     "saves": 11043,
+     "songs": 130,
+     "first_tracks": [
+      "Dub Of Rights — The Aggrovators",
+      "A Beat For You - Original Mix — Glen Adams",
+      "Rocker's Almighty Dub — The Aggrovators",
+      "Kunta Kinte Dub — The Revolutionaries",
+      "Zion Gate Dub — King Tubby"
+     ],
+     "description": null,
+     "class": "genre_adjacent",
+     "class_note": "Psychedelic reggae/dub"
+    },
+    {
+     "position": 29,
+     "url": "https://open.spotify.com/playlist/4hus5NEtQ8hpsh8nGWXypc",
+     "name": "Dubstep/Rap remixes",
+     "owner": "Tommy Papnick",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 30,
+     "url": "https://open.spotify.com/playlist/3IvzIpzS8OQlqRaxID0r4R",
+     "name": "Deep Roots Reggae - Essentials",
+     "owner": "Pádraig Mac Aodhgáin",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    }
+   ]
+  },
+  {
+   "query": "dark trip hop",
+   "attempt": 1,
+   "observed_at": "2026-11-10T09:29:05.127Z",
+   "steps": {
+    "query_typed": true,
+    "results_loaded": true,
+    "playlists_tab_clicked": true
+   },
+   "url_after_click": "https://open.spotify.com/search/dark/playlists",
+   "query_status": "access_issue",
+   "note": "Arama kutusuna yazılan metin yarıda kesildi (URL sorguyla eşleşmiyor); görülen kartlar başka sorguya ait olduğu için kaydedilmedi. Aynı sorgu ikinci denemede tamamlandı.",
+   "visible_results": []
+  },
+  {
+   "query": "late night trip hop dark jazz",
+   "attempt": 1,
+   "observed_at": "2026-11-10T09:29:19.947Z",
+   "steps": {
+    "query_typed": true,
+    "results_loaded": true,
+    "playlists_tab_clicked": true
+   },
+   "url_after_click": "https://open.spotify.com/search/late%20night%20trip%20hop%20dark%20jazz/playlists",
+   "query_status": "completed",
+   "visible_results": [
+    {
+     "position": 1,
+     "url": "https://open.spotify.com/playlist/3RIEurBSxSoqxRX7nYuVUx",
+     "name": "Dark Jazz & Late Night Trip-Hop // Atmospheric Music After Midnight",
+     "owner": "Nightest",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:33:59.339Z",
+     "saves": 250,
+     "songs": 104,
+     "first_tracks": [
+      "Hollow After Midnight — Melanoire",
+      "Retro Kind Of Mood — Melanoire",
+      "Until My Last Breath — Melanoire",
+      "Old Money Man — Damian W. Blue",
+      "I'm living in velvet and gold — Melanoire"
+     ],
+     "description": null,
+     "class": "theme_competitor",
+     "class_note": "YouTube başlık kalıbının kopyası; parçalar Melanoire, Damian W. Blue"
+    },
+    {
+     "position": 2,
+     "url": "https://open.spotify.com/playlist/1lmvx7hvrWuDZRUGaCzZmX",
+     "name": "Dark Jazz & Late Night Trip-Hop Mix 🌙 Cinematic Noir, Atmospheric Lo-Fi, After Midnight Chillout",
+     "owner": "Haksler",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:34:06.278Z",
+     "saves": 196,
+     "songs": 54,
+     "first_tracks": [
+      "Feeling Good — Nina Simone",
+      "No Gentleman — Luna Noir., House of Red",
+      "Boyfriend — E",
+      "Kiss Me Like A Knife — House of Red",
+      "I Put A Spell On You — Nina Simone"
+     ],
+     "description": null,
+     "class": "theme_competitor",
+     "class_note": "YouTube başlık kalıbı; Nina Simone, Luna Noir."
+    },
+    {
+     "position": 3,
+     "url": "https://open.spotify.com/playlist/2ekDLD5WQlkICNL6uh7eVl",
+     "name": "Dark jazz late night trip-hop",
+     "owner": "skyymom",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:34:12.905Z",
+     "saves": 310,
+     "songs": 5,
+     "first_tracks": [
+      "Say My Name — Luna Noir.",
+      "Under My Skin — House of Red",
+      "In My Dream — ORGAVSM",
+      "Snooze — E",
+      "Love Me When It’s Hard — IngaRose"
+     ],
+     "description": null,
+     "class": "theme_competitor",
+     "class_note": "Yalnız 5 parça"
+    },
+    {
+     "position": 4,
+     "url": "https://open.spotify.com/playlist/1GSn5klBCjlMnXMH38OLdf",
+     "name": "Dark Jazz Late Night Trip Hop",
+     "owner": "drew",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:34:21.131Z",
+     "saves": null,
+     "songs": 30,
+     "first_tracks": [
+      "Strange Seed — Emapea",
+      "Antiphon — Hidden Orchestra",
+      "Kulde — Lund Quartet",
+      "Together — Skalpel",
+      "Deconstructed Funk — The New Law"
+     ],
+     "description": null,
+     "class": "theme_competitor",
+     "class_note": "Takipçi sayısı görünmedi"
+    },
+    {
+     "position": 5,
+     "url": "https://open.spotify.com/playlist/2WNVBUVBy5dcxhlSOFx3WL",
+     "name": "Dark Jazz & Noir Melancholy, Late Night Trip-Hop",
+     "owner": "Jan Ac.",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:34:29.274Z",
+     "saves": 327,
+     "songs": 27,
+     "first_tracks": [
+      "Don't Feed The Weather — PHASESHIFT",
+      "Numb — Portishead",
+      "Prowler — Bohren & Der Club Of Gore",
+      "Numb — Jess Tailor",
+      "Softly Made It Worse — PHASESHIFT"
+     ],
+     "description": "Atmospheric dark jazz, trip-hop and cinematic tunes for dark nights. Featuring Bohren, Portishead, Massive Attack, PHASESHIFT and more.",
+     "class": "theme_competitor",
+     "class_note": "Bohren, Portishead, Massive Attack"
+    },
+    {
+     "position": 6,
+     "url": "https://open.spotify.com/playlist/2kspglZkAudMiPU4L1z4zV",
+     "name": "Dark Jazz Late Night Trip-Hop",
+     "owner": "Kiki",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 7,
+     "url": "https://open.spotify.com/playlist/3eqGdfQW9UJ43cJcQqeNRh",
+     "name": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // Music for Driving Nowhere in the Middle of the Night",
+     "owner": "Mario",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 8,
+     "url": "https://open.spotify.com/playlist/2MQd8qoQnSnU4e4udESAzw",
+     "name": "Dark Jazz Late Night Trip Hop",
+     "owner": "Leonard Wiśniewski",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 9,
+     "url": "https://open.spotify.com/playlist/0AD4hylQfwrqqzhqa72aeu",
+     "name": "Dark Jazz Late Night Trip-Hop",
+     "owner": "The Wolfe",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 10,
+     "url": "https://open.spotify.com/playlist/7kd7rWWCfCa0uU3VCkFjKz",
+     "name": "Dark Jazz Late Night Trip-Hop",
+     "owner": "Arin Smith",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 11,
+     "url": "https://open.spotify.com/playlist/67MV5necZnHJQgdHkXZ9wF",
+     "name": "Atmospheric Music for Lonely Night Drives // Dark Jazz & Noir Trip-Hop",
+     "owner": "Mik",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 12,
+     "url": "https://open.spotify.com/playlist/1ndrpy3IjOPOQ1xx0H5BmX",
+     "name": "24/7 Dark Jazz & Cinematic Trip-Hop Radio ☾ Music for Sleepless City Nights ☾ NEON CONFESSION",
+     "owner": "Gio",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 13,
+     "url": "https://open.spotify.com/playlist/1kiWFqyVXXsXMmL9FKF0wS",
+     "name": "Dark Jazz & Cinematic Trip-Hop // Music for Cigarettes and City Lights // NOIR WHISPERS",
+     "owner": "Nightest",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 14,
+     "url": "https://open.spotify.com/playlist/68KF0PhzdUvYtvSR01i5Bz",
+     "name": "Dark Doom Jazz",
+     "owner": "seanlukepichard",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 15,
+     "url": "https://open.spotify.com/playlist/7yAKOofwZoWSkrRD4ufY1O",
+     "name": "Dark Jazz 💀 Doom Jazz",
+     "owner": "The Sonic Void",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 16,
+     "url": "https://open.spotify.com/playlist/0iav6bezdd98d7KDTGxgUs",
+     "name": "Dark Jazz & Late Night Trip Hop",
+     "owner": "Shivani Saxena",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 17,
+     "url": "https://open.spotify.com/playlist/5SXnuXNoLcBUc11VIOi5r0",
+     "name": "Dark Trip Hop",
+     "owner": "Bohdanchique",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:00.437Z",
+     "saves": 5099,
+     "songs": 72,
+     "first_tracks": [
+      "Black Milk — Massive Attack, Elizabeth Fraser",
+      "Missing Piece — Recoil",
+      "Flame — Crustation, Bronagh Slevin",
+      "Last Girl On Earth — Supreme Beings of Leisure",
+      "Floating World — Bowery Electric"
+     ],
+     "description": "Relax. Take a Seat. Face the Peaceful Dark.",
+     "class": "theme_competitor",
+     "class_note": "Birebir ad; Massive Attack, Recoil, Crustation"
+    },
+    {
+     "position": 18,
+     "url": "https://open.spotify.com/playlist/1O5Xi2PltxqZhprKHxbBrP",
+     "name": "Late Night Trip Hop v2",
+     "owner": "Torresricardo",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 19,
+     "url": "https://open.spotify.com/playlist/1fXWjJUVH0XnuJrmxrbSoL",
+     "name": "Dark Noir jazz & trip hop?",
+     "owner": "Thatguy",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 20,
+     "url": "https://open.spotify.com/playlist/6K7JCwAjEZL9o5JOvISqmz",
+     "name": "Dark Jazz Late Night Trip-Hop",
+     "owner": "Anna",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 21,
+     "url": "https://open.spotify.com/playlist/49g2KGgDyYsDm1xdmIdn5J",
+     "name": "Dark Jazz Late Night Trip-Hop",
+     "owner": ":)",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 22,
+     "url": "https://open.spotify.com/playlist/0KPwu6bXx7faQqkp0RD8Cd",
+     "name": "Dark Jazz Late Night Trip-Hop",
+     "owner": "ClydeMoe2020",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 23,
+     "url": "https://open.spotify.com/playlist/5tYP3nadT118D1xWxpH87i",
+     "name": "Mellow Jazz For Late At Night",
+     "owner": "NgaioMan",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 24,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1DWWR73B3Bnjfh",
+     "name": "Jazz Noir",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 25,
+     "url": "https://open.spotify.com/playlist/3IFoIKzxw28IGTD6GhG8AW",
+     "name": "Quiet Night Jazz",
+     "owner": "Tova",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 26,
+     "url": "https://open.spotify.com/playlist/01jhE54wAyHDIrALPV3GtQ",
+     "name": "Trip Hop Noir Jazz",
+     "owner": "HeidyK",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 27,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1DWVXbA4kjkg6G",
+     "name": "Trip Hop",
+     "owner": "Spotify",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:33.676Z",
+     "saves": 653893,
+     "songs": 75,
+     "first_tracks": [
+      "Unfinished Sympathy - 2012 Mix/Master — Massive Attack, Shara Nelson",
+      "Sour Times — Portishead",
+      "Aftermath — Tricky, Martina Topley-Bird",
+      "What Does Your Soul Look Like , Pt. 4 — DJ Shadow",
+      "Les Nuits — Nightmares On Wax"
+     ],
+     "description": "Atmospheric textures & downtempo beats. Cover: Beth Gibbons of Portishead",
+     "class": "spotify_created",
+     "class_note": "Spotify editoryal"
+    },
+    {
+     "position": 28,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1DXdipfKDeMPTE",
+     "name": "Late Night Beats",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 29,
+     "url": "https://open.spotify.com/playlist/3eykcufKJwdnm6DLu2gfia",
+     "name": "Smoke & Velvet",
+     "owner": "Tarz",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 30,
+     "url": "https://open.spotify.com/playlist/4TPO3OyovJ3kB32skmOoot",
+     "name": "MANHATTAN AFTER DARK",
+     "owner": "HOUSE OF GENTRY STUDIO",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    }
+   ]
+  },
+  {
+   "query": "Byose Trip gorillaz demon days era vibe",
+   "attempt": 1,
+   "observed_at": "2026-11-10T09:29:36.576Z",
+   "steps": {
+    "query_typed": true,
+    "results_loaded": true,
+    "playlists_tab_clicked": true
+   },
+   "url_after_click": "https://open.spotify.com/search/Byose%20Trip%20gorillaz%20demon%20days%20era%20vibe/playlists",
+   "query_status": "completed",
+   "visible_results": [
+    {
+     "position": 1,
+     "url": "https://open.spotify.com/playlist/4rm5RkDXL5HZQD3eEnUiL3",
+     "name": "Gorillaz Demon Days Era Vibe – Dark Trip-Hop AI | Psycho Mix",
+     "owner": "Viral Vibes Music",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:34:37.550Z",
+     "saves": 105,
+     "songs": 68,
+     "first_tracks": [
+      "You Don't Even Deserve A Goodbye — VERANO",
+      "Adrenaline (Dance Hot Edit) — Vanya Laras",
+      "Último Perreo — VERANO",
+      "Get Out Of My Sight — VERANO",
+      "Out of Reach — Arlo Danendra"
+     ],
+     "description": "Psycho Mix",
+     "class": "unknown",
+     "class_note": "Ad video başlığının kopyası ama ilk parçalar afro house/latin (VERANO); aynı video olduğu teyit edilemedi, içerik başlıkla uyuşmuyor"
+    },
+    {
+     "position": 2,
+     "url": "https://open.spotify.com/playlist/68ZOJ7hUZ4RsNIsDIZH5eI",
+     "name": "Gorillaz Demon Days Type Vibes | Dark Trip-Hop Mix | Psychedelic Alternative Hip-Hop",
+     "owner": "Silvy",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:34:46.142Z",
+     "saves": 33,
+     "songs": 40,
+     "first_tracks": [
+      "Dead Channel Parade — Alex Soren",
+      "Paper Crown Broadcast — Alex Soren",
+      "Plastic Tide — Alex Soren",
+      "Celebrity Ghost — Alex Soren",
+      "Toy Soldier Weather — Alex Soren"
+     ],
+     "description": "Dark Trip-Hop Mix",
+     "class": "theme_competitor",
+     "class_note": "Video başlığına çok yakın ad; açıklama anahtar kelime listesi; parçaların tümü tek sanatçı (Alex Soren)"
+    },
+    {
+     "position": 3,
+     "url": "https://open.spotify.com/playlist/5137tjFBaaMh9dcH8i9fHR",
+     "name": "Best of Gorillaz",
+     "owner": "Badwithnames",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:34:53.706Z",
+     "saves": 113280,
+     "songs": 68,
+     "first_tracks": [
+      "Feel Good Inc. — Gorillaz, De La Soul",
+      "El Mañana — Gorillaz",
+      "All Alone — Gorillaz, Martina Topley-Bird, Roots Manuva",
+      "DARE (feat. Shaun Ryder & Roses Gabor) — Gorillaz, Shaun Ryder, Roses Gabor",
+      "Clint Eastwood — E"
+     ],
+     "description": null,
+     "class": "genre_adjacent",
+     "class_note": "Gorillaz en iyiler"
+    },
+    {
+     "position": 4,
+     "url": "https://open.spotify.com/playlist/5Zx7S0HGSyf8V9cTZZgnOD",
+     "name": "gorillaz songs most people like",
+     "owner": "idin227",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:35:01.007Z",
+     "saves": 70542,
+     "songs": 42,
+     "first_tracks": [
+      "Feel Good Inc. — Gorillaz, De La Soul",
+      "Clint Eastwood — E",
+      "Rhinestone Eyes — Gorillaz",
+      "On Melancholy Hill — Gorillaz",
+      "19-2000 — Gorillaz, Miho Hatori, Tina Weymouth"
+     ],
+     "description": null,
+     "class": "genre_adjacent",
+     "class_note": "Gorillaz şarkıları"
+    },
+    {
+     "position": 5,
+     "url": "https://open.spotify.com/playlist/1dJ0oSAru3Jrv3t91nt2xz",
+     "name": "Gorillaz and Similar Vibes",
+     "owner": "Charlie",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:35:09.090Z",
+     "saves": 201,
+     "songs": 183,
+     "first_tracks": [
+      "On Melancholy Hill — Gorillaz",
+      "i — E",
+      "We Are The People — Empire Of The Sun",
+      "El Mañana — Gorillaz",
+      "Them Changes — Thundercat"
+     ],
+     "description": null,
+     "class": "genre_adjacent",
+     "class_note": "Gorillaz ve benzerleri"
+    },
+    {
+     "position": 6,
+     "url": "https://open.spotify.com/playlist/2v26e15n9nEjr3TY0F18D8",
+     "name": "gorillaz chill and calm playlist | a gorillaz playlist",
+     "owner": "NB Pooh",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 7,
+     "url": "https://open.spotify.com/playlist/5NbtNNeAMlh6YATnUSzWpu",
+     "name": "Gorillaz: Total Collection",
+     "owner": "Gorillaz",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 8,
+     "url": "https://open.spotify.com/playlist/0X2bjeiluPbpOY2jhzVUnC",
+     "name": "Gorillaz bangers",
+     "owner": "(≧▽≦)",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 9,
+     "url": "https://open.spotify.com/playlist/3evHK62t4AqMIGJ5YddrbV",
+     "name": "🎸Gorillaz vibes🎸",
+     "owner": "🍮🎀🌸Malainaluvsbakugo🌸🎀🍮",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 10,
+     "url": "https://open.spotify.com/playlist/6AxxsWwVw6MstI0hWefoqX",
+     "name": "Gorillaz Vibes",
+     "owner": "Niick",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 11,
+     "url": "https://open.spotify.com/playlist/2sweNljL5ABxDTxhFD8Ahy",
+     "name": "Gorillaz - All Songs",
+     "owner": "Ella",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 12,
+     "url": "https://open.spotify.com/playlist/79uzjCDZ6xkgLrnTTPoTO5",
+     "name": "Chill Gorillaz",
+     "owner": "007seven007",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 13,
+     "url": "https://open.spotify.com/playlist/3uucIc5uJtN189Wj6pjH5t",
+     "name": "Old Gorillaz",
+     "owner": "Sammy",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 14,
+     "url": "https://open.spotify.com/playlist/6FcDS1Lb1hM4mG39yMGLeE",
+     "name": "Upbeat Gorillaz",
+     "owner": "Everett Dufur",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 15,
+     "url": "https://open.spotify.com/playlist/11lWWrjYwpe2OghrSrdH08",
+     "name": "Every Gorillaz Song Ever",
+     "owner": "Joey",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 16,
+     "url": "https://open.spotify.com/playlist/1nTztByHeO0LPqneWfrEFv",
+     "name": "Chill Gorillaz songs I listen to when sleeping",
+     "owner": "Styl0_",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 17,
+     "url": "https://open.spotify.com/playlist/1eRMSYLVRN1AZ6VOD3CzT5",
+     "name": "Oops! All Gorillaz",
+     "owner": "soupkid",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 18,
+     "url": "https://open.spotify.com/playlist/73zsuSKrlgK62LJ3bUkFcb",
+     "name": "Gorillaz Sad Songs",
+     "owner": "madipartridge",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 19,
+     "url": "https://open.spotify.com/playlist/6kAFjjoUQADd5xm3JL7sBy",
+     "name": "TRIPPY MUSIC 🌿🍃(ON THE LEVEL, 9AM IN CALABASAS, TELL EM, ASTROTHUNDER, CHAMBER OF REFLECTION, NANG",
+     "owner": "AK BEATS",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 20,
+     "url": "https://open.spotify.com/playlist/4IJRB6aIjTh1pL5D0dSAtf",
+     "name": "Gorillaz favorites",
+     "owner": "Snoochmagooch",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 21,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1E4n2O7Ez8Qzql",
+     "name": "Gorillaz Radio",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 22,
+     "url": "https://open.spotify.com/playlist/6yJziwk8zG8vfBGWHzClxa",
+     "name": "Gorillaz Clean Playlist",
+     "owner": "niamh_hughes03",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 23,
+     "url": "https://open.spotify.com/playlist/4IJtxur2gq2aGxiOCRNSqE",
+     "name": "Gorillaz Radio",
+     "owner": "abraham_mendiola_07",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 24,
+     "url": "https://open.spotify.com/playlist/0hes2JSsh3IuRpjauYu0xW",
+     "name": "Gorillaz Setlist The Mountain Tour 2026 Official",
+     "owner": "Fer Ocampo",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 25,
+     "url": "https://open.spotify.com/playlist/7HXQSxLG4NK0Ri3QOIHEoJ",
+     "name": "Gorillaz - All songs (In order)",
+     "owner": "Sashaa",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 26,
+     "url": "https://open.spotify.com/playlist/275xUpl4jlZC57oNHjTumI",
+     "name": "Gorillaz SetList 2026",
+     "owner": "Henry",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 27,
+     "url": "https://open.spotify.com/playlist/629PXXlOD76BsT0kpSzQBY",
+     "name": "GORILLA DOOMS DAY",
+     "owner": "violatedtoast",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 28,
+     "url": "https://open.spotify.com/playlist/1jR1fzKGSgGoJCBTy6IO6c",
+     "name": "gorillaz stuff",
+     "owner": "Jose",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 29,
+     "url": "https://open.spotify.com/playlist/2TZWjvlhFIl1fi0uFHvKSO",
+     "name": "Gorillaz Favorites",
+     "owner": "Moy Del Hoyo",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 30,
+     "url": "https://open.spotify.com/playlist/7A0EPaZuJLHmL1B3Xgcbmj",
+     "name": "Gorillaz songs I like",
+     "owner": "BAHBAH BLACK SHEEP",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    }
+   ]
+  },
+  {
+   "query": "Gorillaz Demon Days Era Vibe – Dark Trip-Hop AI | Psycho Mix - Gorillaz Inspired",
+   "attempt": 1,
+   "observed_at": "2026-11-10T09:29:54.067Z",
+   "steps": {
+    "query_typed": true,
+    "results_loaded": true,
+    "playlists_tab_clicked": true
+   },
+   "url_after_click": "https://open.spotify.com/search/Gorillaz%20Demon%20Days%20Era%20Vibe%20%E2%80%93%20Dark%20Trip-Hop%20AI%20%7C%20Psycho%20Mix%20-%20Gorillaz%20Inspired/playlists",
+   "query_status": "completed",
+   "visible_results": [
+    {
+     "position": 1,
+     "url": "https://open.spotify.com/playlist/4rm5RkDXL5HZQD3eEnUiL3",
+     "name": "Gorillaz Demon Days Era Vibe – Dark Trip-Hop AI | Psycho Mix",
+     "owner": "Viral Vibes Music",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:34:37.550Z",
+     "saves": 105,
+     "songs": 68,
+     "first_tracks": [
+      "You Don't Even Deserve A Goodbye — VERANO",
+      "Adrenaline (Dance Hot Edit) — Vanya Laras",
+      "Último Perreo — VERANO",
+      "Get Out Of My Sight — VERANO",
+      "Out of Reach — Arlo Danendra"
+     ],
+     "description": "Psycho Mix",
+     "class": "unknown",
+     "class_note": "Ad video başlığının kopyası ama ilk parçalar afro house/latin (VERANO); aynı video olduğu teyit edilemedi, içerik başlıkla uyuşmuyor"
+    },
+    {
+     "position": 2,
+     "url": "https://open.spotify.com/playlist/68ZOJ7hUZ4RsNIsDIZH5eI",
+     "name": "Gorillaz Demon Days Type Vibes | Dark Trip-Hop Mix | Psychedelic Alternative Hip-Hop",
+     "owner": "Silvy",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:34:46.142Z",
+     "saves": 33,
+     "songs": 40,
+     "first_tracks": [
+      "Dead Channel Parade — Alex Soren",
+      "Paper Crown Broadcast — Alex Soren",
+      "Plastic Tide — Alex Soren",
+      "Celebrity Ghost — Alex Soren",
+      "Toy Soldier Weather — Alex Soren"
+     ],
+     "description": "Dark Trip-Hop Mix",
+     "class": "theme_competitor",
+     "class_note": "Video başlığına çok yakın ad; açıklama anahtar kelime listesi; parçaların tümü tek sanatçı (Alex Soren)"
+    },
+    {
+     "position": 3,
+     "url": "https://open.spotify.com/playlist/5137tjFBaaMh9dcH8i9fHR",
+     "name": "Best of Gorillaz",
+     "owner": "Badwithnames",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:34:53.706Z",
+     "saves": 113280,
+     "songs": 68,
+     "first_tracks": [
+      "Feel Good Inc. — Gorillaz, De La Soul",
+      "El Mañana — Gorillaz",
+      "All Alone — Gorillaz, Martina Topley-Bird, Roots Manuva",
+      "DARE (feat. Shaun Ryder & Roses Gabor) — Gorillaz, Shaun Ryder, Roses Gabor",
+      "Clint Eastwood — E"
+     ],
+     "description": null,
+     "class": "genre_adjacent",
+     "class_note": "Gorillaz en iyiler"
+    },
+    {
+     "position": 4,
+     "url": "https://open.spotify.com/playlist/1dJ0oSAru3Jrv3t91nt2xz",
+     "name": "Gorillaz and Similar Vibes",
+     "owner": "Charlie",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:35:09.090Z",
+     "saves": 201,
+     "songs": 183,
+     "first_tracks": [
+      "On Melancholy Hill — Gorillaz",
+      "i — E",
+      "We Are The People — Empire Of The Sun",
+      "El Mañana — Gorillaz",
+      "Them Changes — Thundercat"
+     ],
+     "description": null,
+     "class": "genre_adjacent",
+     "class_note": "Gorillaz ve benzerleri"
+    },
+    {
+     "position": 5,
+     "url": "https://open.spotify.com/playlist/5Zx7S0HGSyf8V9cTZZgnOD",
+     "name": "gorillaz songs most people like",
+     "owner": "idin227",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:35:01.007Z",
+     "saves": 70542,
+     "songs": 42,
+     "first_tracks": [
+      "Feel Good Inc. — Gorillaz, De La Soul",
+      "Clint Eastwood — E",
+      "Rhinestone Eyes — Gorillaz",
+      "On Melancholy Hill — Gorillaz",
+      "19-2000 — Gorillaz, Miho Hatori, Tina Weymouth"
+     ],
+     "description": null,
+     "class": "genre_adjacent",
+     "class_note": "Gorillaz şarkıları"
+    },
+    {
+     "position": 6,
+     "url": "https://open.spotify.com/playlist/6AxxsWwVw6MstI0hWefoqX",
+     "name": "Gorillaz Vibes",
+     "owner": "Niick",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 7,
+     "url": "https://open.spotify.com/playlist/0hes2JSsh3IuRpjauYu0xW",
+     "name": "Gorillaz Setlist The Mountain Tour 2026 Official",
+     "owner": "Fer Ocampo",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 8,
+     "url": "https://open.spotify.com/playlist/2DPhoRDocOvEsIZkajkxWi",
+     "name": "Ctrl + Alt + Remember | Gorillaz | Japanese House | Khalid |M83 | Frank Ocean",
+     "owner": "Chip Pirrs",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 9,
+     "url": "https://open.spotify.com/playlist/7xJXLkURNx0uKIBGWkE5FW",
+     "name": "GORILLAZ REMIXES",
+     "owner": "Czarek Pawęzki",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 10,
+     "url": "https://open.spotify.com/playlist/5xyJxHJY6DpGYGmX7yBDIr",
+     "name": "Gorillaz x MF DOOM",
+     "owner": "jaimy.tijssen",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 11,
+     "url": "https://open.spotify.com/playlist/0X2bjeiluPbpOY2jhzVUnC",
+     "name": "Gorillaz bangers",
+     "owner": "(≧▽≦)",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 12,
+     "url": "https://open.spotify.com/playlist/5OwQ7YWb7QgmSrJsEdqynD",
+     "name": "Gorillaz Chill Mix",
+     "owner": "Markezzin",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 13,
+     "url": "https://open.spotify.com/playlist/6f7Spk1BFL668P9CCQ1T8D",
+     "name": "a 2D inspired playlist [] Gorillaz",
+     "owner": "˚⊱willow⊰˚",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 14,
+     "url": "https://open.spotify.com/playlist/6kAFjjoUQADd5xm3JL7sBy",
+     "name": "TRIPPY MUSIC 🌿🍃(ON THE LEVEL, 9AM IN CALABASAS, TELL EM, ASTROTHUNDER, CHAMBER OF REFLECTION, NANG",
+     "owner": "AK BEATS",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 15,
+     "url": "https://open.spotify.com/playlist/3evHK62t4AqMIGJ5YddrbV",
+     "name": "🎸Gorillaz vibes🎸",
+     "owner": "🍮🎀🌸Malainaluvsbakugo🌸🎀🍮",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 16,
+     "url": "https://open.spotify.com/playlist/1nTztByHeO0LPqneWfrEFv",
+     "name": "Chill Gorillaz songs I listen to when sleeping",
+     "owner": "Styl0_",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 17,
+     "url": "https://open.spotify.com/playlist/275xUpl4jlZC57oNHjTumI",
+     "name": "Gorillaz SetList 2026",
+     "owner": "Henry",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 18,
+     "url": "https://open.spotify.com/playlist/66qkZ5nihh959X6QYrgSDd",
+     "name": "Gorillaz Playlist for Sleep 💤",
+     "owner": "Ani >:P",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 19,
+     "url": "https://open.spotify.com/playlist/59kF6vjp7ldkslkjb2NtIZ",
+     "name": "Deltron 3030, Little Simz, & Gorillaz / The Mountain Tour / Kaseya Center (9/18/2026)",
+     "owner": "interwebs.geek",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 20,
+     "url": "https://open.spotify.com/playlist/39fEdPOxyf806XtsJHvRmB",
+     "name": "Gorillaz X Tame Impala",
+     "owner": "Sap",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 21,
+     "url": "https://open.spotify.com/playlist/7drsJvuba4KPtWceQfzvQj",
+     "name": "Gorillaz - COMPLETE discography in order🙏🏼",
+     "owner": "Alan Luquini",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 22,
+     "url": "https://open.spotify.com/playlist/0rHYihWVsRE6YqcParRdwH",
+     "name": "GORILLAZ 🤑🤑🤑",
+     "owner": "S0UP_CAN_101",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 23,
+     "url": "https://open.spotify.com/playlist/11lWWrjYwpe2OghrSrdH08",
+     "name": "Every Gorillaz Song Ever",
+     "owner": "Joey",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 24,
+     "url": "https://open.spotify.com/playlist/6yJziwk8zG8vfBGWHzClxa",
+     "name": "Gorillaz Clean Playlist",
+     "owner": "niamh_hughes03",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 25,
+     "url": "https://open.spotify.com/playlist/0Xxo09cmfa4sCbb1khaDVr",
+     "name": "Gorillaz + mix end",
+     "owner": "Kyloren",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 26,
+     "url": "https://open.spotify.com/playlist/5SXnuXNoLcBUc11VIOi5r0",
+     "name": "Dark Trip Hop",
+     "owner": "Bohdanchique",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:00.437Z",
+     "saves": 5099,
+     "songs": 72,
+     "first_tracks": [
+      "Black Milk — Massive Attack, Elizabeth Fraser",
+      "Missing Piece — Recoil",
+      "Flame — Crustation, Bronagh Slevin",
+      "Last Girl On Earth — Supreme Beings of Leisure",
+      "Floating World — Bowery Electric"
+     ],
+     "description": "Relax. Take a Seat. Face the Peaceful Dark.",
+     "class": "theme_competitor",
+     "class_note": "Birebir ad; Massive Attack, Recoil, Crustation"
+    },
+    {
+     "position": 27,
+     "url": "https://open.spotify.com/playlist/4BmbI2WjqlLRgQrL50BDvV",
+     "name": "🍄 Trippy Instrumental Psychedelic Trip",
+     "owner": "Lizzie",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 28,
+     "url": "https://open.spotify.com/playlist/0mlJO2HAtutDnQHgTghoUH",
+     "name": "G Mix 24 by Russel Hobbs",
+     "owner": "Gorillaz",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 29,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1DX8gDIpdqp1XJ",
+     "name": "Modern Psychedelia",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    }
+   ]
+  },
+  {
+   "query": "trip hop reggae",
+   "attempt": 1,
+   "observed_at": "2026-11-10T09:30:13.667Z",
+   "steps": {
+    "query_typed": true,
+    "results_loaded": true,
+    "playlists_tab_clicked": true
+   },
+   "url_after_click": "https://open.spotify.com/search/trip%20hop%20reggae/playlists",
+   "query_status": "completed",
+   "visible_results": [
+    {
+     "position": 1,
+     "url": "https://open.spotify.com/playlist/7pImqLjxJEOhsDmGeB8kOm",
+     "name": "Reggae Trip Hop Mix",
+     "owner": "rjtkelly36",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:35:16.322Z",
+     "saves": 22,
+     "songs": 30,
+     "first_tracks": [
+      "Flip Ya Lid — Nightmares On Wax",
+      "San San Rock — Thievery Corporation",
+      "Hear Your Soul — Mountaindub, Dub Garden",
+      "Desolation — Xelif, Boomrush Backup",
+      "Spark It - Quantic Dub — Quantic, Shinehead"
+     ],
+     "description": null,
+     "class": "theme_competitor",
+     "class_note": "Aynı tema, zayıf"
+    },
+    {
+     "position": 2,
+     "url": "https://open.spotify.com/playlist/2GR94I60kh5XvKbRsZRvY6",
+     "name": "420 Chill Music | Deep Dub • Trip-Hop Reggae • Smoke Session",
+     "owner": "Silvy",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:39.194Z",
+     "saves": 20,
+     "songs": 27,
+     "first_tracks": [
+      "Rain On The Dashboard — Sean Broke",
+      "Static In The Rearview — Sean Broke",
+      "Dead Channel Love — Sean Broke",
+      "Cigarette Rain — Sean Broke",
+      "Blue Motel Static — Sean Broke"
+     ],
+     "description": "Deep Dub • Trip-Hop Reggae • Smoke Session",
+     "class": "theme_competitor",
+     "class_note": "Ad \"420 Chill Music | Deep Dub • Trip-Hop Reggae\" video serisinin kopyası; açıklama anahtar kelime listesi; parçalar tek sanatçı (Sean Broke). Aynı video olduğu teyit edilmedi"
+    },
+    {
+     "position": 3,
+     "url": "https://open.spotify.com/playlist/083n1fvOCeGTg9UVcCRXzX",
+     "name": "Trip Hip Hop Downtempo Reggae",
+     "owner": "1196212955",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:35:30.404Z",
+     "saves": 3,
+     "songs": 417,
+     "first_tracks": [
+      "Bagger — Ash Walker, Yazz Ahmed",
+      "Slow Break — Raycord",
+      "Honeycomb — Kadhja Bonet",
+      "What am I Waiting For — The Black Exotics",
+      "Elusive — blackwave., David Ngyah"
+     ],
+     "description": null,
+     "class": "theme_competitor",
+     "class_note": "Aynı tema, zayıf, 417 parça"
+    },
+    {
+     "position": 4,
+     "url": "https://open.spotify.com/playlist/2cxzObILp4YCyekuEdDLrS",
+     "name": "Trip hop-Reggae-Hip Hop",
+     "owner": "Vladimir",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:35:37.719Z",
+     "saves": 28,
+     "songs": 177,
+     "first_tracks": [
+      "You Don't Love Me (No, No, No) - Extended Mix — Dawn Penn",
+      "Jump Around — House Of Pain",
+      "Shamrocks And Shenanigans — E",
+      "Back From The Dead — E",
+      "Who's The Man — E"
+     ],
+     "description": null,
+     "class": "theme_competitor",
+     "class_note": "Aynı tema, zayıf"
+    },
+    {
+     "position": 5,
+     "url": "https://open.spotify.com/playlist/2VVpXn2dn0YInLLg4ZhHiQ",
+     "name": "Night Drive Reggae",
+     "owner": "Midnight Selections",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:46.259Z",
+     "saves": 8484,
+     "songs": 106,
+     "first_tracks": [
+      "Breath of Freedom — JahBeard",
+      "Work - Radio Edit — 1neKyne",
+      "Here - Reggae Remix — Artikal Sound System, Boostive, Divina, Seji Komo",
+      "Zoe A Di One — Zoe Ravaz",
+      "Fly Jam — Llovió Colibrí"
+     ],
+     "description": "🌙 Deep reggae, dub,downtempo,trip-hop and roots sounds for night driving and chill moments. Late-night mood, dark vibes, smooth cruising.Updated weekly.",
+     "class": "theme_competitor",
+     "class_note": "Açıklama: reggae, dub, downtempo, trip-hop gece sürüşü; haftalık güncelleniyor"
+    },
+    {
+     "position": 6,
+     "url": "https://open.spotify.com/playlist/5079VdUcg1sPWjtH29gX7A",
+     "name": "A big beat, trip hop, tribal beat, acid jazz, dark wave & reggae feast",
+     "owner": "François De Kock",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 7,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1DWVXbA4kjkg6G",
+     "name": "Trip Hop",
+     "owner": "Spotify",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:33.676Z",
+     "saves": 653893,
+     "songs": 75,
+     "first_tracks": [
+      "Unfinished Sympathy - 2012 Mix/Master — Massive Attack, Shara Nelson",
+      "Sour Times — Portishead",
+      "Aftermath — Tricky, Martina Topley-Bird",
+      "What Does Your Soul Look Like , Pt. 4 — DJ Shadow",
+      "Les Nuits — Nightmares On Wax"
+     ],
+     "description": "Atmospheric textures & downtempo beats. Cover: Beth Gibbons of Portishead",
+     "class": "spotify_created",
+     "class_note": "Spotify editoryal"
+    },
+    {
+     "position": 8,
+     "url": "https://open.spotify.com/playlist/2NoXs4gndbvl5sVHYu5xuV",
+     "name": "Hip Hop/Rapcore/Rap Rock/Reggaeton/Trip Hop/Emo Rap",
+     "owner": "Zack David",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 9,
+     "url": "https://open.spotify.com/playlist/5OBuyFGKkG8Yl8JEOdfMxq",
+     "name": "The Best of Trip Hop",
+     "owner": "kymberleykennedy",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:12.627Z",
+     "saves": 59085,
+     "songs": 180,
+     "first_tracks": [
+      "Teardrop — Massive Attack, Elizabeth Fraser",
+      "Roads — Portishead",
+      "6 Underground — Sneaker Pimps",
+      "Hell Is Round The Corner — Tricky, Martina Topley-Bird",
+      "The Sea — Morcheeba"
+     ],
+     "description": "The best trip hop music. Celebrating the downtempo Bristol sound of the 90s with Portishead, Massive Attack, Morcheeba, Tricky, DJ Shadow, Sneaker Pimps and more. Sound-tracking solitary wanderers in a haze of smoke and film noir vibes. Curated by KENNEDY",
+     "class": "genre_adjacent",
+     "class_note": "Geniş trip hop klasikleri"
+    },
+    {
+     "position": 10,
+     "url": "https://open.spotify.com/playlist/2LrUK6ndCV98OyOzGUXhrx",
+     "name": "triphop/lofi/instrumental/hiphop/reggae/dub/soul/rock VOL. 3 (2025)",
+     "owner": "SimpleDays.AXD.beans&hops",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 11,
+     "url": "https://open.spotify.com/playlist/4sa9ThdL6E5BuNY9XsGp8A",
+     "name": "TRIP HOP - The quintessential playlist",
+     "owner": "Zizzania",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 12,
+     "url": "https://open.spotify.com/playlist/3oCmhqYDhfyi2uZ9aZn3t2",
+     "name": "Happy Tripping 🌈 | Trippy Mix | Psychedelic Mix | Good Vibes | LSD Peaceful Trip | Happy Psychadelia",
+     "owner": "Gordon",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 13,
+     "url": "https://open.spotify.com/playlist/3CmF38ZPAW670fLGaE1rMR",
+     "name": "[ TRIP HOP ]",
+     "owner": "JM Jourdan",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 14,
+     "url": "https://open.spotify.com/playlist/2OREnfoTb7NhOsJujV1cnQ",
+     "name": "The Ultimate Trip Hop Collection",
+     "owner": "Aran Sheehy",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 15,
+     "url": "https://open.spotify.com/playlist/4D5tSXr0UQLt12NPlaYh70",
+     "name": "'90s Trip Hop",
+     "owner": "New Bands for Old Heads",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 16,
+     "url": "https://open.spotify.com/playlist/5lo6xaCORhF3VeCjvc0hhy",
+     "name": "trip hop lounge",
+     "owner": "anyreason",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 17,
+     "url": "https://open.spotify.com/playlist/5VxNE11Rhmf0XCqoKh9kDw",
+     "name": "Instrumental Trip Hop",
+     "owner": "LIV KAT",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 18,
+     "url": "https://open.spotify.com/playlist/7IIsu4ZuL91tlMUrftfnP1",
+     "name": "Four-Hour Punk, Reggae & Hip-Hop Road Trip",
+     "owner": "Shadonnie",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 19,
+     "url": "https://open.spotify.com/playlist/79wSEgP3EqniQeNJktLEwe",
+     "name": "90’s Trip Hop",
+     "owner": "Andrea Nia Burks",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 20,
+     "url": "https://open.spotify.com/playlist/0Z5yGMiEMIJJj4LlAxw5Jn",
+     "name": "PSYCHEDELIC REGGAE & DUB",
+     "owner": "Silky Tunes",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:36:29.280Z",
+     "saves": 11043,
+     "songs": 130,
+     "first_tracks": [
+      "Dub Of Rights — The Aggrovators",
+      "A Beat For You - Original Mix — Glen Adams",
+      "Rocker's Almighty Dub — The Aggrovators",
+      "Kunta Kinte Dub — The Revolutionaries",
+      "Zion Gate Dub — King Tubby"
+     ],
+     "description": null,
+     "class": "genre_adjacent",
+     "class_note": "Psychedelic reggae/dub"
+    },
+    {
+     "position": 21,
+     "url": "https://open.spotify.com/playlist/6Mm47CZ0A5prUEP2t4cPL8",
+     "name": "Range Trip: Metal + Dark Hip-Hop (no reggaeton)",
+     "owner": "Adrian Diaz",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 22,
+     "url": "https://open.spotify.com/playlist/6KXoKv9vKdJVE9QRXsiD2K",
+     "name": "90s-2000s Trip-Hop, Downtempo, Electronica and beyond",
+     "owner": "jourdannh",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 23,
+     "url": "https://open.spotify.com/playlist/1v8B3RcLCfLcT6MulP2nyK",
+     "name": "Cali Reggae",
+     "owner": "Luke Thomas",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 24,
+     "url": "https://open.spotify.com/playlist/7ezPV1yc8oyULfB5epnvoF",
+     "name": "Trip Hop Dub Lounge",
+     "owner": "antediluvian",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:49.085Z",
+     "saves": 3216,
+     "songs": 116,
+     "first_tracks": [
+      "Treasures — Thievery Corporation",
+      "Del Ray — Sola Rosa",
+      "Move On — Dub Princess & Isaac Chambers",
+      "Dub Steppa Feat. Subatomic Sound System — Thomas Blondet",
+      "Open Book — Dub Garden"
+     ],
+     "description": "At the nexus of Trip Hop and Dub. Thievery Corporation, Dub Garden, Noisehaper and many others, serving up mesmerizing beats, soulful vocals, timbales, space noises, lots of reverb and the occasional sitar.",
+     "class": "theme_competitor",
+     "class_note": "Açıklama: trip hop ile dub kesişimi; Thievery Corporation, Sola Rosa"
+    },
+    {
+     "position": 25,
+     "url": "https://open.spotify.com/playlist/4kh5hFGNHEZerxZ2z2QELM",
+     "name": "Tripping in the Echo Chamber",
+     "owner": "Franklinbaratxarte",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 26,
+     "url": "https://open.spotify.com/playlist/1YDlrvMUcSGf4ILuRQX4Lk",
+     "name": "STONER LATE NIGHT CHILL",
+     "owner": "1281207226",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 27,
+     "url": "https://open.spotify.com/playlist/38SrqJpvaJVjn2FtJWXHYp",
+     "name": "Wordless Works of Wonder",
+     "owner": "AJ Vanhooser",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 28,
+     "url": "https://open.spotify.com/playlist/6Tz1fYHB3YMU1u4AECLBWA",
+     "name": "don't encourage the sand vro",
+     "owner": "wavvyme",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 29,
+     "url": "https://open.spotify.com/playlist/7nQM8zootWbySKcBOxgN4Q",
+     "name": "the world is yours (tulum)",
+     "owner": "Scott Sol",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 30,
+     "url": "https://open.spotify.com/playlist/6PDzR9IdZpQZM4crqfGobV",
+     "name": "Best 80’s & 90's College Radio - KUNV Las Vegas Style",
+     "owner": "Brett Greene",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    }
+   ]
+  },
+  {
+   "query": "chill trip hop reggae",
+   "attempt": 1,
+   "observed_at": "2026-11-10T09:30:30.556Z",
+   "steps": {
+    "query_typed": true,
+    "results_loaded": true,
+    "playlists_tab_clicked": true
+   },
+   "url_after_click": "https://open.spotify.com/search/c/playlists",
+   "query_status": "access_issue",
+   "note": "Arama kutusuna yazılan metin yarıda kesildi (URL sorguyla eşleşmiyor); görülen kartlar başka sorguya ait olduğu için kaydedilmedi. Aynı sorgu ikinci denemede tamamlandı.",
+   "visible_results": []
+  },
+  {
+   "query": "420 Chill Music | Deep Underground Dub • Trip-Hop Reggae • Psychedelic Gaming Sessions",
+   "attempt": 1,
+   "observed_at": "2026-11-10T09:30:47.631Z",
+   "steps": {
+    "query_typed": true,
+    "results_loaded": true,
+    "playlists_tab_clicked": true
+   },
+   "url_after_click": "https://open.spotify.com/search/42%E2%80%A2%20Trip-Hop%20Reggae%20%E2%80%A2%20Psychedelic%20Gaming%20Sessions/playlists",
+   "query_status": "completed",
+   "visible_results": [
+    {
+     "position": 1,
+     "url": "https://open.spotify.com/playlist/2GR94I60kh5XvKbRsZRvY6",
+     "name": "420 Chill Music | Deep Dub • Trip-Hop Reggae • Smoke Session",
+     "owner": "Silvy",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:39.194Z",
+     "saves": 20,
+     "songs": 27,
+     "first_tracks": [
+      "Rain On The Dashboard — Sean Broke",
+      "Static In The Rearview — Sean Broke",
+      "Dead Channel Love — Sean Broke",
+      "Cigarette Rain — Sean Broke",
+      "Blue Motel Static — Sean Broke"
+     ],
+     "description": "Deep Dub • Trip-Hop Reggae • Smoke Session",
+     "class": "theme_competitor",
+     "class_note": "Ad \"420 Chill Music | Deep Dub • Trip-Hop Reggae\" video serisinin kopyası; açıklama anahtar kelime listesi; parçalar tek sanatçı (Sean Broke). Aynı video olduğu teyit edilmedi"
+    },
+    {
+     "position": 2,
+     "url": "https://open.spotify.com/playlist/0Z5yGMiEMIJJj4LlAxw5Jn",
+     "name": "PSYCHEDELIC REGGAE & DUB",
+     "owner": "Silky Tunes",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:36:29.280Z",
+     "saves": 11043,
+     "songs": 130,
+     "first_tracks": [
+      "Dub Of Rights — The Aggrovators",
+      "A Beat For You - Original Mix — Glen Adams",
+      "Rocker's Almighty Dub — The Aggrovators",
+      "Kunta Kinte Dub — The Revolutionaries",
+      "Zion Gate Dub — King Tubby"
+     ],
+     "description": null,
+     "class": "genre_adjacent",
+     "class_note": "Psychedelic reggae/dub"
+    },
+    {
+     "position": 3,
+     "url": "https://open.spotify.com/playlist/5w0aGcAK6t9vcmYK98RRYt",
+     "name": "Space Reggae & Psychedelic Dub",
+     "owner": "Kiloh Smith",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:36:36.856Z",
+     "saves": 281,
+     "songs": 798,
+     "first_tracks": [
+      "'Lude 5 (Black Feiyues) — The Drastics",
+      "Egos — The Drastics",
+      "Yureru — The Drastics",
+      "The Vacillator — The Drastics",
+      "The Alarm — The Drastics"
+     ],
+     "description": "Or, Psychedelic Reggae & Space Dub. Some tribal dub and Psy-Dub, Psych-Reggae, Roots-Ambient, Ambient Dub, Rasta Trance. Afrofuturist Dub. Digi-Dub. Dubtronica. Dub Techno. Afrofuturist Dub. Cosmic Roots.",
+     "class": "genre_adjacent",
+     "class_note": "Space reggae/dub"
+    },
+    {
+     "position": 4,
+     "url": "https://open.spotify.com/playlist/3DasfiXQxfD4K6gTig3Tzd",
+     "name": "LoFi Hip-Hop Instrumentals: 420 / Chill / Trippy / Psychedelic",
+     "owner": "Vanilla Comet",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:39:08.536Z",
+     "saves": 9071,
+     "songs": 112,
+     "first_tracks": [
+      "Electric Clouds — Dream Filter",
+      "Honeybrain — French Lobster",
+      "Immortal Jellyfish — Edgar Allan Toe",
+      "Time Spirit — Gail and the Snails",
+      "Geometric Sheep — Moonsloth"
+     ],
+     "description": "lofi hip-hop instrumentals with some chill trippy psychedelic 420 vibes. looking for the most unique original psych influenced lofi instrumentals. updated frequently. no generic \"study beats.\" and definitely NO AI EVER.",
+     "class": "genre_adjacent",
+     "class_note": "Lo-fi hip hop, 420 teması"
+    },
+    {
+     "position": 5,
+     "url": "https://open.spotify.com/playlist/1G6DUA2HX8lboF1NrV42iy",
+     "name": "42 Cosmic Drift Psychedelic Dub, Deep Bass & 420 Chill",
+     "owner": "Rita M",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:36:52.274Z",
+     "saves": 5,
+     "songs": 27,
+     "first_tracks": [
+      "Dead Channel Love — Sean Broke",
+      "Ashtray Moon — Sean Broke",
+      "Rain On The Dashboard — Sean Broke",
+      "Static In The Rearview — Sean Broke",
+      "Cigarette Rain — Sean Broke"
+     ],
+     "description": "Cosmic Drift, psychedelic dub, deep bass, 420 chill, cosmic dub, space reggae, dub meditation, trippy soundscapes, bass music, chill, stoner vibes, ambient dub, psychedelic music, deep listening, cosmic journey, relaxing beats, late night vibes, 420 Deep Haze youtube",
+     "class": "theme_competitor",
+     "class_note": "Anahtar kelime açıklamalı, tek sanatçı (Sean Broke)"
+    },
+    {
+     "position": 6,
+     "url": "https://open.spotify.com/playlist/4RJorA4r3TNGYygOl7W0rz",
+     "name": "Adult Swim Bumps Style Trip Hop Reggae 420 Chill @",
+     "owner": "Luis Roma",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 7,
+     "url": "https://open.spotify.com/playlist/2yBcEmtrJYtxrGxEePilrS",
+     "name": "Psychedelic / Reggae",
+     "owner": "J",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 8,
+     "url": "https://open.spotify.com/playlist/7veVnowGWlyzRNDqDiKJuM",
+     "name": "[🍁Psychedelic Dub/Reggae🍁]",
+     "owner": "Ezio Mannanici",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 9,
+     "url": "https://open.spotify.com/playlist/3oCmhqYDhfyi2uZ9aZn3t2",
+     "name": "Happy Tripping 🌈 | Trippy Mix | Psychedelic Mix | Good Vibes | LSD Peaceful Trip | Happy Psychadelia",
+     "owner": "Gordon",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 10,
+     "url": "https://open.spotify.com/playlist/2LmvgyCDwr4Q4BoDZ65XbD",
+     "name": "Relaxing Psychedelic Trippy",
+     "owner": "Gabriel Sant'ana",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 11,
+     "url": "https://open.spotify.com/playlist/4BmbI2WjqlLRgQrL50BDvV",
+     "name": "🍄 Trippy Instrumental Psychedelic Trip",
+     "owner": "Lizzie",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 12,
+     "url": "https://open.spotify.com/playlist/450hrPZ6dYB1osiP4D3mYF",
+     "name": "Psychedelic Ambient",
+     "owner": "stevengelberg",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 13,
+     "url": "https://open.spotify.com/playlist/5TI5njbyM72BvXY0vpJbKb",
+     "name": "Psydub",
+     "owner": "PsychedelicPriest",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 14,
+     "url": "https://open.spotify.com/playlist/5Bga6rHYgu2TU2U2Z7l5xs",
+     "name": "Psychedelic Dubstep",
+     "owner": "Drew",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 15,
+     "url": "https://open.spotify.com/playlist/0H5FjwyvrvZw8sjjhbVOng",
+     "name": "Psychedelic Twang - Trippy Western Swamp Blues Surf & Funk Vibes",
+     "owner": "The Barbary Ghost",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 16,
+     "url": "https://open.spotify.com/playlist/7jUWAnlcDReVGCMy2bNcY5",
+     "name": "Psychedelic Stoner Rock for Space Trips & Deep Focus",
+     "owner": "Irles Music",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 17,
+     "url": "https://open.spotify.com/playlist/4RvEbjbJdnavyTEmlCoALV",
+     "name": "Reggae Dubstep",
+     "owner": "Brad",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 18,
+     "url": "https://open.spotify.com/playlist/10LUnPqfNpGbHRRRWlvqNL",
+     "name": "Space Age Cumbia",
+     "owner": "BBQ Junkie",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 19,
+     "url": "https://open.spotify.com/playlist/5Eo47vTujRMOAtxtKOu8p8",
+     "name": "Psychedelic Surf",
+     "owner": "Psych Sounds",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 20,
+     "url": "https://open.spotify.com/playlist/0qBZTEqpWaVTsKstD2naot",
+     "name": "Psychedelic / Stoner / Desert Rock 🍄",
+     "owner": "Jaimy",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 21,
+     "url": "https://open.spotify.com/playlist/5btmuzGS5lCqzS9Jn9KTOD",
+     "name": "5 Hours of Relaxing Psychedelic Space Rock",
+     "owner": "Underrated Albums",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 22,
+     "url": "https://open.spotify.com/playlist/5lo6xaCORhF3VeCjvc0hhy",
+     "name": "trip hop lounge",
+     "owner": "anyreason",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 23,
+     "url": "https://open.spotify.com/playlist/3QSE67HL1GZO1axyDwXukn",
+     "name": "Johns Hopkins Modern Psychedelic Playlist",
+     "owner": "Rooster",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 24,
+     "url": "https://open.spotify.com/playlist/2gFG99zAiBIMtQDLPBlJJB",
+     "name": "BEST 420 SMOKE🍁",
+     "owner": "Mirco",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 25,
+     "url": "https://open.spotify.com/playlist/3IvzIpzS8OQlqRaxID0r4R",
+     "name": "Deep Roots Reggae - Essentials",
+     "owner": "Pádraig Mac Aodhgáin",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 26,
+     "url": "https://open.spotify.com/playlist/7rqVQ9HISDCAWxu8jnlpf8",
+     "name": "Instrumental Psychedelic Jam",
+     "owner": "Anthony Guinta",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 27,
+     "url": "https://open.spotify.com/playlist/0QXLiE3ttcEc1nOQxQzoV3",
+     "name": "Instrumental Psychedelic/Stoner Rock",
+     "owner": "Adam Damon",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 28,
+     "url": "https://open.spotify.com/playlist/6arWe8BHE1janh3fFTGqhE",
+     "name": "🍭100 Greatest Psychedelic Rock Songs 🎸",
+     "owner": "Stamatis Stabos Playlists",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 29,
+     "url": "https://open.spotify.com/playlist/0S3Pm8NjWm3dMQIqaV0G3d",
+     "name": "Trippy Jazzy Acid Hop Lounge",
+     "owner": "Tres Jamar",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 30,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1DWVyizF9BJ61m",
+     "name": "Afro Psychedelica",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    }
+   ]
+  },
+  {
+   "query": "dark trip hop",
+   "attempt": 2,
+   "observed_at": "2026-11-10T09:37:17.135Z",
+   "steps": {
+    "query_typed": true,
+    "results_loaded": true,
+    "playlists_tab_clicked": true,
+    "url_query_matches": true
+   },
+   "url_after_click": "https://open.spotify.com/search/dark%20trip%20hop/playlists",
+   "query_status": "completed",
+   "visible_results": [
+    {
+     "position": 1,
+     "url": "https://open.spotify.com/playlist/5SXnuXNoLcBUc11VIOi5r0",
+     "name": "Dark Trip Hop",
+     "owner": "Bohdanchique",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:00.437Z",
+     "saves": 5099,
+     "songs": 72,
+     "first_tracks": [
+      "Black Milk — Massive Attack, Elizabeth Fraser",
+      "Missing Piece — Recoil",
+      "Flame — Crustation, Bronagh Slevin",
+      "Last Girl On Earth — Supreme Beings of Leisure",
+      "Floating World — Bowery Electric"
+     ],
+     "description": "Relax. Take a Seat. Face the Peaceful Dark.",
+     "class": "theme_competitor",
+     "class_note": "Birebir ad; Massive Attack, Recoil, Crustation"
+    },
+    {
+     "position": 2,
+     "url": "https://open.spotify.com/playlist/35ta7i7PeHufz9VcZkz8H9",
+     "name": "dark trip hop orgasm",
+     "owner": "Sofie A.",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:07.678Z",
+     "saves": 1246,
+     "songs": 274,
+     "first_tracks": [
+      "Satellite — Theodor Bastard",
+      "Want — Recoil",
+      "Don’t you mind? — AITNETNES",
+      "More Than Love — Blind Divine",
+      "Aquarium Drunkard Presents - Alberto Balsalm - Aphex Twin Cover — Dungen"
+     ],
+     "description": "sexy dark trip hop with a pinch of breaks and avant-garde notes",
+     "class": "theme_competitor",
+     "class_note": "274 parça"
+    },
+    {
+     "position": 3,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIcydY8Oe1zLx",
+     "name": "Dark Trip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:15.231Z",
+     "saves": null,
+     "songs": 50,
+     "first_tracks": [
+      "Angel — Massive Attack, Horace Andy",
+      "Roads — Portishead",
+      "Half Life — Sneaker Pimps",
+      "Excess — Tricky",
+      "Bloodstain — UNKLE, Alice Temple"
+     ],
+     "description": "Dark Trip Hop music for you. Also try trip hop, downtempo, electronica, acid jazz, lounge",
+     "class": "spotify_created",
+     "class_note": "Spotify Mix; Massive Attack, Portishead, Tricky"
+    },
+    {
+     "position": 4,
+     "url": "https://open.spotify.com/playlist/59o7bUHwOC0pUlQYk9X7No",
+     "name": "Dark / Moody Trip Hop",
+     "owner": "arcticdrones",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:23.282Z",
+     "saves": 1117,
+     "songs": 60,
+     "first_tracks": [
+      "Risingson - Remastered 2019 — Massive Attack",
+      "Inhaler — Hooverphonic",
+      "The Third Place — Hessian Renegade",
+      "Going Down — Illutible",
+      "Extempore — Splendiferous Coniferous, Madison Ramsay"
+     ],
+     "description": "Always updated. Trip hop with dark and/or moody, mysterious tones.",
+     "class": "theme_competitor",
+     "class_note": "Güncel tutuluyor"
+    },
+    {
+     "position": 5,
+     "url": "https://open.spotify.com/playlist/70d6PFXjEVsjUNHHBmkvqL",
+     "name": "Dark and Sensual",
+     "owner": "kafsonas",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:31.199Z",
+     "saves": 1375,
+     "songs": 217,
+     "first_tracks": [
+      "Tranen — Buunshin",
+      "Momentum — Azaleh, Dawncall",
+      "Sense — Lowxy",
+      "Nebula — Ecepta",
+      "Interlude — Zyphyr"
+     ],
+     "description": "Dark and Sensual bedroom music... Play randomly. Future Garage Bass Dubstep Industrial Trip Hop Deep Dub Chill Step Goth Slow Beat Instrumental Ambient Downtempo Hip Hop RnB Trap Electronic Romantic Bdsm Kinky Dungeon Fuck Bedroom Babymaking Love Sex Stoner High Hot Strip Pole Slutty music",
+     "class": "genre_adjacent",
+     "class_note": "Karışık karanlık elektronik"
+    },
+    {
+     "position": 6,
+     "url": "https://open.spotify.com/playlist/3LrAjYfzXLqtu9U5ul4WeW",
+     "name": "DARK TRIPHOP 90s",
+     "owner": "Zummi Mwaheed",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 7,
+     "url": "https://open.spotify.com/playlist/3H23YmVksgWfKLjhMAQSbN",
+     "name": "trip hop / dark lounge / jazzy beats",
+     "owner": "Kike Méndez",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 8,
+     "url": "https://open.spotify.com/playlist/5OBuyFGKkG8Yl8JEOdfMxq",
+     "name": "The Best of Trip Hop",
+     "owner": "kymberleykennedy",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:12.627Z",
+     "saves": 59085,
+     "songs": 180,
+     "first_tracks": [
+      "Teardrop — Massive Attack, Elizabeth Fraser",
+      "Roads — Portishead",
+      "6 Underground — Sneaker Pimps",
+      "Hell Is Round The Corner — Tricky, Martina Topley-Bird",
+      "The Sea — Morcheeba"
+     ],
+     "description": "The best trip hop music. Celebrating the downtempo Bristol sound of the 90s with Portishead, Massive Attack, Morcheeba, Tricky, DJ Shadow, Sneaker Pimps and more. Sound-tracking solitary wanderers in a haze of smoke and film noir vibes. Curated by KENNEDY",
+     "class": "genre_adjacent",
+     "class_note": "Geniş trip hop klasikleri"
+    },
+    {
+     "position": 9,
+     "url": "https://open.spotify.com/playlist/5lo6xaCORhF3VeCjvc0hhy",
+     "name": "trip hop lounge",
+     "owner": "anyreason",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 10,
+     "url": "https://open.spotify.com/playlist/2KPQQpjYWvo60CFd6UaOlU",
+     "name": "underground trip hop",
+     "owner": "shy",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 11,
+     "url": "https://open.spotify.com/playlist/5wB7uD2JPPf5COIF8Hgx42",
+     "name": "Dark Modern Trip Hop",
+     "owner": "James Pearce",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 12,
+     "url": "https://open.spotify.com/playlist/647Z3nbY2vIrL589RA1tLX",
+     "name": "Dark Trip-Hop & Downtempo",
+     "owner": "Anton Chirtsov",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 13,
+     "url": "https://open.spotify.com/playlist/1X5GX5wQduE9UUz8V035Dl",
+     "name": "DARK TRIP HOP MIX",
+     "owner": "Trip Hop Sounds",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 14,
+     "url": "https://open.spotify.com/playlist/1s0xl5QEycOGLXi4ftteHM",
+     "name": "Dark Jazz & Noir Trip-Hop // Atmospheric Music for Lonely Night Drives",
+     "owner": "Mik",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 15,
+     "url": "https://open.spotify.com/playlist/6egQkFohvbsnSYn1dYqkAq",
+     "name": "downtempo / triphop",
+     "owner": "cibomatto1999",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 16,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EId7gjWR5QoeB",
+     "name": "Dark Jazz Trip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 17,
+     "url": "https://open.spotify.com/playlist/0rdQdJm4Tp2ARMNok03kuh",
+     "name": "DARK HIP HOP",
+     "owner": "erossi540",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 18,
+     "url": "https://open.spotify.com/playlist/6u8sQyTDYR4MEV9kzfO2WM",
+     "name": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // Music for Winding Roads and Sleepless Nights",
+     "owner": "Gio",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 19,
+     "url": "https://open.spotify.com/playlist/69HfneETNHRWlZlqlBDi8x",
+     "name": "Dark trip hop",
+     "owner": "mmayyyb",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 20,
+     "url": "https://open.spotify.com/playlist/3RIEurBSxSoqxRX7nYuVUx",
+     "name": "Dark Jazz & Late Night Trip-Hop // Atmospheric Music After Midnight",
+     "owner": "Nightest",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:33:59.339Z",
+     "saves": 250,
+     "songs": 104,
+     "first_tracks": [
+      "Hollow After Midnight — Melanoire",
+      "Retro Kind Of Mood — Melanoire",
+      "Until My Last Breath — Melanoire",
+      "Old Money Man — Damian W. Blue",
+      "I'm living in velvet and gold — Melanoire"
+     ],
+     "description": null,
+     "class": "theme_competitor",
+     "class_note": "YouTube başlık kalıbının kopyası; parçalar Melanoire, Damian W. Blue"
+    },
+    {
+     "position": 21,
+     "url": "https://open.spotify.com/playlist/0XdESyBZ4zUxyD8Tp8CSxN",
+     "name": "modern triphop",
+     "owner": "jacquelynr",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 22,
+     "url": "https://open.spotify.com/playlist/1jcIqKMRtjzWstBmkwG4WI",
+     "name": "Dark Jazz, Noir Jazz & Downtempo Trip-Hop // Music for Rainy Nights and Long Drives",
+     "owner": "Gio",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 23,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1DWVXbA4kjkg6G",
+     "name": "Trip Hop",
+     "owner": "Spotify",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:33.676Z",
+     "saves": 653893,
+     "songs": 75,
+     "first_tracks": [
+      "Unfinished Sympathy - 2012 Mix/Master — Massive Attack, Shara Nelson",
+      "Sour Times — Portishead",
+      "Aftermath — Tricky, Martina Topley-Bird",
+      "What Does Your Soul Look Like , Pt. 4 — DJ Shadow",
+      "Les Nuits — Nightmares On Wax"
+     ],
+     "description": "Atmospheric textures & downtempo beats. Cover: Beth Gibbons of Portishead",
+     "class": "spotify_created",
+     "class_note": "Spotify editoryal"
+    },
+    {
+     "position": 24,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIcZYNGsUzyIX",
+     "name": "90s Trip Hop Mix",
+     "owner": "Spotify",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:20.127Z",
+     "saves": null,
+     "songs": 50,
+     "first_tracks": [
+      "Angel — Massive Attack, Horace Andy",
+      "6 Underground — Sneaker Pimps",
+      "Glory Box - Live — Portishead",
+      "The Sensual Woman — The Herbaliser",
+      "Sexy Boy — Air"
+     ],
+     "description": "90s Trip Hop music for you. Also try trip hop, downtempo, acid jazz, electronica, lounge",
+     "class": "spotify_created",
+     "class_note": "Spotify Mix"
+    },
+    {
+     "position": 25,
+     "url": "https://open.spotify.com/playlist/6nypKoUm9Ei7QHs1U5boGG",
+     "name": "Afterwork Melancholy // Underground Trip-Hop",
+     "owner": "hoverla kolektiv",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 26,
+     "url": "https://open.spotify.com/playlist/605U9fzEgrzqsLYaRwaOwH",
+     "name": "IDM / Braindance / Darkjazz / Trip-Hop / Vapor Wave / Wonky / Ambient / Glitch(hop) / Acid Jazz/Juke",
+     "owner": "handsomemonkeyking",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 27,
+     "url": "https://open.spotify.com/playlist/7JTj0tF5es1HbbGzf4dp2e",
+     "name": "Noir Jazz & Cinematic Trip-Hop // Music for Midnight Driving",
+     "owner": "Luis Roma",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 28,
+     "url": "https://open.spotify.com/playlist/1CLM3sblpkzkpIDpQPHsVz",
+     "name": "Chi Bangin - Chi-Town's Finest",
+     "owner": "Andy Johnson",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 29,
+     "url": "https://open.spotify.com/playlist/5al3VyCDJjPRv1nwy2vXKt",
+     "name": "silent hill vibes 📻",
+     "owner": "Avith",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 30,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1EIgukHdXvHOv1",
+     "name": "Dark Trap Mix",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    }
+   ]
+  },
+  {
+   "query": "chill trip hop reggae",
+   "attempt": 2,
+   "observed_at": "2026-11-10T09:37:36.694Z",
+   "steps": {
+    "query_typed": true,
+    "results_loaded": true,
+    "playlists_tab_clicked": true,
+    "url_query_matches": true
+   },
+   "url_after_click": "https://open.spotify.com/search/chill%20trip%20hop%20reggae/playlists",
+   "query_status": "completed",
+   "visible_results": [
+    {
+     "position": 1,
+     "url": "https://open.spotify.com/playlist/2GR94I60kh5XvKbRsZRvY6",
+     "name": "420 Chill Music | Deep Dub • Trip-Hop Reggae • Smoke Session",
+     "owner": "Silvy",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:39.194Z",
+     "saves": 20,
+     "songs": 27,
+     "first_tracks": [
+      "Rain On The Dashboard — Sean Broke",
+      "Static In The Rearview — Sean Broke",
+      "Dead Channel Love — Sean Broke",
+      "Cigarette Rain — Sean Broke",
+      "Blue Motel Static — Sean Broke"
+     ],
+     "description": "Deep Dub • Trip-Hop Reggae • Smoke Session",
+     "class": "theme_competitor",
+     "class_note": "Ad \"420 Chill Music | Deep Dub • Trip-Hop Reggae\" video serisinin kopyası; açıklama anahtar kelime listesi; parçalar tek sanatçı (Sean Broke). Aynı video olduğu teyit edilmedi"
+    },
+    {
+     "position": 2,
+     "url": "https://open.spotify.com/playlist/2VVpXn2dn0YInLLg4ZhHiQ",
+     "name": "Night Drive Reggae",
+     "owner": "Midnight Selections",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:46.259Z",
+     "saves": 8484,
+     "songs": 106,
+     "first_tracks": [
+      "Breath of Freedom — JahBeard",
+      "Work - Radio Edit — 1neKyne",
+      "Here - Reggae Remix — Artikal Sound System, Boostive, Divina, Seji Komo",
+      "Zoe A Di One — Zoe Ravaz",
+      "Fly Jam — Llovió Colibrí"
+     ],
+     "description": "🌙 Deep reggae, dub,downtempo,trip-hop and roots sounds for night driving and chill moments. Late-night mood, dark vibes, smooth cruising.Updated weekly.",
+     "class": "theme_competitor",
+     "class_note": "Açıklama: reggae, dub, downtempo, trip-hop gece sürüşü; haftalık güncelleniyor"
+    },
+    {
+     "position": 3,
+     "url": "https://open.spotify.com/playlist/5ZzrK2FzQuD22pHJKlRdCO",
+     "name": "Chill House & Reggae Vibes",
+     "owner": "Mario Bajric",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:38:53.416Z",
+     "saves": 77,
+     "songs": 30,
+     "first_tracks": [
+      "Where Are You Now — Lost Frequencies, Calum Scott",
+      "Weight of Sound — Stick Figure, TJ O'Neill",
+      "The Best Part — anamē, gardenstate, Bien",
+      "Railroad Shelter (with Stick Figure) — TJ O'Neill, Stick Figure",
+      "Road — Lane 8, Arctic Lake"
+     ],
+     "description": "Curated with AI.",
+     "class": "word_match_only",
+     "class_note": "Chill house"
+    },
+    {
+     "position": 4,
+     "url": "https://open.spotify.com/playlist/18SOfItVZWHoRB7Gm14u6g",
+     "name": "Good Vibes 🌴 Reggae & Chill",
+     "owner": "Mike Pm",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:39:01.221Z",
+     "saves": 13459,
+     "songs": 524,
+     "first_tracks": [
+      "Close to Me — SunDub",
+      "Running — L.A.B.",
+      "Mary Jane — Collie Buddz",
+      "Sunshine Reggae — Laid Back",
+      "Jamming — Bob Marley & The Wailers"
+     ],
+     "description": "Take it easy and enjoy 🙏🏼 Thanks for the 13K ❤️",
+     "class": "genre_adjacent",
+     "class_note": "Reggae & chill, trip hop değil"
+    },
+    {
+     "position": 5,
+     "url": "https://open.spotify.com/playlist/3DasfiXQxfD4K6gTig3Tzd",
+     "name": "LoFi Hip-Hop Instrumentals: 420 / Chill / Trippy / Psychedelic",
+     "owner": "Vanilla Comet",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:39:08.536Z",
+     "saves": 9071,
+     "songs": 112,
+     "first_tracks": [
+      "Electric Clouds — Dream Filter",
+      "Honeybrain — French Lobster",
+      "Immortal Jellyfish — Edgar Allan Toe",
+      "Time Spirit — Gail and the Snails",
+      "Geometric Sheep — Moonsloth"
+     ],
+     "description": "lofi hip-hop instrumentals with some chill trippy psychedelic 420 vibes. looking for the most unique original psych influenced lofi instrumentals. updated frequently. no generic \"study beats.\" and definitely NO AI EVER.",
+     "class": "genre_adjacent",
+     "class_note": "Lo-fi hip hop, 420 teması"
+    },
+    {
+     "position": 6,
+     "url": "https://open.spotify.com/playlist/6mn9kuAlefrqO6omLQxJ2N",
+     "name": "Chillhop Radio jazzy/lofi hip hop beats",
+     "owner": "Seb Valter",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 7,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1DWYtKpmml7moA",
+     "name": "Chilled Reggae",
+     "owner": "Spotify",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 8,
+     "url": "https://open.spotify.com/playlist/7Aq1JNpoq7fY5VwxbAlZTM",
+     "name": "reggae & chill",
+     "owner": "Emillyy",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 9,
+     "url": "https://open.spotify.com/playlist/7eNQ6ZHGsj7GozczJhAiWh",
+     "name": "REGGAE/DUB/CHILL OUT/DOWN TEMPO/TRIP HOP",
+     "owner": "Luca Tornatola",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 10,
+     "url": "https://open.spotify.com/playlist/4RJorA4r3TNGYygOl7W0rz",
+     "name": "Adult Swim Bumps Style Trip Hop Reggae 420 Chill @",
+     "owner": "Luis Roma",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 11,
+     "url": "https://open.spotify.com/playlist/2cxzObILp4YCyekuEdDLrS",
+     "name": "Trip hop-Reggae-Hip Hop",
+     "owner": "Vladimir",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:35:37.719Z",
+     "saves": 28,
+     "songs": 177,
+     "first_tracks": [
+      "You Don't Love Me (No, No, No) - Extended Mix — Dawn Penn",
+      "Jump Around — House Of Pain",
+      "Shamrocks And Shenanigans — E",
+      "Back From The Dead — E",
+      "Who's The Man — E"
+     ],
+     "description": null,
+     "class": "theme_competitor",
+     "class_note": "Aynı tema, zayıf"
+    },
+    {
+     "position": 12,
+     "url": "https://open.spotify.com/playlist/3oCmhqYDhfyi2uZ9aZn3t2",
+     "name": "Happy Tripping 🌈 | Trippy Mix | Psychedelic Mix | Good Vibes | LSD Peaceful Trip | Happy Psychadelia",
+     "owner": "Gordon",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 13,
+     "url": "https://open.spotify.com/playlist/1szlMFdlnXoOzUPkra9u41",
+     "name": "Vibey/Chill/Lofi/Trippy/Study",
+     "owner": "Renske_toonstra",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 14,
+     "url": "https://open.spotify.com/playlist/7q0w2m7VJmJKhtZ1CoOqeY",
+     "name": "Chill Haus | Trip Hop, Reggae Influence",
+     "owner": "David GuRu",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 15,
+     "url": "https://open.spotify.com/playlist/5gbukHmiCy14OHOp5YJyET",
+     "name": "Instrumental Chill Reggae",
+     "owner": "Albert Hofmann",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 16,
+     "url": "https://open.spotify.com/playlist/7o0LSC9hfHC6Ib0dIdfC4Z",
+     "name": "Lofi Reggae Dub Instrumental",
+     "owner": "Joel Loopez",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 17,
+     "url": "https://open.spotify.com/playlist/69pQxjQr5omG3nV8m9Ihq0",
+     "name": "420 Chill Music | Deep Dub • Psychedelic Trip-Hop Reggae • After Hour Smoke Session",
+     "owner": "Kristel",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 18,
+     "url": "https://open.spotify.com/playlist/7GNYcRVi09pgvFvUH32M9L",
+     "name": "Trippy Dubstep (Chill)",
+     "owner": "Zach Walden",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 19,
+     "url": "https://open.spotify.com/playlist/6xd6YxVSEXoC8Jdq3ijBq5",
+     "name": "Stoner hip hop | rap | trip Hop | jazz hop | chill hop | lo-fi | reggae | dub | bass",
+     "owner": "Neil Nevgi",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 20,
+     "url": "https://open.spotify.com/playlist/6umwF23rBNWsQwEoZkigcn",
+     "name": "Reggae/Chill - Sanctuary Cannabis",
+     "owner": "Sanctuary Cannabis",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 21,
+     "url": "https://open.spotify.com/playlist/2LrUK6ndCV98OyOzGUXhrx",
+     "name": "triphop/lofi/instrumental/hiphop/reggae/dub/soul/rock VOL. 3 (2025)",
+     "owner": "SimpleDays.AXD.beans&hops",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 22,
+     "url": "https://open.spotify.com/playlist/5lo6xaCORhF3VeCjvc0hhy",
+     "name": "trip hop lounge",
+     "owner": "anyreason",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 23,
+     "url": "https://open.spotify.com/playlist/37i9dQZF1DWVXbA4kjkg6G",
+     "name": "Trip Hop",
+     "owner": "Spotify",
+     "page_opened": true,
+     "page_observed_at": "2026-11-10T09:31:33.676Z",
+     "saves": 653893,
+     "songs": 75,
+     "first_tracks": [
+      "Unfinished Sympathy - 2012 Mix/Master — Massive Attack, Shara Nelson",
+      "Sour Times — Portishead",
+      "Aftermath — Tricky, Martina Topley-Bird",
+      "What Does Your Soul Look Like , Pt. 4 — DJ Shadow",
+      "Les Nuits — Nightmares On Wax"
+     ],
+     "description": "Atmospheric textures & downtempo beats. Cover: Beth Gibbons of Portishead",
+     "class": "spotify_created",
+     "class_note": "Spotify editoryal"
+    },
+    {
+     "position": 24,
+     "url": "https://open.spotify.com/playlist/1YDlrvMUcSGf4ILuRQX4Lk",
+     "name": "STONER LATE NIGHT CHILL",
+     "owner": "1281207226",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 25,
+     "url": "https://open.spotify.com/playlist/3O8VqkffrJb64SfQPcQigq",
+     "name": "Psychedelic trippy dreamy chill",
+     "owner": "Jordan Zumwalt",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 26,
+     "url": "https://open.spotify.com/playlist/2W5Kf5BD4Okk7Rpo0DsJaK",
+     "name": "Girlie 'noon at the house - Reggae, chill and trip hop",
+     "owner": "PennyBalfour",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 27,
+     "url": "https://open.spotify.com/playlist/7nQM8zootWbySKcBOxgN4Q",
+     "name": "the world is yours (tulum)",
+     "owner": "Scott Sol",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 28,
+     "url": "https://open.spotify.com/playlist/2erC6yMvQwxYOPHIpdFcZh",
+     "name": "CHILLUM",
+     "owner": "Sandarnos",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 29,
+     "url": "https://open.spotify.com/playlist/5IsosEDXfIITg1SAK7wD8Q",
+     "name": "TRIPPING BUT CHILLING",
+     "owner": "AynaHayna",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    },
+    {
+     "position": 30,
+     "url": "https://open.spotify.com/playlist/01iBlKavRyVZA2YVzQihWe",
+     "name": "🔆Beach Chillout",
+     "owner": "midge31",
+     "page_opened": false,
+     "class": "unknown",
+     "class_note": "Kart açılmadı; yalnız ad ve sahip görüldü"
+    }
+   ]
+  }
+ ]
+}
