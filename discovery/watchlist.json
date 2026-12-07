@@ -648,47 +648,74 @@
   "reggae-soul": {
    "status": "opened",
    "playlist": "4Gvw0ZAKY1Z1iC2SDACu6v",
-   "date": "2026-12-07"
+   "date": "2026-12-07",
+   "saves": {
+    "2026-12-07": 0
+   }
   },
   "mafia-techno": {
    "status": "opened",
    "playlist": "3kKFsBDaCOu6X9tkE5dg9j",
-   "date": "2026-12-07"
+   "date": "2026-12-07",
+   "saves": {
+    "2026-12-07": 0
+   }
   },
   "philosophical-deep-house": {
    "status": "opened",
    "playlist": "5Jv7ZcuAn2n6SYhZobT05f",
-   "date": "2026-12-07"
+   "date": "2026-12-07",
+   "saves": {
+    "2026-12-07": 0
+   }
   },
   "department-store": {
    "status": "opened",
    "playlist": "2QPTQqjRDbAaD11phX1NW2",
-   "date": "2026-12-07"
+   "date": "2026-12-07",
+   "saves": {
+    "2026-12-07": 0
+   }
   },
   "mexican-house": {
    "status": "opened",
    "playlist": "4zzt98YLvT5XJmfBR6LQcz",
-   "date": "2026-12-07"
+   "date": "2026-12-07",
+   "saves": {
+    "2026-12-07": 0
+   }
   },
   "mariachi-trip-hop": {
    "status": "opened",
    "playlist": "2U0Q3SsGu4l5pmArushQvL",
-   "date": "2026-12-07"
+   "date": "2026-12-07",
+   "saves": {
+    "2026-12-07": 0
+   }
   },
   "enigma-mystical": {
    "status": "opened",
    "playlist": "4W9AVRFLz0hinN7sxMPYjE",
-   "date": "2026-12-07"
+   "date": "2026-12-07",
+   "saves": {
+    "2026-12-07": 0
+   }
   },
   "amy-winehouse-blues": {
    "status": "opened",
    "playlist": "2WgJezNf4mGReBRq6jh4sq",
-   "date": "2026-12-07"
+   "date": "2026-12-07",
+   "saves": {
+    "2026-12-07": 0
+   }
   },
   "coffee-soul": {
    "status": "opened",
    "playlist": "09H7z8ZyBgBK0LhCEMa5c3",
-   "date": "2026-12-07"
+   "date": "2026-12-07",
+   "saves": {
+    "2026-12-07": 0
+   }
   },
   "oldies-another-room": {
    "status": "closed",
@@ -707,6 +734,27 @@
   "brasilidades": {
    "status": "closed",
    "date": "2026-12-07"
+  },
+  "dark-scifi-ambient": {
+   "status": "opened",
+   "playlist": "1rZDoK1yatnb0Y4fKmShg5",
+   "date": "2026-12-07",
+   "saves": {
+    "2026-12-07": 0
+   }
+  },
+  "italian-deep-house": {
+   "status": "opened",
+   "playlist": "2eQK2QCHHG5HZLXy76QHmV",
+   "date": "2026-12-07",
+   "saves": {
+    "2026-12-07": 0
+   }
+  },
+  "vocal-house-night-drive": {
+   "status": "closed",
+   "date": "2026-12-07",
+   "note": "rakip 314k save"
   }
  }
 }

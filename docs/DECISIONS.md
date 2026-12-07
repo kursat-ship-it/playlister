@@ -48,6 +48,8 @@ Aracın uygulaması (`pilot/radar_lib.py: naming_mode`):
 - **Kendi listeleriyle karşılaştırma yok:** yeni fikirler kullanıcının mevcut listeleriyle karşılaştırılmaz, "mevcut listeyi güncelle" önerisi verilmez.
 - **Rekabet kontrolü yöntemi (ölçüm, kullanıcı onayı):** oturumsuz en-US arayüzde `mafia techno`, `reggae soul blues`, `enigma inspired` sorgularında arama kutusuna yazıp `Playlists`'e tıklamak tarayıcıyı `open.spotify.com/search/<sorgu>/playlists` adresine götürdü ve ilk 10 kart her üç sorguda aynı sırayla geldi. Kullanıcı "aynı işi görüyorsa kalsın" dedi; bu adres sekme tıklamasına eşdeğer kabul edilir. Sonuçlar yine yalnız o locale/oturum için görünür kartlardır.
 
+- **Keşif testi sonrası (kullanıcı seçimi, 7 Aralık 15:02 +03:00):** yabancı göz testinin doğrudan düzeltmeleri uygulanır ve açılan listelerin save sayısı haftalık kaydedilir (`discovery/followers.js`). **Yapılmayanlar:** tür × aktivite arama ızgarası (bırakılan tür havuzuna dönüş olur) ve YouTube/Spotify "boşluk skoru" (MVP'nin birleşik skor yasağı) seçilmedi.
+
 ### Gelir modeli notu
 
 Submission’ı kullanıcı yürütür; repo bu akışı içermez. Spotify koşulları yerleşim karşılığı ödeme almayı yasaklar; izinli yol değerlendirme/geri bildirim için ödeme yapan platformlardır. Ayrıntı ve belirsizlikler `ORGANIK_BUYUME.md` içinde.
