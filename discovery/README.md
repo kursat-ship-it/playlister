@@ -26,6 +26,12 @@ Bütün istekler çalıştığı makinenin IP'sinden hesapsız gider. Bulut maki
 2. Bulunan kanallar `watchlist.json`'a eklenir (`added: composio-fallback`); sonraki haftalarda RSS ile izlenir.
 3. TinyFish `fetch_content` watch sayfasının yan önerilerini döndürmüyor (yalnız sayfa altbilgisi), bu iş için kullanılmıyor.
 
+## Tema durumu (`theme_status`)
+
+`watchlist.json` içindeki `theme_status`, playlisti açılmış (`opened`) ya da rekabet yüzünden kapatılmış (`closed`) temaları tutar. `outliers` bu temaların kanallarını zincir tohumu yapmaz; aksi hâlde rutin her hafta aynı temaları yeniden bulur. Bu temalar RSS ile izlenmeye devam eder (`theme_summary.json`). Yine de tohum yapmak için `--include-done`.
+
+`chain` adımı 429 yüzünden tohum bırakırsa `fallback_queries.json` yazar: her bekleyen tohum için Composio `YOUTUBE_SEARCH_YOU_TUBE`'a doğrudan verilecek argümanlar (başlığın en ayırt edici parçası, son 30 gün, `order=viewCount`).
+
 ## İzleme listesi bakımı
 
 - `clusters` adımının `watchlist_candidates.json` önerilerini ve Composio yedeğinin kanallarını haftada bir `watchlist.json`'a ekle.
