@@ -320,10 +320,27 @@ def step_chain(ctx):
         time.sleep(12)
     jdump(res, ctx['p']('chain.json'))
     jdump(pending, ctx['p']('chain_pending.json'))
-    if pending:  # 429 yedekleri: Apify önerilen video tarayıcısı (gerçek öneriler) + Composio ifade araması
-        jdump(apify_job(pending, ctx['args'].apify_seeds), ctx['p']('apify_job.json'))
+    if pending:  # 429 yedekleri, sırayla (kullanıcı kararı): 1) Composio ifade araması (ücretsiz) 2) TinyFish 3) Apify
         jdump(fallback_queries(ctx, pending), ctx['p']('fallback_queries.json'))
-    print(f'[chain] {len(res)} tohum okundu, {len(pending)} bekliyor (chain_pending.json, apify_job.json, fallback_queries.json)')
+        jdump(tinyfish_jobs(pending), ctx['p']('tinyfish_jobs.json'))
+        jdump(apify_job(pending, ctx['args'].apify_seeds), ctx['p']('apify_job.json'))
+    print(f'[chain] {len(res)} tohum okundu, {len(pending)} bekliyor -> sırayla: fallback_queries.json (ücretsiz), '
+          f'tinyfish_jobs.json, apify_job.json')
+
+
+TF_GOAL = ('Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related '
+           'videos shown next to or below the main video ("Up next"). Scroll the sidebar once if needed. Return up to 20 recommended '
+           'videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.')
+TF_SCHEMA = {'type': 'object', 'required': ['videos'], 'properties': {'videos': {'type': 'array', 'items': {'type': 'object', 'properties': {
+    k: {'type': 'string'} for k in ('video_id', 'title', 'channel_name', 'views_text', 'age_text')}}}}}
+
+
+def tinyfish_jobs(vids):
+    """2. yedek. TinyFish run_web_automation argümanları: gerçek tarayıcı watch sayfasındaki önerileri okur (~35 sn, ~3 adım ≈ 0,05 $/tohum).
+    Proxy/stealth yok. Sonuçları {tohum_id: sonuç} olarak kaydet; kanal kimliği gelmez, ingest details_needed.json yazar."""
+    return [{'seed': v, 'tool': 'TinyFish run_web_automation', 'arguments': {
+        'url': f'https://www.youtube.com/watch?v={v}&hl=en&gl=US', 'goal': TF_GOAL, 'browser_profile': 'lite',
+        'agent_config': {'max_duration_seconds': 300}, 'output_schema': TF_SCHEMA}} for v in vids]
 
 
 APIFY_ACTOR = 'sian.agency/youtube-related-videos-crawler'
@@ -333,7 +350,7 @@ APIFY_START_USD = 0.02
 
 
 def apify_job(vids, n):
-    """Composio APIFY_RUN_ACTOR_SYNC_GET_DATASET_ITEMS argümanı: ilk n bekleyen tohumun önerilen videoları (tek çalıştırma).
+    """3. yedek (TinyFish da takılırsa). Composio APIFY_RUN_ACTOR_SYNC_GET_DATASET_ITEMS argümanı: ilk n bekleyen tohumun önerilen videoları (tek çalıştırma).
     Maliyet üst sınırı maxTotalChargeUsd ile sabit; kullanıcının Apify ücretsiz kredisinden düşer."""
     seeds = vids[:n]
     cap = round(APIFY_START_USD + APIFY_ROW_USD * len(seeds) * (APIFY_BRANCH + 1), 2)
@@ -376,30 +393,35 @@ def fallback_queries(ctx, vids):
 
 
 # 3b --------------------------------------------------------------- ingest (429 yedeği + tohum döndürme sonuçları)
-GROUP_KEY = re.compile(r'[\w-]{11}|probe:.+')
+GROUP_KEY = re.compile(r'[\w-]{11}|probe:.+|tf:.+')
 
 
-def _walk_items(o, search, stats, apify=None):
+def _walk_items(o, search, stats, apify=None, tf=None):
     if isinstance(o, dict):
         i = o.get('id')
         if apify is not None and o.get('discoveredVia') and o.get('videoId') and o.get('depth', 1) >= 1:   # Apify önerilen satırı
             apify.append(o)
         if isinstance(i, dict) and i.get('videoId') and isinstance(o.get('snippet'), dict):
             search.append(o)
-        elif isinstance(i, str) and isinstance(o.get('statistics'), dict):
-            stats[i] = o['statistics']
+        elif isinstance(i, str) and (isinstance(o.get('statistics'), dict) or isinstance(o.get('snippet'), dict)):
+            stats.setdefault(i, {}).update(o.get('statistics') or {})
+            if isinstance(o.get('snippet'), dict):
+                stats[i]['_snippet'] = o['snippet']
+        elif tf is not None and isinstance(o.get('video_id'), str) and 'title' in o:     # TinyFish sonucu
+            tf.append(o)
         for v in o.values():
-            _walk_items(v, search, stats, apify)
+            _walk_items(v, search, stats, apify, tf)
     elif isinstance(o, list):
         for v in o:
-            _walk_items(v, search, stats, apify)
+            _walk_items(v, search, stats, apify, tf)
 
 
 def ingest_file(path, details=None):
     """YouTube Data API (Composio YOUTUBE_SEARCH_YOU_TUBE / GET_VIDEO_DETAILS_BATCH) yanıtlarını chain.json girişlerine çevirir.
     Dosya: tek yanıt, yanıt listesi ya da {anahtar: yanıt}; anahtar tohum video id'si ya da 'probe:<deste>:<etiket>' (tohum
     döndürme). İzlenmeler ayrıntı yanıtlarından gelir (aynı dosyada ya da details sözlüğünde: video_id -> statistics).
-    Apify önerilen video satırları (discoveredVia = tohum) dosyanın neresinde olursa olsun tohumlarına göre gruplanır."""
+    Apify önerilen video satırları (discoveredVia = tohum) dosyanın neresinde olursa olsun tohumlarına göre gruplanır.
+    TinyFish sonuçları ({tohum_id: {videos: [...]}}) kanal kimliğini ayrıntı yanıtındaki snippet'ten alır."""
     data = jload(path)
     if data is None:
         raise SystemExit(f'[ingest] {path} okunamadı (JSON değil)')
@@ -419,11 +441,11 @@ def ingest_file(path, details=None):
         return out
     parsed = []
     for key, part in groups:
-        search, stats = [], {}
-        _walk_items(part, search, stats)
+        search, stats, tf = [], {}, []
+        _walk_items(part, search, stats, None, tf)
         allstats.update(stats)
-        parsed.append((key, search))
-    for key, search in parsed:
+        parsed.append((key, search, tf))
+    for key, search, tf in parsed:
         seen = set()
         for it in search:
             vid, sn = it['id']['videoId'], it['snippet']
@@ -433,6 +455,17 @@ def ingest_file(path, details=None):
             views = (allstats.get(vid) or {}).get('viewCount')
             out.setdefault(key, []).append(dict(id=vid, title=html.unescape(sn.get('title') or ''), cid=sn.get('channelId'),   # Data API &amp; döndürür
                                                 meta=[html.unescape(sn.get('channelTitle') or ''), f'{views} views' if views else '', sn.get('publishedAt', '')[:10]]))
+        for it in tf:
+            vid = it['video_id']
+            if vid in seen:
+                continue
+            seen.add(vid)
+            st = allstats.get(vid) or {}
+            sn = st.get('_snippet') or {}
+            views = st.get('viewCount')
+            out.setdefault(key.replace('tf:', ''), []).append(dict(
+                id=vid, title=it.get('title'), cid=sn.get('channelId'),
+                meta=[it.get('channel_name') or sn.get('channelTitle') or '', f'{views} views' if views else '', it.get('age_text') or '']))
     return out
 
 
@@ -448,7 +481,7 @@ def step_ingest(ctx):
     details = {}
     for f in files:
         st = {}
-        _walk_items(jload(f), [], st)
+        _walk_items(jload(f), [], st, None, [])
         details.update(st)
     n, new_seeds = 0, []
     for f in files:
@@ -464,6 +497,13 @@ def step_ingest(ctx):
         add = [s for s in dict.fromkeys(new_seeds) if s not in seeds and s not in res]
         jdump(seeds + add, ctx['p']('chain_seeds.json'))
         print(f'[ingest] tohum döndürme: {len(add)} yeni zincir tohumu chain_seeds.json\'a eklendi (sonra: weekly.py chain)')
+    no_cid = sorted({x['id'] for v in res.values() for x in v or [] if not x.get('cid')})
+    if no_cid:   # TinyFish kanal kimliği vermez: Composio GET_VIDEO_DETAILS_BATCH ile tamamla (50 video = 1 kota birimi)
+        jdump([{'tool_slug': 'YOUTUBE_GET_VIDEO_DETAILS_BATCH', 'arguments': {'id': no_cid[i:i + 50], 'parts': ['snippet', 'statistics']}}
+               for i in range(0, len(no_cid), 50)], ctx['p']('details_needed.json'))
+        print(f'[ingest] {len(no_cid)} videonun kanal kimliği yok -> details_needed.json (yanıtı ingest\'e ek dosya olarak ver)')
+    elif os.path.exists(ctx['p']('details_needed.json')):
+        os.remove(ctx['p']('details_needed.json'))
     print(f'[ingest] {len(files)} dosya, {n} video chain.json\'a eklendi; şimdi: weekly.py clusters refresh suggest')
 
 

@@ -41,4 +41,4 @@ Aktivite/dönem desteleri büyük, eski kanalları getiriyor (en çok izlenen s�
 
 ## Sonradan karar (15:55 +03:00)
 
-Kullanıcı TinyFish'in rutine eklenmemesini istedi. `tinyfish_jobs.json` ve TinyFish ingest desteği koddan çıkarıldı; 429 yedeği yalnız Composio ifade aramasıdır. Bu denemedeki `tinyfish_results.json` yalnız tarihsel kayıt olarak duruyor.
+Kullanıcı önce TinyFish'i kaldırmamı istedi, sonra (16:00) yedek sırasını belirledi: ücretsiz yollar → TinyFish → Apify. Apify `sian.agency/youtube-related-videos-crawler` tek tohumla (Mississippi Delta 1930'lar) denendi: ~3 sn'de 20 öneri, kanal kimlikleriyle; içinden 6 kanallı "Mississippi Delta 1930s" kümesi çıktı. İki Apify denemesi ≈0,5 $ tuttu (biri yanlış girdi alanıyla varsayılan videoyu taradı).

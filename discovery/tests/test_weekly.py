@@ -225,9 +225,26 @@ class ChainFallbacks(unittest.TestCase):
             w.step_chain(ctx)
             self.assertEqual(w.jload(ctx['p']('chain_pending.json')), ['AAAAAAAAAAA'])
             self.assertEqual(w.jload(ctx['p']('fallback_queries.json'))[0]['tool_slug'], 'YOUTUBE_SEARCH_YOU_TUBE')
+            self.assertEqual(w.jload(ctx['p']('tinyfish_jobs.json'))[0]['arguments']['browser_profile'], 'lite')
             job = w.jload(ctx['p']('apify_job.json'))
             self.assertEqual(job['arguments']['input']['seedVideoIds'], 'AAAAAAAAAAA')
             self.assertEqual(job['arguments']['maxTotalChargeUsd'], 0.18)                     # 0,02 + 0,015 × 11
+
+    def test_tinyfish_results_get_channel_ids_from_details(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ctx = ctx_for(tmp)
+            tf = {'SEEDSEEDSEE': {'result': {'videos': [{'video_id': 'TFVIDEO0001', 'title': 'Quiet Dystopia | x', 'channel_name': 'QD'}]}}}
+            det = {'details': {'items': [{'id': 'TFVIDEO0001', 'snippet': {'channelId': 'UCqd'}, 'statistics': {'viewCount': '121000'}}]}}
+            f1, f2 = os.path.join(tmp, 't.json'), os.path.join(tmp, 'd.json')
+            w.jdump(tf, f1)
+            ctx['args'].ingest = [f1]
+            w.step_ingest(ctx)
+            self.assertEqual(w.jload(ctx['p']('details_needed.json'))[0]['arguments']['id'], ['TFVIDEO0001'])
+            w.jdump(det, f2)
+            ctx['args'].ingest = [f1, f2]
+            w.step_ingest(ctx)
+            got = w.jload(ctx['p']('chain.json'))['SEEDSEEDSEE'][0]
+            self.assertEqual((got['cid'], got['meta'][1]), ('UCqd', '121000 views'))
 
     def test_apify_rows_grouped_by_seed(self):
         with tempfile.TemporaryDirectory() as tmp:
