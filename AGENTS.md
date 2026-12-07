@@ -11,7 +11,7 @@ Her yeni çalışmaya başlamadan önce `README.md`, `AGENTS.md`, `docs/DECISION
 - İngilizce arama/kitle; başlangıç türleri trip-hop, downtempo, techno, house, R&B, trap ve komşu türler.
 - Hedef: aranabilirliği olabilecek, müzikal olarak tutarlı ve Spotify’da görünür güçlü karşılığı sınırlı fikir. Ne aşırı genel bir tür sözcüğü ne de yalnızca DJ hayranlarının tanıyacağı tek video başlığı tek başına fırsattır.
 - Yaklaşık beş playlist/hafta kapasitedir, çıktı kotası değildir.
-- Yalnız öneri sun. Playlist oluşturma/düzenleme, parçaları Spotify’a yazma, submission ve ödeme yapma.
+- 2026-12-07 kullanıcı kararı: kullanıcı istediğinde Claude önerilen playlistleri kullanıcının Spotify hesabında açabilir ve parça ekleyebilir (Composio Spotify bağlantısı). Submission ve ödeme yapma.
 - Kullanıcı müzik uygunluğunu dinleyerek kendisi kararlaştırır.
 
 ## Zorunlu araştırma yaklaşımı
@@ -25,7 +25,7 @@ Her yeni çalışmaya başlamadan önce `README.md`, `AGENTS.md`, `docs/DECISION
 7. “Düşük görünür doğrudan rekabet” demek, belirtilen sorguların ve oturum/locale kapsamının görünür kartları için sınırlı bir gözlemdir. Bütün katalog, bütün İngilizce pazar, hacim veya başarı sonucu değildir.
 8. Kanıt zayıfsa beşliyi doldurma; `beklet`, `ele` veya `yetersiz kanıt` seç.
 
-Detaylı, tekrarlanabilir akış `docs/RESEARCH_PLAYBOOK.md` içindedir.
+Detaylı, tekrarlanabilir akış `docs/RESEARCH_PLAYBOOK.md` içindedir. Tür sorgusu kullanmayan haftalık keşif rutini (RSS izleme listesi, önerilen videolar zinciri, kopya kümeleri) `discovery/README.md` içindedir.
 Bir sonraki araştırma işinin tam kapsamı ve teslimi `docs/NEXT_RESEARCH_TASK.md` içindedir; kullanıcı yeni yönlendirme vermedikçe uygulama kodu yazmak yerine o manuel pilotla başla.
 
 ## Veri ve rapor disiplini
@@ -39,7 +39,7 @@ Bir sonraki araştırma işinin tam kapsamı ve teslimi `docs/NEXT_RESEARCH_TASK
 
 ## Güvenlik ve kapsam
 
-Spotify hesabına giriş yapma, playlist oluşturma/düzenleme veya kullanıcı hesabında değişiklik yapma. Geniş scraping, sürekli ranking izleme, audio indirme veya izinsiz ses/parça tanıma yapma. API sırlarını, tokenları ve kişisel oturum bilgilerini repoya yazma. Herhangi bir API, kalıcı veri saklama, scheduler veya otomasyon uygulamasından önce güncel resmi platform politikalarını/izinleri yeniden doğrula; eski plan notları kendi başına erişim izni değildir.
+Spotify'da yalnız kullanıcının istediği playlistleri aç/düzenle; başka hesap değişikliği yapma. Geniş scraping, sürekli ranking izleme, audio indirme veya izinsiz ses/parça tanıma yapma. API sırlarını, tokenları ve kişisel oturum bilgilerini repoya yazma. Herhangi bir API, kalıcı veri saklama, scheduler veya otomasyon uygulamasından önce güncel resmi platform politikalarını/izinleri yeniden doğrula; eski plan notları kendi başına erişim izni değildir.
 
 ## Değişiklik yaparken
 

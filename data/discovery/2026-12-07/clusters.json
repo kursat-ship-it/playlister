@@ -1,0 +1,234 @@
+[
+ {
+  "pattern": "gangster trap",
+  "n_channels": 6,
+  "channels": [
+   "NOXVARO",
+   "Devil Mafifa",
+   "Velvora Syndicate",
+   "BLACK CODE",
+   "Black Throne Music",
+   "BLACK SYNDICATE"
+  ],
+  "examples": [
+   "NOXVARO | 11711 | 4d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "NOXVARO | 2181 | 1d | MAFIA MUSIC 🔥 NO RULES, NO LIMITS | Dark Minimal Techno • Gangster Trap • Deep Bass",
+   "NOXVARO | 25660 | 12d | MAFIA MUSIC 💀 Empire Of Ashes | Dark Minimal Techno • Gangster Trap • Deep Bass",
+   "Devil Mafifa | 9644 | 15d | MAFIA MUSIC 📸 BOOKED | Dark Minimal Techno • Gangster Trap • Deep Bass",
+   "Velvora Syndicate | 1277 | 2d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E"
+  ]
+ },
+ {
+  "pattern": "deep bass",
+  "n_channels": 5,
+  "channels": [
+   "Devil Mafifa",
+   "NOXVARO",
+   "Velvora Syndicate",
+   "Black Throne Music",
+   "BLACK SYNDICATE"
+  ],
+  "examples": [
+   "Devil Mafifa | 90179 | 13d | Mafia Music 🚘 ONE WAY TO VEGAS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 11711 | 4d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "Devil Mafifa | 20845 | 8d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 2181 | 1d | MAFIA MUSIC 🔥 NO RULES, NO LIMITS | Dark Minimal Techno • Gangster Trap • Deep Bass",
+   "NOXVARO | 25660 | 12d | MAFIA MUSIC 💀 Empire Of Ashes | Dark Minimal Techno • Gangster Trap • Deep Bass"
+  ]
+ },
+ {
+  "pattern": "amy winehouse inspired soulful classic blues playlist",
+  "n_channels": 5,
+  "channels": [
+   "Velvet Brass Blues",
+   "WILD ROSE BLUES",
+   "Crimson Rose Soul",
+   "Velvet Rose Blues",
+   "Wild Soul Blues"
+  ],
+  "examples": [
+   "Velvet Brass Blues | 13793 | 8d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea",
+   "WILD ROSE BLUES | 14484 | 9d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Vintage Blues & Soulful Female V",
+   "Crimson Rose Soul | 7938 | 10d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "Velvet Rose Blues | 7457 | 10d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "WILD ROSE BLUES | 5158 | 13d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Deep Emotional Blues Full Album "
+  ]
+ },
+ {
+  "pattern": "dark minimal techno",
+  "n_channels": 4,
+  "channels": [
+   "Devil Mafifa",
+   "NOXVARO",
+   "Velvora Syndicate",
+   "Black Throne Music"
+  ],
+  "examples": [
+   "Devil Mafifa | 90179 | 13d | Mafia Music 🚘 ONE WAY TO VEGAS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 11711 | 4d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "Devil Mafifa | 20845 | 8d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 2181 | 1d | MAFIA MUSIC 🔥 NO RULES, NO LIMITS | Dark Minimal Techno • Gangster Trap • Deep Bass",
+   "NOXVARO | 25660 | 12d | MAFIA MUSIC 💀 Empire Of Ashes | Dark Minimal Techno • Gangster Trap • Deep Bass"
+  ]
+ },
+ {
+  "pattern": "criminal energy",
+  "n_channels": 4,
+  "channels": [
+   "Devil Mafifa",
+   "NOXVARO",
+   "Velvora Syndicate",
+   "Black Throne Music"
+  ],
+  "examples": [
+   "Devil Mafifa | 90179 | 13d | Mafia Music 🚘 ONE WAY TO VEGAS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 11711 | 4d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "Devil Mafifa | 20845 | 8d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Devil Mafifa | 6149 | 3d | Mafia Music 🚬 THE FAMILY BUSINESS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Devil Mafifa | 18315 | 12d | Mafia Music 🥃 FREE MEN | Dark Minimal Techno • Deep Bass • Criminal Energy"
+  ]
+ },
+ {
+  "pattern": "timeless blues soul & heartbreak",
+  "n_channels": 4,
+  "channels": [
+   "Velvet Brass Blues",
+   "Crimson Rose Soul",
+   "WILD ROSE BLUES",
+   "Velvet Rose Blues"
+  ],
+  "examples": [
+   "Velvet Brass Blues | 13793 | 8d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea",
+   "Crimson Rose Soul | 638 | 2d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea",
+   "Velvet Brass Blues | 270 | 1d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea",
+   "Velvet Brass Blues | 235 | 2d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea",
+   "Velvet Brass Blues | 314 | 5d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea"
+  ]
+ },
+ {
+  "pattern": "mafia music",
+  "n_channels": 4,
+  "channels": [
+   "Velvora Syndicate",
+   "NOXVARO",
+   "BLACK CODE",
+   "BLACK SYNDICATE"
+  ],
+  "examples": [
+   "Velvora Syndicate | 12181 | 13d | BLACK DYNASTY ☠️ | Minimal Techno · Mafia Music • Deep Bass · Criminal Vibes | Velvora Syn",
+   "NOXVARO | 1819 | 2d | Mafia Music • FOR YOUR EARS ONLY | Dark Minimal Techno 2026 • Deep Bass • Criminal Energy",
+   "NOXVARO | 4667 | 11d | Mafia Music • SAINTS KEEP SECRETS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "BLACK CODE | 424 | 2d | NO TURNING BACK | Mafia Music • Gangster Trap • Heavy Deep Bass",
+   "Velvora Syndicate | 1400 | 11d | SKYLINE KING ♠️ | Mafia Music • Minimal Techno • Deep Bass • Gentleman Gangster Vibes"
+  ]
+ },
+ {
+  "pattern": "mexican house",
+  "n_channels": 4,
+  "channels": [
+   "MexiPulse",
+   "MexiTribe",
+   "Mexa Groove Club",
+   "BLACKMAMB44"
+  ],
+  "examples": [
+   "MexiPulse | 2677 | 4d | 🇲🇽 Mexican House 🔥 – Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiTribe | 1142 | 6d | 🇲🇽 Mexican House🔥– Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiPulse | 428 | 3d | 🇲🇽 Mexican House 🔥 – Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "Mexa Groove Club | 109 | 1d | 🇲🇽 Mexican House 2026 🎧 – Los Mejores Beats para Bailar 🔥🌵",
+   "BLACKMAMB44 | 1001 | 14d | 🇲🇽 Mexican House🔥 – Fiesta Latina con Beats Electrónicos ☀️💃"
+  ]
+ },
+ {
+  "pattern": "mafia music play it again",
+  "n_channels": 3,
+  "channels": [
+   "Devil Mafifa",
+   "NOXVARO",
+   "Velvora Syndicate"
+  ],
+  "examples": [
+   "Devil Mafifa | 20845 | 8d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 4071 | 7d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Velvora Syndicate | 390 | 6d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy"
+  ]
+ },
+ {
+  "pattern": "mafia music riders in the fog",
+  "n_channels": 3,
+  "channels": [
+   "Devil Mafifa",
+   "NOXVARO",
+   "Velvora Syndicate"
+  ],
+  "examples": [
+   "Devil Mafifa | 5180 | 5d | Mafia Music 🐎 RIDERS IN THE FOG | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 1817 | 3d | Mafia Music 🐎 RIDERS IN THE FOG | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Velvora Syndicate | 1481 | 4d | Mafia Music 🐎 RIDERS IN THE FOG | Dark Minimal Techno • Deep Bass • Criminal Energy"
+  ]
+ },
+ {
+  "pattern": "heartbreak songs & vintage soul",
+  "n_channels": 3,
+  "channels": [
+   "Crimson Rose Soul",
+   "Velvet Rose Blues",
+   "WILD ROSE BLUES"
+  ],
+  "examples": [
+   "Crimson Rose Soul | 7938 | 10d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "Velvet Rose Blues | 7457 | 10d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "Velvet Rose Blues | 54 | 1d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "WILD ROSE BLUES | 148 | 3d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "WILD ROSE BLUES | 214 | 7d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul"
+  ]
+ },
+ {
+  "pattern": "ritmos mexicanos que te harán bailar",
+  "n_channels": 3,
+  "channels": [
+   "MexiPulse",
+   "MexiTribe",
+   "Mexa Groove Club"
+  ],
+  "examples": [
+   "MexiPulse | 2677 | 4d | 🇲🇽 Mexican House 🔥 – Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiTribe | 1142 | 6d | 🇲🇽 Mexican House🔥– Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiPulse | 428 | 3d | 🇲🇽 Mexican House 🔥 – Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiPulse | 351 | 5d | 🇲🇽 Mexican House 🔥 – Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiTribe | 236 | 9d | 🇲🇽 Mexican House🔥– Ritmos Mexicanos que Te Harán Bailar 🌴☀️| MexiTribe"
+  ]
+ },
+ {
+  "pattern": "night drive",
+  "n_channels": 3,
+  "channels": [
+   "NOXVARO",
+   "Velvora Syndicate",
+   "Black Throne Music"
+  ],
+  "examples": [
+   "NOXVARO | 4826 | 8d | Mafia Music 💵 THE VAULT JOB | Dark Minimal Techno • Gangster Trap • Deep Bass • Night Driv",
+   "Velvora Syndicate | 970 | 15d | Mafia Music 🥂 PARTY ON THE YACHT | Dark Minimal Techno • Gangster Trap • Deep Bass • Night",
+   "Velvora Syndicate | 495 | 14d | Mafia Music • LOST HOURS | Dark Minimal Techno • Gangster Trap • Deep Bass • Night Drive",
+   "Black Throne Music | 89 | 11d | MINIMAL TECHNO 🌀 NO SLEEP, NO BRAKES | Psychedelic Dark Techno • Gangster Trap • Night Dri",
+   "Black Throne Music | 69 | 11d | MAFIA MUSIC 💰 MONEY KNOWS US | Dark Minimal Techno • Gangster Trap • Deep Bass • Night Dri"
+  ]
+ },
+ {
+  "pattern": "late night blues & heartbreak songs",
+  "n_channels": 3,
+  "channels": [
+   "Crimson Rose Soul",
+   "WILD ROSE BLUES",
+   "Velvet Rose Blues"
+  ],
+  "examples": [
+   "Crimson Rose Soul | 723 | 8d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Late Night Blues & Heartbreak So",
+   "WILD ROSE BLUES | 56 | 1d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Late Night Blues & Heartbreak So",
+   "WILD ROSE BLUES | 412 | 19d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Late Night Blues & Heartbreak So",
+   "Velvet Rose Blues | 227 | 13d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Late Night Blues & Heartbreak So",
+   "Velvet Rose Blues | 24 | 2d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Late Night Blues & Heartbreak So"
+  ]
+ }
+]

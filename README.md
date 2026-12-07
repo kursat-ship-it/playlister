@@ -28,6 +28,7 @@ Sadece bir DJ’i tanıyanların arayacağı video başlıklarını playlist ad�
 
 ## Repo düzeni
 
+- `discovery/`: haftalık keşif rutini (`weekly.py`, `watchlist.json`, Spotify arama betiği); bkz. [`discovery/README.md`](discovery/README.md).
 - `docs/`: güncel kararlar, gereksinimler, araştırma playbook’u, retrospektif ve proje planı.
 - `reports/<tarih>/`: kullanıcıya sunulan tarihli araştırma sonuçları.
 - `data/<tarih>/`: aynı araştırmanın ham/yapılandırılmış kayıtları; ilgili `README.md` veri dosyalarının statüsünü açıklar.
