@@ -9,10 +9,11 @@ TODAY = datetime.date(2026, 12, 14)
 
 def ctx_for(tmp, watch=None, theme_status=None, **args):
     a = types.SimpleNamespace(include_done=False, seeds=15, extra_channels=None, seed_ids=None, patterns=None,
-                              ingest=None, force_chain=False, resume=False)
+                              ingest=None, force_chain=False, resume=False, decks=None, deck=None,
+                              decks_per_run=2, max_add=40, dry_run=False)
     a.__dict__.update(args)
     return dict(args=a, today=TODAY, watch=watch or {}, theme_status=theme_status or {},
-                p=lambda f: os.path.join(tmp, f), snap=os.path.join(tmp, 'video_snapshots.csv'), state=os.path.join(tmp, 'state.json'))
+                wl_path=os.path.join(tmp, 'watchlist.json'), p=lambda f: os.path.join(tmp, f), snap=os.path.join(tmp, 'video_snapshots.csv'), state=os.path.join(tmp, 'state.json'))
 
 
 class Segments(unittest.TestCase):
@@ -167,6 +168,132 @@ class RunState(unittest.TestCase):
             self.assertTrue(d2.endswith('2026-12-07-2'))
             self.assertEqual(w.run_dir(tmp, '2026-12-07', ['clusters'], False), d2)   # sonraki adımlar son klasörde
             self.assertEqual(w.run_dir(tmp, '2026-12-07', ['rss'], True), d2)        # --resume
+
+
+class Probes(unittest.TestCase):
+    def test_rotation_moves_through_decks_and_items(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            decks = {'decks': {
+                'a': {'per_run': 2, 'items': [{'label': f'a{i}', 'q': f'qa{i}', 'regionCode': 'BR', 'relevanceLanguage': 'pt'} for i in range(3)]},
+                'b': {'per_run': 2, 'items': [{'label': f'b{i}', 'q': f'qb{i}'} for i in range(2)]},
+                'c': {'per_run': 2, 'items': [{'label': f'c{i}', 'q': f'qc{i}'} for i in range(2)]}}}
+            f = os.path.join(tmp, 'd.json'); w.jdump(decks, f)
+            ctx = ctx_for(tmp, decks=f)
+            w.state_update(ctx['state'], last_429='2026-12-07T00:00:00+00:00')
+            w.step_probes(ctx)
+            r1 = w.jload(ctx['p']('probe_queries.json'))
+            self.assertEqual([q['key'] for q in r1], ['probe:a:a0', 'probe:a:a1', 'probe:b:b0', 'probe:b:b1'])
+            self.assertEqual(r1[0]['arguments']['regionCode'], 'BR')
+            self.assertTrue(r1[0]['arguments']['q'].startswith('qa0 -christmas'))
+            self.assertEqual(r1[0]['arguments']['publishedAfter'], '2026-11-30T00:00:00Z')
+            w.step_probes(ctx)
+            r2 = [q['key'] for q in w.jload(ctx['p']('probe_queries.json'))]
+            self.assertEqual(r2, ['probe:c:c0', 'probe:c:c1', 'probe:a:a2', 'probe:a:a0'])   # sıradaki desteler, imleç devam
+            st = w.jload(ctx['state'])
+            self.assertIn('last_429', st)                                                      # 429 kaydı ezilmedi
+            self.assertEqual(len(st['rotation']['history']), 2)
+
+
+class IngestSources(unittest.TestCase):
+    def test_probe_results_become_seeds_and_tinyfish_gets_channel_ids(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ctx = ctx_for(tmp)
+            probe = {'probe:region:BR pt': {'data': {'items': [
+                {'id': {'videoId': f'PROBEVID00{i}'}, 'snippet': {'title': t, 'channelId': f'UCp{i}', 'channelTitle': f'P{i}'}}
+                for i, t in enumerate(['Natal Christmas hits', 'Samba de domingo', 'Pagode na laje', 'Bossa na varanda', 'Forró'])]}}}
+            tf = {'SEEDSEEDSEE': {'result': {'videos': [{'video_id': 'TFVIDEO0001', 'title': 'Quiet Dystopia | x', 'channel_name': 'QD',
+                                                         'views_text': '121K', 'age_text': '4mo ago'}]}}}
+            det = {'details': {'items': [{'id': 'TFVIDEO0001', 'snippet': {'channelId': 'UCqd', 'channelTitle': 'QD'}, 'statistics': {'viewCount': '121000'}}]}}
+            files = []
+            for n, d in (('p.json', probe), ('t.json', tf), ('d.json', det)):
+                files.append(os.path.join(tmp, n)); w.jdump(d, files[-1])
+            w.jdump(['x'], ctx['p']('chain_seeds.json'))
+            ctx['args'].ingest = files
+            w.step_ingest(ctx)
+            chain = w.jload(ctx['p']('chain.json'))
+            self.assertEqual(chain['SEEDSEEDSEE'][0]['cid'], 'UCqd')
+            self.assertEqual(chain['SEEDSEEDSEE'][0]['meta'][1], '121000 views')
+            # Noel videosu tohum olmaz, sorgu başına ilk 3
+            self.assertEqual(w.jload(ctx['p']('chain_seeds.json')), ['x', 'PROBEVID001', 'PROBEVID002', 'PROBEVID003'])
+            self.assertFalse(os.path.exists(ctx['p']('details_needed.json')))
+
+    def test_missing_channel_ids_listed_for_details_batch(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ctx = ctx_for(tmp)
+            f = os.path.join(tmp, 't.json')
+            w.jdump({'tf:SEEDSEEDSEE': {'videos': [{'video_id': 'TFVIDEO0002', 'title': 't', 'channel_name': 'C'}]}}, f)
+            ctx['args'].ingest = [f]
+            w.step_ingest(ctx)
+            need = w.jload(ctx['p']('details_needed.json'))
+            self.assertEqual(need[0]['arguments']['id'], ['TFVIDEO0002'])
+
+
+class ChainFallbacks(unittest.TestCase):
+    def test_pending_seeds_get_tinyfish_jobs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ctx = ctx_for(tmp)
+            w.state_update(ctx['state'], last_429=datetime.datetime.now(datetime.timezone.utc).isoformat())
+            w.jdump(['AAAAAAAAAAA'], ctx['p']('chain_seeds.json'))
+            w.jdump([{'id': 'AAAAAAAAAAA', 'cid': 'C', 'title': 'Some Rising Theme | Long Mix For Nights'}], ctx['p']('outliers.json'))
+            w.step_chain(ctx)
+            jobs = w.jload(ctx['p']('tinyfish_jobs.json'))
+            self.assertEqual(jobs[0]['arguments']['url'], 'https://www.youtube.com/watch?v=AAAAAAAAAAA&hl=en&gl=US')
+            self.assertEqual(jobs[0]['arguments']['browser_profile'], 'lite')
+            self.assertEqual(w.jload(ctx['p']('fallback_queries.json'))[0]['tool_slug'], 'YOUTUBE_SEARCH_YOU_TUBE')
+
+
+class Refresh(unittest.TestCase):
+    def test_adds_cluster_channels_and_retires_done_and_silent(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            watch = {'UCdone': {'name': 'D', 'theme': 'mafia-techno'}, 'UCquiet': {'name': 'Q', 'theme': 'x'},
+                     'UCback': {'name': 'B', 'theme': 'y', 'active': False, 'reason': 'sessiz'}, 'UClive': {'name': 'L', 'theme': 'z'}}
+            ts = {'mafia-techno': {'status': 'opened'}}
+            w.jdump({'updated': '2026-12-01', 'channels': watch, 'theme_status': ts}, os.path.join(tmp, 'watchlist.json'))
+            ctx = ctx_for(tmp, watch=dict(watch), theme_status=ts)
+            w.jdump({'UCquiet': [{'pub': '2026-10-01'}], 'UCback': [{'pub': '2026-12-10'}], 'UClive': [{'pub': '2026-12-12'}],
+                     'UCdone': [{'pub': '2026-12-12'}]}, ctx['p']('rss_raw.json'))
+            w.jdump({'UCnew1': {'name': 'N1', 'patterns': ['Dark Dystopian Ambient'], 'best_cluster': 5, 'best_independent': 4},
+                     'UCweak': {'name': 'W', 'patterns': ['x y'], 'best_cluster': 3, 'best_independent': 2},
+                     'name:Some Channel': {'name': 'S', 'patterns': ['a b'], 'best_cluster': 6, 'best_independent': 6}},
+                    ctx['p']('watchlist_candidates.json'))
+            w.step_refresh(ctx)
+            wl = w.jload(os.path.join(tmp, 'watchlist.json'))['channels']
+            self.assertEqual(wl['UCnew1']['theme'], 'dark-dystopian-ambient')
+            self.assertNotIn('UCweak', wl)                 # bağımsız kanal < 3
+            self.assertNotIn('name:Some Channel', wl)      # kanal kimliği yok
+            self.assertFalse(wl['UCdone']['active'])
+            self.assertFalse(wl['UCquiet']['active'])
+            self.assertTrue(wl['UCback']['active'])
+            self.assertTrue(wl['UClive'].get('active', True))
+            r = w.jload(ctx['p']('refresh.json'))
+            self.assertEqual((r['active_before'], r['active_after']), (3, 3))
+            self.assertIn('UCnew1', ctx['watch'])
+
+    def test_one_big_cluster_does_not_fill_the_list(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            w.jdump({'channels': {}, 'theme_status': {}}, os.path.join(tmp, 'watchlist.json'))
+            ctx = ctx_for(tmp, max_add=6)
+            cand = {f'UCbig{i}': {'name': f'B{i}', 'patterns': ['big one'], 'best_cluster': 16, 'best_independent': 16} for i in range(10)}
+            cand.update({f'UCs{i}': {'name': f'S{i}', 'patterns': ['small one'], 'best_cluster': 3, 'best_independent': 3} for i in range(3)})
+            w.jdump(cand, ctx['p']('watchlist_candidates.json'))
+            w.step_refresh(ctx)
+            themes = list(w.jload(ctx['p']('refresh.json'))['added'].values())
+            self.assertEqual((themes.count('big-one'), themes.count('small-one')), (3, 3))   # temalar sırayla
+            ctx['args'].max_add = 40; ctx['args'].dry_run = True
+            w.jdump({'channels': {}, 'theme_status': {}}, os.path.join(tmp, 'watchlist.json'))
+            w.step_refresh(ctx)
+            themes = list(w.jload(ctx['p']('refresh.json'))['added'].values())
+            self.assertEqual(themes.count('big-one'), w.PER_THEME)                             # tema başına üst sınır
+
+    def test_dry_run_does_not_write(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = os.path.join(tmp, 'watchlist.json')
+            w.jdump({'channels': {}, 'theme_status': {}}, p)
+            ctx = ctx_for(tmp, dry_run=True)
+            w.jdump({'UCn': {'name': 'N', 'patterns': ['p q'], 'best_cluster': 3, 'best_independent': 3}}, ctx['p']('watchlist_candidates.json'))
+            w.step_refresh(ctx)
+            self.assertEqual(w.jload(p)['channels'], {})
+            self.assertIn('UCn', w.jload(ctx['p']('refresh.json'))['added'])
 
 
 if __name__ == '__main__':
