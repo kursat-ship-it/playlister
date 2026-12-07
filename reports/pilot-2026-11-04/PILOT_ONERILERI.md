@@ -2,7 +2,7 @@
 
 4 Kasım 2026 · Manus AI
 
-**Kapsam uyarısı (kullanıcının 4 Kasım 11:50 geri bildirimi):** Bu ilk pilot DJ/set başlığına ve aynı set için Spotify playlisti aramaya fazla dar odaklandı. İnsanların yazabileceği daha geniş ama anlamlı tema + tür/kullanım query’lerinin talebi ve playlist rekabeti birlikte test edilmedi. Bu nedenle aşağıdaki TONI BA ve DJ Luane adları güncel hedefe göre onaylı playlist önerileri değildir; broad/medium-tail search intent ayrıca incelenmelidir. Brandan Duke için aynı sete bağlı kullanıcı playlisti görülmüştür; düşük rekabetli fırsat olarak ele alınmamalıdır. Dokuz videoluk pilotun hataları ve yeni iş akışı [`retrospektifte`](../../docs/RETROSPEKTIF_2026-11-04.md) ve [`araştırma playbook’unda`](../../docs/RESEARCH_PLAYBOOK.md) belgelenmiştir.
+**Kapsam uyarısı (kullanıcının 4 Kasım 11:50 geri bildirimi):** Bu ilk pilot DJ/set başlığına ve aynı set için Spotify playlisti aramaya fazla dar odaklandı. İnsanların yazabileceği daha geniş ama anlamlı tema + tür/kullanım query’lerinin talebi ve playlist rekabeti birlikte test edilmedi. Bu nedenle aşağıdaki TONI BA ve DJ Luane adları güncel hedefe göre onaylı playlist önerileri değildir; broad/medium-tail search intent ayrıca incelenmelidir. Brandan Duke için aynı sete bağlı kullanıcı playlisti görülmüştür; düşük rekabetli fırsat olarak ele alınmamalıdır. Dokuz videoluk pilotun hataları ve yeni iş akışı [`retrospektifte`](../../docs/archive/RETROSPEKTIF_2026-11-04.md) ve [`araştırma playbook’unda`](../../docs/RESEARCH_PLAYBOOK.md) belgelenmiştir.
 
 ## Tarihsel set-led pilot adayları — güncel geniş arama hedefi doğrulanmamıştır
 

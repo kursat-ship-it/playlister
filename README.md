@@ -10,30 +10,24 @@ Sadece bir DJ’i tanıyanların arayacağı video başlıklarını playlist ad�
 
 ## Yeni ajan için başlangıç sırası
 
-1. Bu `README.md` — güncel amaç, proje durumu ve repo haritası.
-2. [`AGENTS.md`](AGENTS.md) — çalışma kuralları ve değiştirilemez sınırlar.
-3. [`docs/DECISIONS.md`](docs/DECISIONS.md) — kullanıcının kesin tercihleri ve güncel ürün kararı.
-4. [`docs/MVP_KAPSAMI.md`](docs/MVP_KAPSAMI.md) — ilk sürümün gereksinimleri ve kabul testleri.
-5. [`docs/RESEARCH_PLAYBOOK.md`](docs/RESEARCH_PLAYBOOK.md) — aday arama, query niyeti ve Spotify kontrol adımları.
-6. [`docs/RETROSPEKTIF_2026-11-04.md`](docs/RETROSPEKTIF_2026-11-04.md) — pilot hataları, erişim sorunları ve bunların düzeltmeleri.
-7. [`docs/ORGANIK_BUYUME.md`](docs/ORGANIK_BUYUME.md) — organik büyüyebilecek playlist bulma yöntemi (beş soru, başlık kuralı).
-8. [`docs/NEXT_RESEARCH_TASK.md`](docs/NEXT_RESEARCH_TASK.md) — elle yapılan theme-led Spotify kontrolünün görev ve teslim koşulları.
-9. [`docs/PROJE_PLANI.md`](docs/PROJE_PLANI.md) — ürün planı ve teknik varsayımlar.
-10. [`pilot/README.md`](pilot/README.md) — çalışan hattın adımları, tür profilleri ve testler.
-11. [`reports/pilot-2026-11-04/PILOT_ONERILERI.md`](reports/pilot-2026-11-04/PILOT_ONERILERI.md) — tarihsel pilot; güncel geniş-arama hedefini kanıtlamaz.
+1. [`AGENTS.md`](AGENTS.md) — çalışma kuralları ve sınırlar (okuma listesi orada).
+2. [`docs/DECISIONS.md`](docs/DECISIONS.md) — kullanıcının kesin tercihleri; en yeni karar geçerlidir.
+3. [`discovery/README.md`](discovery/README.md) — birincil haftalık keşif rutini.
+
+Gerektiğinde: [`docs/RESEARCH_PLAYBOOK.md`](docs/RESEARCH_PLAYBOOK.md) (Spotify kontrolü, kart şeması), [`docs/ORGANIK_BUYUME.md`](docs/ORGANIK_BUYUME.md) (yöntem), [`docs/MVP_KAPSAMI.md`](docs/MVP_KAPSAMI.md) (4 Kasım gereksinimleri), [`pilot/README.md`](pilot/README.md) (tür profilli hat). Tarihsel: [`docs/archive/`](docs/archive/) ve [`reports/pilot-2026-11-04/PILOT_ONERILERI.md`](reports/pilot-2026-11-04/PILOT_ONERILERI.md).
 
 ## Kullanıcıdan gelen kapsam
 
 - Hedef kitle: İngilizce arama yapan, mümkün olduğunca geniş dinleyici kitlesi.
-- Başlangıç türleri: trip-hop, downtempo, techno, house, R&B, trap ve yakınları.
+- Başlangıç türleri: trip-hop, downtempo, techno, house, R&B, trap ve yakınları. 2026-12-07'den beri ana keşif tür sorgusu kullanmayan `discovery/` rutinidir.
 - Haftada yaklaşık beş **iyi** playlist operasyonel hedeftir; sistem kotayı doldurmak için zayıf fikir üretmez.
-- MVP yalnızca öneri verir. Playlisti kullanıcı dinleyip kendi hesabında oluşturur; Spotify’da otomatik yazma, submission veya ödeme akışı yoktur.
+- Fikirleri sistem önerir, müzik uygunluğuna kullanıcı dinleyerek karar verir. 2026-12-07'den beri kullanıcı istediğinde Claude önerilen playlisti kullanıcının hesabında açıp parça ekleyebilir (Composio Spotify); otomatik/izinsiz yazma, submission veya ödeme akışı yoktur.
 - Kullanıcının başarılı `ROOFTOP LOUNGE - Cool Music` listesi bağlam örneğidir; geçmişteki başarının belirli anahtar kelime, sıra veya YouTube kaynağından geldiği kanıtlanmış değildir.
 
 ## Repo düzeni
 
 - `discovery/`: haftalık keşif rutini (`weekly.py`, `watchlist.json`, Spotify arama betiği); bkz. [`discovery/README.md`](discovery/README.md).
-- `docs/`: güncel kararlar, gereksinimler, araştırma playbook’u, retrospektif ve proje planı.
+- `docs/`: güncel kararlar, gereksinimler, araştırma playbook’u ve yöntem; eski plan/retrospektif/görev `docs/archive/` altında.
 - `reports/<tarih>/`: kullanıcıya sunulan tarihli araştırma sonuçları.
 - `data/<tarih>/`: aynı araştırmanın ham/yapılandırılmış kayıtları; ilgili `README.md` veri dosyalarının statüsünü açıklar.
 - `pilot/`: Python hattı (API anahtarı yok; `yt-dlp` + herkese açık autocomplete). `suggest → yt_scan → score → comments → rising → opportunities`. Kendi verisini `pilot/data/` altında tutar; bu, elle yapılan araştırmaların `data/` klasöründen ayrıdır.
@@ -41,6 +35,7 @@ Sadece bir DJ’i tanıyanların arayacağı video başlıklarını playlist ad�
 ## Hızlı başlangıç
 
 ```bash
+python3 discovery/weekly.py                      # birincil: tür sorgusuz haftalık keşif (bkz. discovery/README.md)
 cd pilot
 ./run_daily.sh                 # downtempo / trip hop
 PROFILE=house ./run_daily.sh   # ayrıca: techno, rnb, trap
@@ -57,7 +52,7 @@ python3 -m unittest discover -s tests
 
 ## Proje durumu — 4 Kasım 2026
 
-Dokuz videoluk ilk pilot **set/DJ kimliklerine fazla yaslandı**; geniş, insanın arayabileceği tema sorgularında düşük rekabetli bir fırsat doğrulamadı. TONI BA ve DJ Luane, eski pilotun set-odaklı inceleme örnekleridir; yeni hedef için onaylanmış playlist adı değildir. Brandan Duke seti için aynı sete bağlı Spotify playlisti görülmüştür; düşük rekabetli aday değildir. Sonraki ajanın başlayacağı somut görev [`theme-led araştırma pilotu`](docs/NEXT_RESEARCH_TASK.md) dosyasında.
+Dokuz videoluk ilk pilot **set/DJ kimliklerine fazla yaslandı**; geniş, insanın arayabileceği tema sorgularında düşük rekabetli bir fırsat doğrulamadı. TONI BA ve DJ Luane, eski pilotun set-odaklı inceleme örnekleridir; yeni hedef için onaylanmış playlist adı değildir. Brandan Duke seti için aynı sete bağlı Spotify playlisti görülmüştür; düşük rekabetli aday değildir. O dönemki görev tanımı: [`docs/archive/NEXT_RESEARCH_TASK.md`](docs/archive/NEXT_RESEARCH_TASK.md).
 
 
 ## En son araştırma — 4 Kasım 2026

@@ -34,6 +34,9 @@ def main():
                 a[f"{src}_hits"] += 1
                 if pre not in a["prefixes"]: a["prefixes"].append(pre)
     day = datetime.date.today().isoformat()
-    json.dump({"date": day, "profile": profiles.name(), "raw": res, "agg": agg, "fails": fails}, open(f"{OUT}/suggest_{day}.json", "w"), indent=1)
+    out = {"date": day, "profile": profiles.name(), "agg": agg, "fails": fails}
+    if os.environ.get("SAVE_RAW"):   # per-prefix raw answers: no script reads them, so off by default (file ~2x smaller)
+        out["raw"] = res
+    json.dump(out, open(f"{OUT}/suggest_{day}.json", "w"), indent=1)
     print(f"prefixes={len(prefixes)} unique={len(agg)} yt_fails={fails}")
 if __name__ == "__main__": main()

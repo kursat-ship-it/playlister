@@ -26,7 +26,10 @@ def fetch(vid):
             i = y.extract_info(f"https://www.youtube.com/watch?v={vid}", download=False)
         raw[vid] = [{"text": c.get("text", ""), "likes": c.get("like_count")} for c in (i.get("comments") or [])]
     except Exception as ex:
-        print("comment err", vid, str(ex)[:150], file=sys.stderr); raw[vid] = None
+        msg = str(ex); print("comment err", vid, msg[:150], file=sys.stderr)
+        if not ("unavailable" in msg.lower() or "private" in msg.lower()):
+            return None      # transient error or bot check: not cached, a rerun tries again
+        raw[vid] = None
     json.dump(raw, open(CF, "w"))
     time.sleep(2 + random.random() * 2)
     return raw[vid]

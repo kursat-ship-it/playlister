@@ -151,6 +151,13 @@ class ProfilesAndPick(unittest.TestCase):
                "sunset deep house": a(1, 0, 1), "jazz mix": a(5, 5, 5), "deep house": a(1, 1, 1)}
         self.assertEqual(pick_candidates.pick(agg, profiles.title_re("house")), ["deep house mix", "deep house"])
 
+    def test_latin_script_kept_other_scripts_dropped(self):
+        self.assertTrue(rl.is_listening_query("música relajante mix"))
+        self.assertTrue(rl.is_listening_query("türkü downtempo"))
+        self.assertFalse(rl.is_listening_query("лофи музыка"))
+        self.assertFalse(rl.is_listening_query("लोफी गाने"))
+        self.assertIn("café", rl.tokens("Café Jazz Mix"))
+
 
 if __name__ == "__main__":
     unittest.main()

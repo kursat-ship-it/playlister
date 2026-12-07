@@ -2,14 +2,17 @@
 """Haftalık keşif rutini (tür sorgusu kullanmaz).
 
 Adımlar (hepsi ücretsiz, hesapsız):
-  1. rss      — watchlist.json kanallarının RSS akışından son yüklemeler, izlenme/gün.
+  1. rss      — watchlist.json kanallarının RSS akışından son yüklemeler, izlenme/gün. İzlenmeler
+                data/discovery/video_snapshots.csv'ye eklenir; bir sonraki turda hız ölçülür
+                (vpd_basis: 'measured' = iki gözlem arası fark, 'estimate' = views/yaş).
   2. outliers — watchlist kanallarında kanal medyanının çok üstünde izlenen yeni videolar
                 (yt-dlp flat /videos + RSS yayın tarihi). Zincirin tohumları buradan seçilir.
   3. chain    — tohum videoların yanındaki önerilen videolar (watch sayfası ytInitialData).
                 YouTube ~15 sayfadan sonra 429 verir: 12 sn bekleme, art arda 2 hatada durur
                 ve kalan tohumları chain_pending.json'a yazar (yedek yol: README).
   4. clusters — zincir + RSS başlıklarını parçalara ayırır; aynı başlık kalıbını kullanan
-                >=3 farklı kanal = "kopya kümesi" (yükselen tema işareti). Yeni kanallar
+                >=3 farklı kanal = "kopya kümesi" (yükselen tema işareti). Her kümeye risk
+                bayrağı eklenir (benzer adlı kanallar, AI ibaresi); eleme yapılmaz. Yeni kanallar
                 watchlist_candidates.json'a yazılır.
   5. suggest  — kümelerin kalıplarını YouTube ve Google ("spotify <kalıp>") otomatik
                 tamamlamasıyla doğrular.
@@ -18,7 +21,7 @@ Spotify rekabeti ayrıca: node spotify_search.js <queries.json> <out.json>
 Kullanım: python3 weekly.py [--date YYYY-MM-DD] [--seeds 15] [adım ...]
 Çıktı: ../data/discovery/<tarih>/
 """
-import argparse, collections, datetime, json, os, re, statistics, string, sys, time
+import argparse, collections, csv, datetime, json, os, re, statistics, sys, time
 import urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -37,13 +40,55 @@ def get(url, timeout=20):
 
 def jload(p, default=None):
     try:
-        return json.load(open(p))
+        with open(p) as f:
+            return json.load(f)
     except Exception:
         return default
 
 
 def jdump(o, p):
-    json.dump(o, open(p, 'w'), indent=1, ensure_ascii=False)
+    with open(p, 'w') as f:
+        json.dump(o, f, indent=1, ensure_ascii=False)
+
+
+# ---------------------------------------------------------------- snapshots (gerçek hız)
+SNAP_FIELDS = ['date', 'video_id', 'channel_id', 'views']
+
+
+def snap_append(path, today, rows):
+    """RSS izlenmelerini tarihli kayda ekler; aynı gün aynı video ikinci kez yazılmaz."""
+    new = not os.path.exists(path)
+    seen = set()
+    if not new:
+        with open(path, newline='') as f:
+            seen = {(r['date'], r['video_id']) for r in csv.DictReader(f)}
+    with open(path, 'a', newline='') as f:
+        w = csv.writer(f)
+        if new:
+            w.writerow(SNAP_FIELDS)
+        for r in rows:
+            if (today.isoformat(), r['id']) not in seen and r.get('views') is not None:
+                w.writerow([today.isoformat(), r['id'], r['cid'], r['views']])
+
+
+def snap_prev(path, today):
+    """video_id -> (tarih, izlenme): bugünden önceki en son gözlem."""
+    prev = {}
+    if not os.path.exists(path):
+        return prev
+    with open(path, newline='') as f:
+        for r in csv.DictReader(f):
+            d = datetime.date.fromisoformat(r['date'])
+            if d < today and (r['video_id'] not in prev or d > prev[r['video_id']][0]):
+                prev[r['video_id']] = (d, int(r['views']))
+    return prev
+
+
+def speed(views, age, prev, today):
+    """(vpd, temel): iki gözlem varsa ölçülen hız ('measured'), yoksa views/yaş ('estimate')."""
+    if prev and prev[1] <= views:
+        return round((views - prev[1]) / max((today - prev[0]).days, 1)), 'measured'
+    return round(views / age), 'estimate'
 
 
 # 1 ---------------------------------------------------------------- RSS
@@ -64,6 +109,7 @@ def step_rss(ctx):
     wl = ctx['watch']
     with ThreadPoolExecutor(8) as ex:
         res = dict(ex.map(rss_one, list(wl)))
+    prev = snap_prev(ctx['snap'], ctx['today'])
     rows = []
     for cid, vs in res.items():
         if isinstance(vs, dict):
@@ -71,8 +117,10 @@ def step_rss(ctx):
         for v in vs:
             age = max((ctx['today'] - datetime.date.fromisoformat(v['pub'])).days, 1)
             if age <= 30 and v['views']:
-                rows.append(dict(v, cid=cid, channel=wl[cid]['name'], theme=wl[cid].get('theme'), days=age, vpd=round(v['views'] / age)))
+                vpd, basis = speed(v['views'], age, prev.get(v['id']), ctx['today'])
+                rows.append(dict(v, cid=cid, channel=wl[cid]['name'], theme=wl[cid].get('theme'), days=age, vpd=vpd, vpd_basis=basis))
     rows.sort(key=lambda r: -r['vpd'])
+    snap_append(ctx['snap'], ctx['today'], [dict(v, cid=cid) for cid, vs in res.items() if isinstance(vs, list) for v in vs])
     jdump(res, ctx['p']('rss_raw.json'))
     jdump(rows, ctx['p']('rss_recent.json'))
     # tema özeti: son 30 gün toplam izlenme ve aktif kanal sayısı
@@ -81,7 +129,9 @@ def step_rss(ctx):
         t = th[r['theme']]; t['views'] += r['views']; t['channels'].add(r['channel']); t['videos'] += 1
     summ = sorted(({'theme': k, 'views_30d': v['views'], 'active_channels': len(v['channels']), 'videos_30d': v['videos']} for k, v in th.items()), key=lambda x: -x['views_30d'])
     jdump(summ, ctx['p']('theme_summary.json'))
-    print(f'[rss] {len(res)} kanal, {len(rows)} video (30 gün)')
+    errs = sum(1 for v in res.values() if isinstance(v, dict))
+    measured = sum(1 for r in rows if r['vpd_basis'] == 'measured')
+    print(f'[rss] {len(res)} kanal ({errs} hata), {len(rows)} video (30 gün), {measured} videoda ölçülen hız')
     for s in summ[:15]:
         print(f"   {s['theme']:28} {s['views_30d']:>9} izl  {s['active_channels']} kanal  {s['videos_30d']} video")
 
@@ -100,13 +150,20 @@ def flat_channel(cid, n=30):
 def step_outliers(ctx):
     rss = jload(ctx['p']('rss_raw.json'), {})
     extra = ctx['args'].extra_channels
+    done = {t for t, v in ctx['theme_status'].items() if v.get('status') in ('opened', 'closed')}
     cids = list(ctx['watch']) + [c for c in (jload(extra, {}) if extra else {})]
+    if not ctx['args'].include_done:
+        # açılmış/kapatılmış temaların kanalları tohum olmayacağı için yt-dlp ile hiç çekilmez (RSS izlemesi sürer)
+        skip = {c for c in cids if ctx['watch'].get(c, {}).get('theme') in done}
+        cids = [c for c in cids if c not in skip]
+        print(f'[outliers] {len(skip)} kanal atlandı (açılmış/kapalı tema), {len(cids)} kanal taranıyor')
     with ThreadPoolExecutor(8) as ex:
         flat = dict(ex.map(flat_channel, cids))
     jdump(flat, ctx['p']('channels_flat.json'))
     if not rss:
         with ThreadPoolExecutor(8) as ex:
             rss = dict(ex.map(rss_one, cids))
+    prev = snap_prev(ctx['snap'], ctx['today'])
     rows = []
     for cid, vids in flat.items():
         if isinstance(vids, dict):
@@ -121,12 +178,12 @@ def step_outliers(ctx):
             age = max((ctx['today'] - datetime.date.fromisoformat(r['pub'])).days, 1)
             if age > 21 or not r['views'] or dur.get(vid, 0) < 1200 or NOISE.search(r['title']):
                 continue
+            vpd, basis = speed(r['views'], age, prev.get(vid), ctx['today'])
             rows.append(dict(id=vid, title=r['title'], cid=cid, channel=ctx['watch'].get(cid, {}).get('name'), days=age,
-                             views=r['views'], vpd=round(r['views'] / age), median=med, ratio=round(r['views'] / max(med, 1), 1)))
+                             views=r['views'], vpd=vpd, vpd_basis=basis, median=med, ratio=round(r['views'] / max(med, 1), 1)))
     rows.sort(key=lambda r: -(min(r['ratio'], 50) * r['vpd']))
     jdump(rows, ctx['p']('outliers.json'))
     # Playlisti açılmış/kapatılmış temaların kanalları tohum olmaz (yoksa rutin aynı temaları yeniden bulur)
-    done = {t for t, v in ctx['theme_status'].items() if v.get('status') in ('opened', 'closed')}
     for r in rows:
         r['theme'] = ctx['watch'].get(r['cid'], {}).get('theme')
         r['theme_done'] = r['theme'] in done
@@ -136,10 +193,25 @@ def step_outliers(ctx):
     print(f'[outliers] {len(rows)} aday, {len(seeds)} tohum (açılmış/kapalı temalar hariç: {len(done)})')
     for r in rows[:15]:
         mark = '  [tema tamam]' if r['theme_done'] else ''
-        print(f"   x{r['ratio']:<6} {r['vpd']:>7}/g  {str(r['channel'])[:20]:20} | {r['title'][:80]}{mark}")
+        print(f"   x{r['ratio']:<6} {r['vpd']:>7}/g{'*' if r['vpd_basis'] == 'measured' else ' '} {str(r['channel'])[:20]:20} | {r['title'][:80]}{mark}")
 
 
 # 3 ---------------------------------------------------------------- chain
+def browse_id(o):
+    """lockupViewModel içindeki ilk kanal kimliği (UC...)."""
+    if isinstance(o, dict):
+        b = o.get('browseId')
+        if isinstance(b, str) and b.startswith('UC'):
+            return b
+        o = list(o.values())
+    if isinstance(o, list):
+        for v in o:
+            b = browse_id(v)
+            if b:
+                return b
+    return None
+
+
 def related(vid):
     h = get(f'https://www.youtube.com/watch?v={vid}&hl=en&gl=US').decode('utf-8', 'ignore')
     m = re.search(r'var ytInitialData = (\{.*?\});</script>', h)
@@ -152,9 +224,8 @@ def related(vid):
             if 'lockupViewModel' in o:
                 l = o['lockupViewModel']; md = l.get('metadata', {}).get('lockupMetadataViewModel', {})
                 parts = [p.get('text', {}).get('content') for r in md.get('metadata', {}).get('contentMetadataViewModel', {}).get('metadataRows', []) for p in r.get('metadataParts', [])]
-                cid = re.search(r'"browseId": "(UC[\w-]{22})"', json.dumps(l))
                 if 'VIDEO' in (l.get('contentType') or ''):
-                    out.append(dict(id=l.get('contentId'), title=md.get('title', {}).get('content'), meta=parts, cid=cid.group(1) if cid else None))
+                    out.append(dict(id=l.get('contentId'), title=md.get('title', {}).get('content'), meta=parts, cid=browse_id(l)))
                 return
             for v in o.values():
                 walk(v)
@@ -220,21 +291,52 @@ def segments(title):
     return segs
 
 
+AI_HINT = re.compile(r'\bA\.?I\.?\b|\bsuno\b|\budio\b|ai[- ]generated|ai music|artificial intelligence', re.I)
+FAMILY_STOP = {'the', 'music', 'radio', 'official', 'channel', 'tv', 'records', 'recordings', 'vibes', 'mix', 'mixes', 'playlist',
+               'playlists', 'sounds', 'sound', 'studio', 'hub', 'world', 'lounge', 'beats', 'cafe', 'café', 'club', 'fm'}
+
+
+def family(name):
+    """Kanal adının kaba 'aile' anahtarı: 'Jazz Noir Radio' ile 'Jazz Noir Vibes' aynı aileye düşer."""
+    w = [x for x in re.sub(r'[^\w ]+', ' ', (name or '').lower()).split() if x not in FAMILY_STOP]
+    return ' '.join(w[:2]) or (name or '').lower()
+
+
+def risk_flags(d):
+    """Küme için uyarı bayrakları. Eleme değil: kanalın bağımsızlığını/AI üretimini elle kontrol etmeye yönlendirir."""
+    fams = {family(n) for n in d['channels'].values()}
+    risk = []
+    if len(fams) < len(d['channels']):
+        risk.append('benzer adlı kanallar (aynı operatör olabilir)')
+    if d['ai']:
+        risk.append(f"{len(d['ai'])} kanalda AI ibaresi")
+    return {'independent_channels': len(fams), 'ai_hint_channels': len(d['ai']), 'risk': risk}
+
+
 def step_clusters(ctx):
     chain = jload(ctx['p']('chain.json'), {}) or {}
     rss = jload(ctx['p']('rss_recent.json'), []) or []
-    vids = [dict(title=x['title'], cid=x['cid'], channel=(x['meta'] or [''])[0], views=x['meta'][1] if len(x['meta']) > 1 else '', age=next((m for m in x['meta'] if m and 'ago' in m), ''))
-            for lst in chain.values() for x in (lst or []) if x.get('cid')]
+    vids = []
+    for lst in chain.values():
+        for x in lst or []:
+            if not x.get('cid'):
+                continue
+            meta = [m for m in (x.get('meta') or []) if m]
+            vids.append(dict(title=x.get('title') or '', cid=x['cid'], channel=meta[0] if meta else '', views=meta[1] if len(meta) > 1 else '',
+                             age=next((m for m in meta if 'ago' in m), '')))
     vids += [dict(title=r['title'], cid=r['cid'], channel=r['channel'], views=r['views'], age=f"{r['days']}d") for r in rss]
-    seg = collections.defaultdict(lambda: {'channels': {}, 'examples': []})
+    seg = collections.defaultdict(lambda: {'channels': {}, 'examples': [], 'ai': set()})
     for v in vids:
         if NOISE.search(v['title'] or ''):
             continue
         for s in set(segments(v['title'])):
             seg[s]['channels'][v['cid']] = v['channel']
+            if AI_HINT.search(f"{v['title']} {v['channel']}"):
+                seg[s]['ai'].add(v['cid'])
             if len(seg[s]['examples']) < 5:
                 seg[s]['examples'].append(f"{v['channel']} | {v['views']} | {v['age']} | {v['title'][:90]}")
-    clusters = sorted(({'pattern': s, 'n_channels': len(d['channels']), 'channels': list(d['channels'].values()), 'examples': d['examples']}
+    clusters = sorted(({'pattern': s, 'n_channels': len(d['channels']), 'channels': list(d['channels'].values()), 'examples': d['examples'],
+                        **risk_flags(d)}
                        for s, d in seg.items() if len(d['channels']) >= 3), key=lambda c: -c['n_channels'])
     jdump(clusters, ctx['p']('clusters.json'))
     watch = ctx['watch']
@@ -248,7 +350,8 @@ def step_clusters(ctx):
     jdump(cand, ctx['p']('watchlist_candidates.json'))
     print(f'[clusters] {len(clusters)} kalıp (>=3 kanal), {len(cand)} yeni aday kanal')
     for c in clusters[:25]:
-        print(f"   {c['n_channels']:>2} kanal | {c['pattern']}")
+        flag = f"  [risk: {', '.join(c['risk'])}]" if c['risk'] else ''
+        print(f"   {c['n_channels']:>2} kanal ({c['independent_channels']} bağımsız) | {c['pattern']}{flag}")
 
 
 # 5 ---------------------------------------------------------------- suggest
@@ -287,9 +390,10 @@ def main():
     ap.add_argument('--out', default=os.path.join(HERE, '..', 'data', 'discovery'))
     a = ap.parse_args()
     out = os.path.join(a.out, a.date); os.makedirs(out, exist_ok=True)
-    wl = json.load(open(os.path.join(HERE, 'watchlist.json')))
+    with open(os.path.join(HERE, 'watchlist.json')) as f:
+        wl = json.load(f)
     ctx = dict(args=a, today=datetime.date.fromisoformat(a.date), watch=wl['channels'], theme_status=wl.get('theme_status', {}),
-               p=lambda f: os.path.join(out, f))
+               p=lambda f: os.path.join(out, f), snap=os.path.join(a.out, 'video_snapshots.csv'))
     for s in a.steps:
         STEPS[s](ctx)
 

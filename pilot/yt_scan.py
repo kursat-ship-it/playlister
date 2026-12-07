@@ -43,7 +43,7 @@ def detail(vid):
     with lock:
         if vid in cache: return cache[vid]
     if BLOCKED.is_set(): return None
-    info = None
+    info, permanent = None, False
     for a in range(3):
         try:
             with yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True, "skip_download": True,
@@ -60,9 +60,11 @@ def detail(vid):
                     blocked_ids.add(vid)
                     if len(blocked_ids) >= BLOCK_LIMIT: BLOCKED.set()
                 return None
-            if "unavailable" in msg.lower() or "private" in msg.lower(): break
+            if "unavailable" in msg.lower() or "private" in msg.lower(): permanent = True; break
             time.sleep(3 * (a + 1))
     time.sleep(0.3 + random.random() * 0.4)
+    if info is None and not permanent:
+        return None          # transient error (network, 5xx): not cached, so a rerun the same day tries again
     with lock:
         cache[vid] = info
     return info

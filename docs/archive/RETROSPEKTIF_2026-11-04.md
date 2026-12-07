@@ -1,5 +1,7 @@
 # İlk pilot retrospektifi — 4 Kasım 2026
 
+> **Arşiv (2026-12-07):** tarihsel kayıt; her turda okunmaz. Güncel kurallar `AGENTS.md` ve `docs/DECISIONS.md` içindedir.
+
 ## Özet
 
 Dokuz farklı yakın dönem YouTube seti tarandı. Faydalı sonuç: kaynak metriklerini tarih/süre/gözlem anıyla kaydetme, exact set ile genel komşuları ayırma ihtiyacı ortaya çıktı. Ancak pilot ilk haliyle kullanıcının asıl ürün hedefini yeterince karşılamadı: aramaları DJ/set adı çevresinde fazla dar tuttu ve daha geniş, gerçek dinleme ihtiyacına yönelik query’lerin potansiyelini Spotify playlist rekabetiyle sistematik biçimde karşılaştırmadı. **TONI BA** ve **DJ Luane** eski set-led örnekleridir; bu yeni hedefe göre doğrulanmış playlist fırsatı değildir. **Brandan Duke** için aynı setle ilişkilendirilmiş bir Spotify kullanıcı playlisti bulundu; düşük rekabetli kısa listeden çıkarılmalıdır.

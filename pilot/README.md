@@ -90,3 +90,11 @@ Result: 19 videos × ~15 tracks (284, all Deezer-verified) + Seven Beats real tr
 
 ## Not included
 `.venv/`, `__pycache__/`, `*.log`/`*.err`, `data/deezer_cache.json` (API cache, regenerable).
+
+## 2026-12-07 bakım notları
+
+- `suggest.py` prefix başına ham cevapları artık yazmaz (hiçbir betik okumuyordu); gerekirse `SAVE_RAW=1`.
+- `yt_scan.py` ve `comments.py` geçici hatayı (ağ, 5xx, bot kontrolü) önbelleğe yazmaz; yalnız `private`/`unavailable` videolar kalıcı boş kaydedilir. Aynı gün yeniden çalıştırma eksikleri tamamlar.
+- `score.py` boş `searches.json`'da anlaşılır mesajla durur; `clamp` `radar_lib`'den gelir.
+- `radar_lib`: ASCII yerine Latin alfabesi kabul edilir (café, música, türkü); başka alfabeler elenir. Bağlam kelimelerinin sıralaması her çalıştırmada aynıdır.
+- Tracklist ayrıştırma tek yerde: `tracklists_lib.py` (`tracklists_parse.py` ve `tracklists_report.py` kullanır, `exec` yok). Deezer doğrulaması tek yerde: `seeds_lib.py`.

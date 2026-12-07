@@ -1,6 +1,8 @@
 # Sonraki görev — theme-led arama niyeti pilotu
 
-Durum: yeni araştırma için hazır. Önce [`README.md`](../README.md), [`AGENTS.md`](../AGENTS.md), [`DECISIONS.md`](DECISIONS.md), [`MVP_KAPSAMI.md`](MVP_KAPSAMI.md), [`RESEARCH_PLAYBOOK.md`](RESEARCH_PLAYBOOK.md) ve [`RETROSPEKTIF_2026-11-04.md`](RETROSPEKTIF_2026-11-04.md) oku.
+> **Arşiv (2026-12-07):** tarihsel kayıt; her turda okunmaz. Güncel kurallar `AGENTS.md` ve `docs/DECISIONS.md` içindedir.
+
+Durum: yeni araştırma için hazır. Önce [`README.md`](../../README.md), [`AGENTS.md`](../../AGENTS.md), [`DECISIONS.md`](../DECISIONS.md), [`MVP_KAPSAMI.md`](../MVP_KAPSAMI.md), [`RESEARCH_PLAYBOOK.md`](../RESEARCH_PLAYBOOK.md) ve [`RETROSPEKTIF_2026-11-04.md`](RETROSPEKTIF_2026-11-04.md) oku.
 
 ## Amaç
 

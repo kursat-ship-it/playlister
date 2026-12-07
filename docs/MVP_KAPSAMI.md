@@ -1,5 +1,7 @@
 # Playlister MVP Kapsamı v0.3
 
+> **7 Aralık 2026 notu:** Bu belge 4 Kasım kapsamıdır. Daha yeni kararlar [`DECISIONS.md`](DECISIONS.md) içindedir ve çeliştiği yerde onlar geçerlidir: kullanıcı istediğinde Spotify'da liste açma/parça ekleme, `/search/<sorgu>/playlists` adresinin `Playlists` sekmesine eşdeğer sayılması, tür sorgusuz `discovery/` rutini. `pilot/score.py` skoru yalnız sorguları kendi içinde sıralamak için iç yardımcıdır; kullanıcıya fırsat puanı olarak sunulmaz.
+
 Son güncelleme: 4 Kasım 2026
 
 ## 1. Ürün amacı
@@ -38,7 +40,7 @@ Her gerçekçi query şu UI akışıyla tek tek incelenir:
 4. Yalnız bu sekmedeki görünür playlist kartlarını oku; mümkünse en yakın rakibin sahip/açıklama/içerik sayfasını aç.
 5. Query, tıklama/yükleme durumu, gözlem zamanı, locale/market, oturum bağlamı ve görülen playlistleri kaydet.
 
-`All` görünümü, filtreli URL’yi doğrudan açmak, web araması/snippet veya playlist adıyla benzer başka bir YouTube videosu bu kontrolün yerine geçmez. `Loading`, blank, consent/timeout veya sonuç/sekme yüklenememesi `access_issue` olur; “sonuç yok” ya da “rekabet yok” değildir. Oturumsuz bulut Spotify sonuçları kullanıcının hesabı/ülkesiyle aynı değildir.
+`All` görünümü, web araması/snippet veya playlist adıyla benzer başka bir YouTube videosu bu kontrolün yerine geçmez. `Loading`, blank, consent/timeout veya sonuç/sekme yüklenememesi `access_issue` olur; “sonuç yok” ya da “rekabet yok” değildir. Oturumsuz bulut Spotify sonuçları kullanıcının hesabı/ülkesiyle aynı değildir.
 
 Durum alanları tutarlı olsun: query düzeyinde `query_status=completed` yalnızca sorgu girilip sonuç yüklendikten ve `Playlists` sekmesine tıklanıp görünen kartlar (kart yoksa boş liste) kaydedildikten sonra verilir; akış tamamlanamazsa `query_status=access_issue`. Aday düzeyinde planlanan tüm sorgular tamamlandıysa `query_coverage=complete`, bazıları tamamlandıysa `partial`, hiçbiri tamamlanmadıysa `unknown` kullanılır. `completed` ve boş görünür kart listesi, yalnız o query/oturum için “görünen playlist eşleşmesi yok” demektir.
 
@@ -56,7 +58,7 @@ Her kart şunları içerir: kaynak URL’si, video tarihi/süresi ve ham views/l
 
 ## 8. Kapsam dışı
 
-- Spotify’da playlist oluşturma, güncelleme, parça ekleme/çıkarma veya kullanıcı hesabına giriş.
+- Kullanıcı istemeden Spotify’da playlist oluşturma, güncelleme, parça ekleme/çıkarma (istek üzerine yapılabilir: 7 Aralık kararı).
 - Tam otomatik tracklist/parça eşleme veya ses indirme/tanıma.
 - Artist submission, ödeme, otomatik editoryal başvuru veya küratörlük kararı.
 - Geniş ölçekli scraping, sürekli Spotify ranking izlemesi, 7/24 scheduler veya performans dashboard’u.
@@ -83,4 +85,4 @@ Her kart şunları içerir: kaynak URL’si, video tarihi/süresi ve ham views/l
 
 Başarılı örnek: [ROOFTOP LOUNGE - Cool Music](https://open.spotify.com/playlist/76z1G3i9oZJr5eTT0rQFl5). Kullanıcı profili: [public profile](https://open.spotify.com/user/97w1e30bt9avssp4gsls5i7lr); 97 liste sayısı tarihli bir gözlemdir, tam envanter olarak kullanılmaz.
 
-Kullanıcı tercihleri [`DECISIONS.md`](DECISIONS.md), uygulama adımları [`RESEARCH_PLAYBOOK.md`](RESEARCH_PLAYBOOK.md), ilk pilot hataları [`RETROSPEKTIF_2026-11-04.md`](RETROSPEKTIF_2026-11-04.md) ve tarihsel pilot çıktısı [`reports/pilot-2026-11-04/PILOT_ONERILERI.md`](../reports/pilot-2026-11-04/PILOT_ONERILERI.md) içindedir.
+Kullanıcı tercihleri [`DECISIONS.md`](DECISIONS.md), uygulama adımları [`RESEARCH_PLAYBOOK.md`](RESEARCH_PLAYBOOK.md), ilk pilot hataları [`RETROSPEKTIF_2026-11-04.md`](archive/RETROSPEKTIF_2026-11-04.md) ve tarihsel pilot çıktısı [`reports/pilot-2026-11-04/PILOT_ONERILERI.md`](../reports/pilot-2026-11-04/PILOT_ONERILERI.md) içindedir.

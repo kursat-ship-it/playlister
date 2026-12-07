@@ -1,6 +1,6 @@
 # Araştırma playbook’u — aranabilir niyet ve Spotify rekabeti
 
-Bu rehber bir keşif oturumu veya aday bazlı manuel pilot içindir. Her araştırmacı aynı adımları, belirsizliği gizlemeden uygular. Kullanıcı tercihleri için önce [`DECISIONS.md`](DECISIONS.md), pilot hataları için [`RETROSPEKTIF_2026-11-04.md`](RETROSPEKTIF_2026-11-04.md) okunmalıdır.
+Bu rehber bir keşif oturumu veya aday bazlı manuel pilot içindir. Her araştırmacı aynı adımları, belirsizliği gizlemeden uygular. Kullanıcı tercihleri için önce [`DECISIONS.md`](DECISIONS.md), 4 Kasım pilot hataları gerekirse [`archive/RETROSPEKTIF_2026-11-04.md`](archive/RETROSPEKTIF_2026-11-04.md) içindedir.
 
 ## 1. Adayı DJ isminden değil dinleme ihtiyacından kur
 
@@ -50,7 +50,7 @@ Her gerçekçi query’yi ayrı kontrol et:
 
 `query_status` sözlüğünü şu şekilde kullan: `completed` = sorgu kutuya girildi, sonuçlar yüklendi, `Playlists` sekmesi tıklandı ve görünür kartlar kaydedildi (kart çıkmadıysa `visible_results=[]`); `access_issue` = sayfa/sonuç/sekme prosedürü tamamlanamadı. Query paketi için aday düzeyi `query_coverage=complete` (planlananların tümü completed), `partial` (bazıları completed, bazıları access_issue), `unknown` (hiçbiri completed) olur. Yüklü boş sonuç `completed` sayılır, ama yalnızca o query’nin görünür sonucunu açıklar; katalog yokluğu kanıtı değildir.
 
-Doğrudan `/playlists` URL’siyle açmak, dış web snippet’i veya search result page’den playlist sayfası okumak **tek başına** doğru prosedürün kanıtı değildir. Sonuç sayfasının ülke ve oturum bağlamı kullanıcının hesabıyla aynı olmayabilir; örneğin oturumsuz sandbox locale’si kullanıcı hesabı değildir.
+Doğrudan `open.spotify.com/search/<sorgu>/playlists` adresini açmak 1–4. adımlara eşdeğerdir (2026-12-07 testi: aynı adres, aynı kartlar; `DECISIONS.md`). Otomatik kontrol `discovery/spotify_search.js` ile yapılır ve her sorgu için `status`, zaman, locale, oturum ve kartları (Spotify'ın kendi listeleri `spotify_owned` ile ayrılmış) kaydeder. Dış web snippet’i bu kontrolün yerine geçmez. Sonuç sayfasının ülke ve oturum bağlamı kullanıcının hesabıyla aynı olmayabilir; örneğin oturumsuz sandbox locale’si kullanıcı hesabı değildir.
 
 ### Kart sınıflandırması
 
@@ -88,7 +88,7 @@ Sadece kontrol edilen, başarıyla yüklenmiş sorguların görünür sonuçlar�
 
 `candidate_id`, `source_url`, `published_at`, `observed_at`, `genre`, `opportunity_type`, `listening_need`, `recommended_name`, `name_rationale`, `queries[]` (query, intent tier, input/click/load status, context, timestamp), `demand_proxies[]` (metric, source, time, scope), `spotify_search_volume=unknown/not available`, `playlist_results[]` (title, url, owner, class, evidence), `competition_summary`, `tracklist_status` (`creator_provided`, `third_party`, `partial_attribution`, `unknown`), `own_playlist_overlap`, `limitations`, `verdict`, `confidence`.
 
-`confidence` kaynak/kanıt kalitesini anlatır, başarı olasılığı değildir. İnsanların dinleme kararını sistem vermez; Spotify’da liste oluşturulmaz.
+`confidence` kaynak/kanıt kalitesini anlatır, başarı olasılığı değildir. İnsanların dinleme kararını sistem vermez; Spotify’da liste yalnız kullanıcı istediğinde açılır.
 
 ## 7. Kontrol listesi (yeni ajanın self-review’ı)
 

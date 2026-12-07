@@ -1,5 +1,7 @@
 # Playlister — Keşif radarı planı v0.3
 
+> **Arşiv (2026-12-07):** tarihsel kayıt; her turda okunmaz. Güncel kurallar `AGENTS.md` ve `docs/DECISIONS.md` içindedir.
+
 4 Kasım 2026 · Hazırlayan: Manus AI
 
 Playlister’ın ilk sürümü, yeni YouTube set/mix videolarını keşif kaynağı olarak kullanıp **İngilizce dinleyicinin yazabileceği geniş ama anlaşılır playlist arama niyetlerini** bulacak; bu niyetlerin Spotify’da görünür güçlü karşılıklarını da kontrol edecek. DJ/set adını tek başına arama hacmi gibi kullanmayacak. Sistem öneri verir; playlisti kullanıcı kendi hesabında oluşturur. Haftada yaklaşık 5 iyi seçim kapasite hedefidir, kalite eşiğini düşürme kotası değildir.
@@ -112,7 +114,7 @@ Başlangıç sıklığı önerisi kaynak kanalları günde birkaç kez, yeni kan
 
 ## 11. Pilot ve öğrenme döngüsü
 
-Öneri formatı küçük bir manuel pilotla test edildi. 4 Kasım 2026’da dokuz farklı video incelendi; ilk tur DJ/set-led başlıklara fazla dar odaklandı ve kullanıcı daha genel, aranabilir niyetleri öncelememiz gerektiğini belirtti. TONI BA ve DJ Luane yeni theme-led query’lerle kontrol edilmiş kazanan fırsatlar değildir. Spotify kontrol yöntemi düzeltildikten sonra üç UI query’si ayrıca tekrarlandı. Güncel kapsam, pilot hataları ve erişim sınırlamaları [retrospektifte](RETROSPEKTIF_2026-11-04.md) ve [pilot raporunda](../reports/pilot-2026-11-04/PILOT_ONERILERI.md) bulunur. Bu tek tur haftalık üretim veya başarı kanıtı değildir. Sonraki denemede kanıtı yeterli theme-led ve query-first kısa liste sunulur; yaklaşık 5 seçim hedeflenebilir veya daha azı kabul edilir.
+Öneri formatı küçük bir manuel pilotla test edildi. 4 Kasım 2026’da dokuz farklı video incelendi; ilk tur DJ/set-led başlıklara fazla dar odaklandı ve kullanıcı daha genel, aranabilir niyetleri öncelememiz gerektiğini belirtti. TONI BA ve DJ Luane yeni theme-led query’lerle kontrol edilmiş kazanan fırsatlar değildir. Spotify kontrol yöntemi düzeltildikten sonra üç UI query’si ayrıca tekrarlandı. Güncel kapsam, pilot hataları ve erişim sınırlamaları [retrospektifte](RETROSPEKTIF_2026-11-04.md) ve [pilot raporunda](../../reports/pilot-2026-11-04/PILOT_ONERILERI.md) bulunur. Bu tek tur haftalık üretim veya başarı kanıtı değildir. Sonraki denemede kanıtı yeterli theme-led ve query-first kısa liste sunulur; yaklaşık 5 seçim hedeflenebilir veya daha azı kabul edilir.
 
 Kullanıcının geri bildirimi “seçtim / seçmedim” ve kısa gerekçeden oluşur: talep zayıf, resmi rakip var, müzik uygun değil, isim fazla genel, mevcut listeme benziyor, hazırlaması zor veya zamanlama kaçtı. Bunlar ilk kuralların iyileştirilmesinde kullanılabilir; tek başarılı örnekten öğrenilmiş model veya doğrulanmış genre ağırlıkları varmış gibi davranılmaz.
 
@@ -130,7 +132,7 @@ Büyüme haftalık üretim hızından daha uzun sürede değerlendirilir. Roofto
 
 **Aşama 4 — yalnız ihtiyaç ve izin varsa geliştirme:** YouTube-only analitik göstergeler, yeni kaynaklar ve daha iyi öneri açıklamaları. Otomatik playlist oluşturma veya submission yönetimi bu yol haritasının taahhüdü değildir; ayrı kullanıcı talebi gerektirir.
 
-Kısa teknik gereksinimler ve test edilebilir kabul koşulları [MVP kapsamı](MVP_KAPSAMI.md) belgesinde tutulur. Bütçe henüz verilmedi; uygulama barındırması ve ücretli veri/model hizmetleri kullanmadan önce maliyet seçimi netleştirilecek. Manuel ilk aday denemesi için kullanıcıdan masaüstü cihazı veya Spotify yazma yetkisi istenmeyecek.
+Kısa teknik gereksinimler ve test edilebilir kabul koşulları [MVP kapsamı](../MVP_KAPSAMI.md) belgesinde tutulur. Bütçe henüz verilmedi; uygulama barındırması ve ücretli veri/model hizmetleri kullanmadan önce maliyet seçimi netleştirilecek. Manuel ilk aday denemesi için kullanıcıdan masaüstü cihazı veya Spotify yazma yetkisi istenmeyecek.
 
 ## References
 
