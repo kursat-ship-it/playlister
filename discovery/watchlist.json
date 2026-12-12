@@ -1687,6 +1687,43 @@
    "status": "closed",
    "date": "2026-12-12",
    "note": "crowded"
+  },
+  "bedroom-rnb-after-hours": {
+   "status": "opened",
+   "date": "2026-12-13",
+   "playlist": "5IdMFjWHlmcLA4xHiAgnOx",
+   "note": "Bedroom R&B After Hours | Dark Romance Playlist; 10+ YT channels, top 269k"
+  },
+  "muted-trumpet-jazz": {
+   "status": "opened",
+   "date": "2026-12-13",
+   "playlist": "5RTcpjr6lGbhjJ5r5FLDPA",
+   "note": "trial; LUMENLANE 1960s series, SP competitors <=1.3k"
+  },
+  "tumblr-core": {
+   "status": "closed",
+   "date": "2026-12-13",
+   "note": "2014 tumblr lists 207k/52k/43k"
+  },
+  "y2k-radio": {
+   "status": "closed",
+   "date": "2026-12-13",
+   "note": "Spotify official Y2K Radio"
+  },
+  "haryanvi-playlist": {
+   "status": "closed",
+   "date": "2026-12-13",
+   "note": "206k/169k competitors"
+  },
+  "global-village-coffeehouse": {
+   "status": "closed",
+   "date": "2026-12-13",
+   "note": "Spotify mix + 8.5k/7.1k"
+  },
+  "instagram-trending-lofi-mashup": {
+   "status": "closed",
+   "date": "2026-12-13",
+   "note": "Bollywood mashups, generic"
   }
  }
 }
