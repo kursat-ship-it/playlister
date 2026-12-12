@@ -1,0 +1,2195 @@
+[
+ {
+  "seed": "BUOACaLEvCE",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=BUOACaLEvCE&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "YpS4JxxGS3c",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=YpS4JxxGS3c&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "1B3U11W3xdE",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=1B3U11W3xdE&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "Tb0qsA7g41M",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=Tb0qsA7g41M&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "Yik-fSJzdVs",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=Yik-fSJzdVs&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "eaeqrjBuin0",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=eaeqrjBuin0&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "O3biI7Tf9u4",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=O3biI7Tf9u4&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "4CiQYAyZo0g",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=4CiQYAyZo0g&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "dYNgGmBCQIA",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=dYNgGmBCQIA&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "MTv_-6zEpHY",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=MTv_-6zEpHY&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "SzsDLUuVakk",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=SzsDLUuVakk&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "UD0SBbrWSbw",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=UD0SBbrWSbw&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "2dfnjQ5mJfo",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=2dfnjQ5mJfo&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "jZ22xqMHd1w",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=jZ22xqMHd1w&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "lkLjqgwsbZU",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=lkLjqgwsbZU&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "9CvLchU-Jno",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=9CvLchU-Jno&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "xKXAG-ztftc",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=xKXAG-ztftc&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "dyhnbZ35CuI",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=dyhnbZ35CuI&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "PsAXLnWlgNQ",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=PsAXLnWlgNQ&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "ykS0e4jHg_M",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=ykS0e4jHg_M&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "oR8CdieCdRI",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=oR8CdieCdRI&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "SoCPqD3SvAw",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=SoCPqD3SvAw&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "zCD46hm0Phc",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=zCD46hm0Phc&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "s8xje00k6Lw",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=s8xje00k6Lw&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "FF9ulAG-Nbk",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=FF9ulAG-Nbk&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "iFmQxeSgSTc",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=iFmQxeSgSTc&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "aSUmmDCV888",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=aSUmmDCV888&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "uOKBpNP4XZY",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=uOKBpNP4XZY&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "zKcdcVsb04g",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=zKcdcVsb04g&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "HOJhD_uq0YQ",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=HOJhD_uq0YQ&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "kJSWMOhTzZI",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=kJSWMOhTzZI&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "u4tXtAEuQ1g",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=u4tXtAEuQ1g&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "wf2JjLawJSA",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=wf2JjLawJSA&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "6Fl5Ji2vAEU",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=6Fl5Ji2vAEU&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "WMQxG8hizCw",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=WMQxG8hizCw&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "VtEaTpOShJg",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=VtEaTpOShJg&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "KMSINd6Kzfk",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=KMSINd6Kzfk&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "y87atGIk4Y8",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=y87atGIk4Y8&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "jWmLFarHKsU",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=jWmLFarHKsU&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "vHYBasHg1sw",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=vHYBasHg1sw&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "s6ODuRAzX_Y",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=s6ODuRAzX_Y&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "RsE7coymMao",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=RsE7coymMao&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "-DuZBgL-b1E",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=-DuZBgL-b1E&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "Eu7Z8LBQ0J8",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=Eu7Z8LBQ0J8&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "dyb__lcslJs",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=dyb__lcslJs&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "poCJiHoySKU",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=poCJiHoySKU&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "OKdcBUSRaSU",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=OKdcBUSRaSU&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "8CNHfnkhOak",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=8CNHfnkhOak&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "G4g6CuDEu0E",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=G4g6CuDEu0E&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "VYujfu46Gu8",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=VYujfu46Gu8&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "GtV_EhY2S3U",
+  "tool": "TinyFish run_web_automation",
+  "arguments": {
+   "url": "https://www.youtube.com/watch?v=GtV_EhY2S3U&hl=en&gl=US",
+   "goal": "Do not play or interact with the video. If a cookie consent dialog appears, dismiss it. Read the list of recommended/related videos shown next to or below the main video (\"Up next\"). Scroll the sidebar once if needed. Return up to 20 recommended videos as JSON with fields: video_id (the v= parameter of the link), title, channel_name, views_text, age_text. Do not click any video.",
+   "browser_profile": "lite",
+   "agent_config": {
+    "max_duration_seconds": 300
+   },
+   "output_schema": {
+    "type": "object",
+    "required": [
+     "videos"
+    ],
+    "properties": {
+     "videos": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "video_id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "channel_name": {
+         "type": "string"
+        },
+        "views_text": {
+         "type": "string"
+        },
+        "age_text": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "key": "probe:activity:sleeping",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"for sleeping\" -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-28T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:activity:cleaning",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"for cleaning\" -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-28T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:activity:painting",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"for painting\" -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-28T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:activity:coding",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"for coding\" -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-28T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:activity:running",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"for running\" -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-28T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:activity:walking",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"walking\" playlist -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-28T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:era:1980s",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "1980s -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-28T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:era:1990s",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "1990s -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-28T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:era:2000s",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "2000s -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-28T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:era:y2k",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "y2k -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-28T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:era:medieval",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "medieval -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-28T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:era:baroque",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "baroque -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-11-28T00:00:00Z",
+   "maxResults": 25
+  }
+ }
+]

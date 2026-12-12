@@ -1,0 +1,1382 @@
+[
+ {
+  "pattern": "gangster trap",
+  "n_channels": 12,
+  "channels": [
+   "NOXVARO",
+   "NEROX",
+   "Devil Mafifa",
+   "NOIRVEX",
+   "Velvora Syndicate",
+   "Mafia Bass",
+   "MAFIVOLT",
+   "BLACK CODE",
+   "DONVORA",
+   "Black Throne Music",
+   "MAFIA NOIRX",
+   "BLACK SYNDICATE"
+  ],
+  "examples": [
+   "NOXVARO | 22229 | 9d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "NEROX | 757 | 1d | ABOVE LIMITS | Gangster Trap • Deep Bass • Mafia Music",
+   "Devil Mafifa | 1349 | 2d | Mafia Music 🕯️ BLESSED BY THE BOSS | Mafia Style • Gangster Trap • Heavy Bass • Criminal E",
+   "NOIRVEX | 604 | 1d | MAFIA MUSIC ♠️ IN TOO DEEP | Dark Minimal Techno • Gangster Trap • Deep Bass",
+   "Velvora Syndicate | 560 | 1d | MAFIA MUSIC 🥃 THE LAST WORD | Dark Minimal Techno • Gangster Trap • Deep Bass | Velvora Sy"
+  ],
+  "independent_channels": 12,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "deep bass",
+  "n_channels": 11,
+  "channels": [
+   "Devil Mafifa",
+   "NOXVARO",
+   "NEROX",
+   "NOIRVEX",
+   "Velvora Syndicate",
+   "Mafia Bass",
+   "MAFIVOLT",
+   "MAFIA NOIRX",
+   "DONVORA",
+   "BLACK SYNDICATE",
+   "Black Throne Music"
+  ],
+  "examples": [
+   "Devil Mafifa | 35051 | 13d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 22229 | 9d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "Devil Mafifa | 1004 | 1d | Mafia Music 🎯 BULLSEYE | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 844 | 1d | Mafia Music 🚬 THE FAMILY BUSINESS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NEROX | 757 | 1d | ABOVE LIMITS | Gangster Trap • Deep Bass • Mafia Music"
+  ],
+  "independent_channels": 11,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "criminal energy",
+  "n_channels": 10,
+  "channels": [
+   "Devil Mafifa",
+   "NOXVARO",
+   "Mafia Bass",
+   "MAFIVOLT",
+   "MAFIA NOIRX",
+   "Velvora Syndicate",
+   "NEROX",
+   "DONVORA",
+   "Black Throne Music",
+   "NOIRVEX"
+  ],
+  "examples": [
+   "Devil Mafifa | 35051 | 13d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 22229 | 9d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "Devil Mafifa | 1004 | 1d | Mafia Music 🎯 BULLSEYE | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 844 | 1d | Mafia Music 🚬 THE FAMILY BUSINESS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Devil Mafifa | 10559 | 8d | Mafia Music 🚬 THE FAMILY BUSINESS | Dark Minimal Techno • Deep Bass • Criminal Energy"
+  ],
+  "independent_channels": 10,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "dark minimal techno",
+  "n_channels": 10,
+  "channels": [
+   "Devil Mafifa",
+   "NOXVARO",
+   "NOIRVEX",
+   "Velvora Syndicate",
+   "MAFIVOLT",
+   "MAFIA NOIRX",
+   "NEROX",
+   "DONVORA",
+   "Mafia Bass",
+   "Black Throne Music"
+  ],
+  "examples": [
+   "Devil Mafifa | 35051 | 13d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 22229 | 9d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "Devil Mafifa | 1004 | 1d | Mafia Music 🎯 BULLSEYE | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 844 | 1d | Mafia Music 🚬 THE FAMILY BUSINESS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Devil Mafifa | 10559 | 8d | Mafia Music 🚬 THE FAMILY BUSINESS | Dark Minimal Techno • Deep Bass • Criminal Energy"
+  ],
+  "independent_channels": 10,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "deep house mix",
+  "n_channels": 10,
+  "channels": [
+   "OISAC Music",
+   "Deep Emotions",
+   "Essenza",
+   "NOETRA",
+   "Dolce Vita Haven",
+   "RUVESCA",
+   "Sub-Level",
+   "Yerai Salguero",
+   "Deep Hypno House",
+   "NACCHY"
+  ],
+  "examples": [
+   "OISAC Music | 2026-11-28 |  | BEST DANCE HITS 2000 🔥 INNA, AKCENT, DAN BALAN, ALEXANDRA STAN | Deep House Mix",
+   "Deep Emotions | 2026-11-12 |  | Deep House Mix 2026 | Golden Hour, Vocal House, Nu Disco | Satin Mood",
+   "Essenza | 304257 | 20d | Deep House Mix 2027 - Take the Long Way Home • Vocal House for Night Drives",
+   "NOETRA | 135144 | 14d | Deep House Mix 2026 | Melodic & Funky Vocal House",
+   "Essenza | 2157 | 1d | Deep House Mix 2027 • Feel the Love | With You on a Desert Night Drive"
+  ],
+  "independent_channels": 10,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "amy winehouse & damian marley",
+  "n_channels": 8,
+  "channels": [
+   "Midnight Reggae Soul",
+   "Reggae Soul Pop",
+   "Whiskey Torch Yard Blues",
+   "Moonlit Reggae Noir",
+   "Velvet Reggae",
+   "REGGAE SOUL MEMORIES",
+   "Delta Dub Blues",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "Midnight Reggae Soul | 31139 | 7d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music",
+   "Reggae Soul Pop | 19137 | 8d | Amy Winehouse & Damian Marley - Caribbean Midnight | Timeless Reggae Blues Pop Soul Groove",
+   "Whiskey Torch Yard Blues | 6589 | 7d | Amy Winehouse & Damian Marley - Slap Happy 🔊 | Reggae Blues Soul Pop Duet Sassy 2026",
+   "Midnight Reggae Soul | 5198 | 6d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music",
+   "Midnight Reggae Soul | 800 | 1d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music"
+  ],
+  "independent_channels": 7,
+  "ai_hint_channels": 0,
+  "risk": [
+   "benzer adlı kanallar (aynı operatör olabilir)"
+  ],
+  "theme_done": true
+ },
+ {
+  "pattern": "amy winehouse inspired soulful classic blues playlist",
+  "n_channels": 8,
+  "channels": [
+   "WILD ROSE BLUES",
+   "Velvet Brass Blues",
+   "Valerie Studio",
+   "Crimson Rose Soul",
+   "Whiskey Rose Blues",
+   "Velvet Rose Blues",
+   "Wild Soul Blues",
+   "VELVET HEART BLUES"
+  ],
+  "examples": [
+   "WILD ROSE BLUES | 6909 | 18d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Deep Emotional Blues Full Album ",
+   "Velvet Brass Blues | 275 | 1d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea",
+   "Valerie Studio | 217 | 1d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Deep Soul, Slow Blues & Emotiona",
+   "Crimson Rose Soul | 10814 | 15d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "Velvet Brass Blues | 365 | 2d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea"
+  ],
+  "independent_channels": 8,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "deep mystical new age music",
+  "n_channels": 7,
+  "channels": [
+   "The Simu",
+   "ENIGMA ELORIA",
+   "Enigma Orlena",
+   "ENIGMA AERIS",
+   "VELYTHARA ENIGMA",
+   "The Eterna",
+   "Soul Sasmita"
+  ],
+  "examples": [
+   "The Simu | 16041 | 18d | ENIGMA Inspired – Voices from Eternity | Deep Mystical New Age Music",
+   "ENIGMA ELORIA | 10167 | 13d | ENIGMA Inspired Music 2026 🦅 One Gaze, Two Worlds | Deep Mystical New Age Music",
+   "ENIGMA ELORIA | 4896 | 12d | ENIGMA Inspired Music 2026 🐾 Two Souls, One Gaze | Deep Mystical New Age Music",
+   "ENIGMA ELORIA | 537 | 2d | ENIGMA Inspired Music 2026 🪶 The Distant Call | Deep Mystical New Age Music",
+   "Enigma Orlena | 866 | 3d | ENIGMA Inspired Music 2026 🖤 Eyes of Eternity | Deep Mystical New Age Music"
+  ],
+  "independent_channels": 7,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "italian deep house",
+  "n_channels": 7,
+  "channels": [
+   "Dolce Deep House",
+   "Palazzo House",
+   "Amalfi Deep House",
+   "LussoCoppia",
+   "Dolce Vita Deep",
+   "Dolce Vita Haven",
+   "LEOHOUSE"
+  ],
+  "examples": [
+   "Dolce Deep House | 2026-11-15 |  | Italian Deep House 2027 | Dolce Vita Dreams | Smooth Deep House Music",
+   "Palazzo House | 2026-11-20 |  | Golden Hour On The Amalfi Coast | Italian Deep House • Luxury Lounge • Sunset House",
+   "Dolce Deep House | 2026-11-16 |  | Italian Deep House 2027 | Dolce Vita Romance | Relaxing Chill Lounge Mix",
+   "Dolce Deep House | 2026-11-21 |  | Italian Deep House 2027 | Emotional Mediterranean House Music",
+   "Dolce Deep House | 2026-11-28 |  | Italian Deep House 2027 | Amore a Capri | Romantic Luxury Sunset Chillout Music Mix"
+  ],
+  "independent_channels": 6,
+  "ai_hint_channels": 0,
+  "risk": [
+   "benzer adlı kanallar (aynı operatör olabilir)"
+  ],
+  "theme_done": true
+ },
+ {
+  "pattern": "mafia music",
+  "n_channels": 7,
+  "channels": [
+   "NEROX",
+   "BLACK CODE",
+   "DONVORA",
+   "MAFIVOLT",
+   "NOXVARO",
+   "BLACK SYNDICATE",
+   "Mafia Bass"
+  ],
+  "examples": [
+   "NEROX | 757 | 1d | ABOVE LIMITS | Gangster Trap • Deep Bass • Mafia Music",
+   "BLACK CODE | 1634 | 4d | DEAD MAN WALKING | Mafia Music • Gangster Trap • Heavy Deep Bass",
+   "BLACK CODE | 442 | 2d | BURN THE RULES | Mafia Music • Gangster Trap • Heavy Deep Bass",
+   "DONVORA | 217 | 8d | Mafia Music • Noir Bloom | Dark Minimal Techno • Gangster Trap • Deep Bass • Night Drive",
+   "NEROX | 1016 | 3d | FIRST STRIKE ☠️ | Minimal Techno · Mafia Music • Deep Bass · Criminal Vibes"
+  ],
+  "independent_channels": 7,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "night drive",
+  "n_channels": 7,
+  "channels": [
+   "DONVORA",
+   "NOXVARO",
+   "Miren",
+   "MAFIA NOIRX",
+   "Mafia Bass",
+   "MAFIVOLT",
+   "Black Throne Music"
+  ],
+  "examples": [
+   "DONVORA | 217 | 8d | Mafia Music • Noir Bloom | Dark Minimal Techno • Gangster Trap • Deep Bass • Night Drive",
+   "NOXVARO | 5336 | 13d | Mafia Music 💵 THE VAULT JOB | Dark Minimal Techno • Gangster Trap • Deep Bass • Night Driv",
+   "Miren | 990 | 26d | Night Drive｜Too Good to Play Just Once｜Drive Work Commute｜Chill Electronic Rap｜MR033",
+   "MAFIA NOIRX | 846 | 5d | MAFIA MUSIC 👑 TWIN KINGS | Gangster Trap • Deep Bass • Night Drive",
+   "MAFIA NOIRX | 325 | 3d | MAFIA MUSIC 💰 BILLIONAIRE MINDSET | Gangster Trap • Deep Bass • Night Drive"
+  ],
+  "independent_channels": 7,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "mystical new age music",
+  "n_channels": 6,
+  "channels": [
+   "The Simu",
+   "The Eterna",
+   "Sacred Sleep Worship",
+   "Enigma Zafira",
+   "ENIGMA AERIS",
+   "Soul Sasmita"
+  ],
+  "examples": [
+   "The Simu | 49558 | 15d | 🔴 LIVE – ENIGMA Inspired – Echoes of the Ancient World | Mystical New Age Music",
+   "The Simu | 6590 | 14d | ENIGMATIC – The Sacred Flame | Mystical New Age Music",
+   "The Simu | 924 | 24d | ENIGMA Inspired – Secrets of the Eternal Light | Mystical New Age Music 2026",
+   "The Eterna | 126 | 2d | ENIGMA Inspired – Secrets of the Eternal Light | Mystical New Age Music 2026",
+   "The Eterna | 78 | 2d | ENIGMATIC – The Sacred Flame | Mystical New Age Music"
+  ],
+  "independent_channels": 6,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "deep mystical new age chillout",
+  "n_channels": 5,
+  "channels": [
+   "Elyndra Enigma",
+   "ENIGMA AERIS",
+   "Enigma Orlena",
+   "ENIGMA ELORIA",
+   "VELYTHARA ENIGMA"
+  ],
+  "examples": [
+   "Elyndra Enigma | 83 | 1d | ENIGMA Inspired Music 2026 🤍 The Ivory Oracle | Deep Mystical New Age Chillout",
+   "ENIGMA AERIS | 178 | 2d | ENIGMA Inspired Music 2026 🦅 Untamed | Deep Mystical New Age Chillout",
+   "Enigma Orlena | 40 | 1d | ENIGMA Inspired Music 2026 🖤 Crowned by the Moon | Deep Mystical New Age Chillout",
+   "ENIGMA ELORIA | 1023 | 6d | ENIGMA Inspired Music 2026 🔥 One Flame, Two Worlds | Deep Mystical New Age Chillout",
+   "Elyndra Enigma | 140 | 2d | ENIGMA Inspired Music 2026 🐆 The Wild Knows Your Name | Deep Mystical New Age Chillout"
+  ],
+  "independent_channels": 5,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "mafia music the infamous",
+  "n_channels": 5,
+  "channels": [
+   "NOXVARO",
+   "Velvora Syndicate",
+   "MAFIVOLT",
+   "Mafia Bass",
+   "NOIRVEX"
+  ],
+  "examples": [
+   "NOXVARO | 22229 | 9d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "Velvora Syndicate | 2204 | 7d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "MAFIVOLT | 1039 | 10d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "Mafia Bass | 557 | 5d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E",
+   "Velvora Syndicate | 1192 | 10d | MAFIA MUSIC ♠️ THE INFAMOUS | Dark Minimal Techno • Gangster Trap • Deep Bass • Criminal E"
+  ],
+  "independent_channels": 5,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "mafia style",
+  "n_channels": 5,
+  "channels": [
+   "Devil Mafifa",
+   "Mafia Bass",
+   "DONVORA",
+   "NEROX",
+   "NOIRVEX"
+  ],
+  "examples": [
+   "Devil Mafifa | 1349 | 2d | Mafia Music 🕯️ BLESSED BY THE BOSS | Mafia Style • Gangster Trap • Heavy Bass • Criminal E",
+   "Mafia Bass | 611 | 3d | Mafia Style • CITY GHOSTS • Gangster Trap • Deep Bass",
+   "DONVORA | 92 | 7d | NOIR HEAVEN - Mafia Style [GANGSTER TRAP]",
+   "NEROX | 1084 | 10d | Mafia Style • Vendetta Code ♠️ Luxury Minimal Techno 2026 • Gangster Trap • Deep Bass",
+   "NEROX | 1347 | 17d | MAFIA STYLE • Power Moves | Dark Minimal Techno Mix • Gangster Trap • Deep Bass"
+  ],
+  "independent_channels": 5,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "philosophical deep house",
+  "n_channels": 5,
+  "channels": [
+   "Yerai Salguero",
+   "Sub-Level",
+   "Mindrift Sessions",
+   "NACCHY",
+   "Deep Hypno House"
+  ],
+  "examples": [
+   "Yerai Salguero | 61442 | 20d | PURPLE ROOM | Philosophical Deep House — Full Album",
+   "Sub-Level | 395 | 1d | Philosophical Deep House 2026 | Finding Peace in Solitude | Emotional & Hypnotic Deep Hous",
+   "Mindrift Sessions | 281 | 2d | Somewhere Beyond the Self | Philosophical Deep House 2026",
+   "NACCHY | 2405 | 7d | BEFORE THE ANSWER | Philosophical Deep House • Spoken Word | NACCHY",
+   "Mindrift Sessions | 473 | 15d | What If Nothing Was Missing? | Philosophical Deep House"
+  ],
+  "independent_channels": 5,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "timeless blues soul & heartbreak",
+  "n_channels": 5,
+  "channels": [
+   "Velvet Brass Blues",
+   "Whiskey Rose Blues",
+   "Velvet Rose Blues",
+   "Crimson Rose Soul",
+   "Valerie Studio"
+  ],
+  "examples": [
+   "Velvet Brass Blues | 275 | 1d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea",
+   "Velvet Brass Blues | 365 | 2d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea",
+   "Whiskey Rose Blues | 2360 | 7d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea",
+   "Velvet Rose Blues | 84 | 1d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea",
+   "Crimson Rose Soul | 1824 | 7d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Timeless Blues, Soul & Heartbrea"
+  ],
+  "independent_channels": 5,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "enigma inspired",
+  "n_channels": 4,
+  "channels": [
+   "The Simu",
+   "Sacred Sleep Worship",
+   "The Eterna",
+   "Enigma Solmira"
+  ],
+  "examples": [
+   "The Simu | 292802 | 15d | 🔴 LIVE – ENIGMA Inspired – The Sacred Journey | Ethereal & Hypnotic Chillout Music",
+   "The Simu | 249753 | 16d | ENIGMA Inspired – The Sleepless Vigil | Gregorian Chant & Mystical New Age Music",
+   "Sacred Sleep Worship | 100260 | 15d | 🔴 LIVE – ENIGMA Inspired – Whispers of Eternity | Mystical Ambient Music",
+   "Sacred Sleep Worship | 80520 | 15d | 🔴 LIVE – ENIGMA Inspired – Echoes of Eternity | Hypnotic New Age Music",
+   "The Simu | 49558 | 15d | 🔴 LIVE – ENIGMA Inspired – Echoes of the Ancient World | Mystical New Age Music"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "enigma inspired music two souls one gaze",
+  "n_channels": 4,
+  "channels": [
+   "ENIGMA ELORIA",
+   "VELYTHARA ENIGMA",
+   "ENIGMA AERIS",
+   "Enigma Orlena"
+  ],
+  "examples": [
+   "ENIGMA ELORIA | 4896 | 12d | ENIGMA Inspired Music 2026 🐾 Two Souls, One Gaze | Deep Mystical New Age Music",
+   "VELYTHARA ENIGMA | 24 | 2d | ENIGMA Inspired Music 2026 🐾 Two Souls, One Gaze | Deep Mystical New Age Music",
+   "ENIGMA AERIS | 518 | 12d | ENIGMA Inspired Music 2026 🐾 Two Souls, One Gaze | Deep Mystical New Age Music",
+   "Enigma Orlena | 320 | 8d | ENIGMA Inspired Music 2026 🖤 Two Souls, One Gaze | Deep Mystical New Age Music"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "gangster music & deep bass mix",
+  "n_channels": 4,
+  "channels": [
+   "NOIRVEX",
+   "MAFIVOLT",
+   "NEROX",
+   "Velvora Syndicate"
+  ],
+  "examples": [
+   "NOIRVEX | 516 | 4d | MAFIA AFTER DARK | Gangster Music & Deep Bass Mix | NOIRVEX",
+   "NOIRVEX | 461 | 3d | MAFIA EMPIRE: THE GOOD LIFE | Gangster Music & Deep Bass Mix | NOIRVEX",
+   "MAFIVOLT | 828 | 5d | MAFIA AFTER DARK | Gangster Music & Deep Bass Mix | MAFIVOLT",
+   "NEROX | 1338 | 12d | Nameless Empire | Gangster Music & Deep Bass Mix",
+   "Velvora Syndicate | 598 | 12d | MAFIA AFTER DARK | Gangster Music & Deep Bass Mix | Velvora Syndicate"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "gregorian chant & mystical new age music",
+  "n_channels": 4,
+  "channels": [
+   "The Simu",
+   "The Eterna",
+   "Enigma Solmira",
+   "Sacred Sleep Worship"
+  ],
+  "examples": [
+   "The Simu | 249753 | 16d | ENIGMA Inspired – The Sleepless Vigil | Gregorian Chant & Mystical New Age Music",
+   "The Simu | 29122 | 12d | ENIGMATIC – The Eternal Vigil | Gregorian Chant & Mystical New Age Music",
+   "The Simu | 3663 | 4d | ENIGMA Inspired – The Vigil of Eternity | Gregorian Chant & Mystical New Age Music",
+   "The Simu | 855 | 2d | ENIGMA Inspired – Mystery & Chillout Mix | Gregorian Chant & Mystical New Age Music",
+   "The Simu | 3608 | 8d | ENIGMA Inspired – The Midnight Vigil | Gregorian Chant & Mystical New Age Music"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "heartbreak songs & vintage soul",
+  "n_channels": 4,
+  "channels": [
+   "Crimson Rose Soul",
+   "Whiskey Rose Blues",
+   "WILD ROSE BLUES",
+   "Velvet Rose Blues"
+  ],
+  "examples": [
+   "Crimson Rose Soul | 10814 | 15d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "Whiskey Rose Blues | 243 | 3d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "Whiskey Rose Blues | 57 | 15d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "Whiskey Rose Blues | 535 | 11d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul",
+   "WILD ROSE BLUES | 240 | 8d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Heartbreak Songs & Vintage Soul"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "heavy bass",
+  "n_channels": 4,
+  "channels": [
+   "Devil Mafifa",
+   "MAFIA NOIRX",
+   "BLACK SYNDICATE",
+   "Black Throne Music"
+  ],
+  "examples": [
+   "Devil Mafifa | 1349 | 2d | Mafia Music 🕯️ BLESSED BY THE BOSS | Mafia Style • Gangster Trap • Heavy Bass • Criminal E",
+   "MAFIA NOIRX | 363 | 2d | MAFIA MUSIC 🔱 BORN TO RULE | Dark Minimal Techno • Criminal Energy • Heavy Bass",
+   "BLACK SYNDICATE | 148 | 3d | BAD BLOOD — Dark Gangster Trap • Heavy Bass • Criminal Vibes",
+   "MAFIA NOIRX | 1133 | 12d | MAFIA MUSIC 🚬 THE LAST BOSS | Dark Minimal Techno • Criminal Energy • Heavy Bass",
+   "BLACK SYNDICATE | 6 | 1d | THE DEVIL WEARS BLACK — Dark Blues • Heavy Bass • Noir Vibes"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "late night blues & heartbreak songs",
+  "n_channels": 4,
+  "channels": [
+   "Whiskey Rose Blues",
+   "WILD ROSE BLUES",
+   "Velvet Rose Blues",
+   "Crimson Rose Soul"
+  ],
+  "examples": [
+   "Whiskey Rose Blues | 234 | 2d | Amy Winehouse Inspired ❤️ Soulful Classic Blues Playlist | Late Night Blues & Heartbreak S",
+   "WILD ROSE BLUES | 253 | 2d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Late Night Blues & Heartbreak So",
+   "Whiskey Rose Blues | 32 | 1d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Late Night Blues & Heartbreak So",
+   "WILD ROSE BLUES | 53 | 2d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Late Night Blues & Heartbreak So",
+   "WILD ROSE BLUES | 226 | 6d | Amy Winehouse Inspired 💔 Soulful Classic Blues Playlist | Late Night Blues & Heartbreak So"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "mafia after dark",
+  "n_channels": 4,
+  "channels": [
+   "NOIRVEX",
+   "MAFIVOLT",
+   "Velvora Syndicate",
+   "Dolce Vita Haven"
+  ],
+  "examples": [
+   "NOIRVEX | 516 | 4d | MAFIA AFTER DARK | Gangster Music & Deep Bass Mix | NOIRVEX",
+   "MAFIVOLT | 828 | 5d | MAFIA AFTER DARK | Gangster Music & Deep Bass Mix | MAFIVOLT",
+   "Velvora Syndicate | 598 | 12d | MAFIA AFTER DARK | Gangster Music & Deep Bass Mix | Velvora Syndicate",
+   "Dolce Vita Haven | 7269 | 14d | MAFIA AFTER DARK 2026 | Italian Deep House – Dangerous Love & Golden Nights"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "mafia music gangsters never lose their cool",
+  "n_channels": 4,
+  "channels": [
+   "Velvora Syndicate",
+   "Black Throne Music",
+   "MAFIVOLT",
+   "NOIRVEX"
+  ],
+  "examples": [
+   "Velvora Syndicate | 1154 | 15d | MAFIA MUSIC ♠️ GANGSTERS NEVER LOSE THEIR COOL | Deep Bass • Criminal Energy | Velvora Syn",
+   "Black Throne Music | 137 | 12d | MAFIA MUSIC ♠️ GANGSTERS NEVER LOSE THEIR COOL | Deep Bass • Criminal Energy",
+   "MAFIVOLT | 389 | 13d | MAFIA MUSIC ♠️ GANGSTERS NEVER LOSE THEIR COOL | Deep Bass • Criminal Energy",
+   "Velvora Syndicate | 437 | 14d | MAFIA MUSIC ♠️ GANGSTERS NEVER LOSE THEIR COOL | Deep Bass • Criminal Energy",
+   "NOIRVEX | 743 | 12d | MAFIA MUSIC ♠️ GANGSTERS NEVER LOSE THEIR COOL | Deep Bass • Criminal Energy"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "mafia music play it again",
+  "n_channels": 4,
+  "channels": [
+   "Devil Mafifa",
+   "NOXVARO",
+   "Velvora Syndicate",
+   "MAFIVOLT"
+  ],
+  "examples": [
+   "Devil Mafifa | 35051 | 13d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 5221 | 12d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Velvora Syndicate | 436 | 11d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "MAFIVOLT | 748 | 11d | Mafia Music 🎹 PLAY IT AGAIN | Dark Minimal Techno • Deep Bass • Criminal Energy"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "mafia music riders in the fog",
+  "n_channels": 4,
+  "channels": [
+   "Devil Mafifa",
+   "Velvora Syndicate",
+   "NOXVARO",
+   "MAFIVOLT"
+  ],
+  "examples": [
+   "Devil Mafifa | 6108 | 10d | Mafia Music 🐎 RIDERS IN THE FOG | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Velvora Syndicate | 1817 | 9d | Mafia Music 🐎 RIDERS IN THE FOG | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 1920 | 8d | Mafia Music 🐎 RIDERS IN THE FOG | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "MAFIVOLT | 471 | 6d | Mafia Music 🐎 RIDERS IN THE FOG | Dark Minimal Techno • Deep Bass • Criminal Energy"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "mafia music the family business",
+  "n_channels": 4,
+  "channels": [
+   "NOXVARO",
+   "Devil Mafifa",
+   "Velvora Syndicate",
+   "MAFIVOLT"
+  ],
+  "examples": [
+   "NOXVARO | 844 | 1d | Mafia Music 🚬 THE FAMILY BUSINESS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Devil Mafifa | 10559 | 8d | Mafia Music 🚬 THE FAMILY BUSINESS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Velvora Syndicate | 894 | 6d | Mafia Music 🚬 THE FAMILY BUSINESS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "MAFIVOLT | 411 | 7d | Mafia Music 🚬 THE FAMILY BUSINESS | Dark Minimal Techno • Deep Bass • Criminal Energy"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "mexican house",
+  "n_channels": 4,
+  "channels": [
+   "MexiPulse",
+   "MexiTribe",
+   "BLACKMAMB44",
+   "Mexa Groove Club"
+  ],
+  "examples": [
+   "MexiPulse | 4541 | 9d | 🇲🇽 Mexican House 🔥 – Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiTribe | 1568 | 11d | 🇲🇽 Mexican House🔥– Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "BLACKMAMB44 | 1230 | 19d | 🇲🇽 Mexican House🔥 – Fiesta Latina con Beats Electrónicos ☀️💃",
+   "MexiTribe | 1471 | 5d | 🇲🇽 Mexican House🔥– Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiPulse | 682 | 3d | 🇲🇽 Mexican House 🔥 – Ritmos Mexicanos que Te Harán Bailar 🌴☀️"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "minimal techno",
+  "n_channels": 4,
+  "channels": [
+   "Mafia Bass",
+   "NEROX",
+   "MAFIVOLT",
+   "Black Throne Music"
+  ],
+  "examples": [
+   "Mafia Bass | 390 | 1d | MAFIA MUSIC ♠️ HEAVY NAMES | Minimal Techno • Gangster Trap • Deep Bass • Criminal Energy",
+   "NEROX | 1016 | 3d | FIRST STRIKE ☠️ | Minimal Techno · Mafia Music • Deep Bass · Criminal Vibes",
+   "MAFIVOLT | 654 | 3d | FIRST STRIKE ☠️ | Minimal Techno · Mafia Music • Deep Bass · Criminal Vibes",
+   "NEROX | 1032 | 4d | MAFIA MUSIC 💀 GHOST PROTOCOL | Gangster Sound • Minimal Techno • Criminal Energy • Deep Ba",
+   "NEROX | 5261 | 21d | SKYLINE KING ♠️ | Mafia Music • Minimal Techno • Deep Bass • Gentleman Gangster Vibes"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "the sleepless vigil",
+  "n_channels": 4,
+  "channels": [
+   "The Simu",
+   "The Eterna",
+   "Enigma Solmira",
+   "Sacred Sleep Worship"
+  ],
+  "examples": [
+   "The Simu | 249753 | 16d | ENIGMA Inspired – The Sleepless Vigil | Gregorian Chant & Mystical New Age Music",
+   "The Eterna | 142 | 3d | ENIGMA Inspired – The Sleepless Vigil | Gregorian Chant & Mystical New Age Music",
+   "Enigma Solmira | 1390 | 12d | ENIGMA Inspired – The Sleepless Vigil | Gregorian Chant & Mystical New Age Music",
+   "Sacred Sleep Worship | 186 | 12d | ENIGMATIC – The Sleepless Vigil | Gregorian Chant & Mystical New Age Music"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "amy winehouse & damian marley inspired",
+  "n_channels": 3,
+  "channels": [
+   "Ember Soul Reggae",
+   "SOULFIRE REGGAE",
+   "Reggae Blue Revival"
+  ],
+  "examples": [
+   "Ember Soul Reggae | 4250 | 7d | Amy Winehouse & Damian Marley Inspired | Quiet Reggae Blues Ballads of Love, Truth & Stayi",
+   "Ember Soul Reggae | 610 | 2d | Amy Winehouse & Damian Marley Inspired | Reggae Blues Duets of Mercy, Truth & Second Chanc",
+   "SOULFIRE REGGAE | 110 | 1d | Amy Winehouse & Damian Marley Inspired 🍷 | Deep Soul Reggae & Emotional Blues",
+   "Ember Soul Reggae | 780 | 3d | Amy Winehouse & Damian Marley Inspired | Vintage Reggae Blues, Lost Letters & Quiet Mercy",
+   "SOULFIRE REGGAE | 237 | 3d | Amy Winehouse & Damian Marley Inspired 🎙️ | Vintage Reggae Blues & Soul Duets"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "amy winehouse & damian marley inspried",
+  "n_channels": 3,
+  "channels": [
+   "Moonlit Reggae Noir",
+   "REGGAE SOUL MEMORIES",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "Moonlit Reggae Noir | 1529 | 3d | Amy Winehouse & Damian Marley Inspried | Timeless Reggae Soul Pop Groove 2026",
+   "REGGAE SOUL MEMORIES | 104 | 3d | Amy Winehouse & Damian Marley Inspried | Smooth Reggae Blues Pop Experience 2026",
+   "Moonlit Reggae Noir | 304 | 13d | Amy Winehouse & Damian Marley Inspried | Timeless Reggae Soul Pop Groove 2026",
+   "Reggae Blues Fusion | 16 | 5d | Amy Winehouse & Damian Marley Inspried | Timeless Reggae Soul Pop Groove 2026",
+   "Reggae Blues Fusion | 20 | 15d | Amy Winehouse & Damian Marley Inspried | Timeless Reggae Soul Pop Groove 2026"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "amy winehouse & damian marley style",
+  "n_channels": 3,
+  "channels": [
+   "Moonlit Reggae Noir",
+   "Reggae Blue Revival",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "Moonlit Reggae Noir | 187 | 1d | Amy Winehouse & Damian Marley Style - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Gr",
+   "Moonlit Reggae Noir | 562 | 4d | Amy Winehouse & Damian Marley Style – Golden Midnight | Timeless Reggae Blues Pop Chill Gr",
+   "Reggae Blue Revival | 145 | 6d | Rainy Caribbean Soul 🌧️ | Reggae Blue Revival | Amy Winehouse & Damian Marley Style",
+   "Reggae Blues Fusion | 16 | 1d | Amy Winehouse & Damian Marley Style – Golden Midnight | Timeless Reggae Blues Pop Chill Gr",
+   "Reggae Blue Revival | 93 | 3d | Amy Winehouse & Damian Marley Style 🎶 | Reggae Blue Revival | Smoky Reggae Soul & Blues"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "ancient mesoamerican night",
+  "n_channels": 3,
+  "channels": [
+   "CASA MAGUEY",
+   "Calavera Groove",
+   "Obsidian House Society"
+  ],
+  "examples": [
+   "CASA MAGUEY | 1130 | 26d | AZTEC HOUSE | Deep & Tribal House Grooves • Ancient Mesoamerican Night",
+   "Calavera Groove | 156 | 11d | JALISCO HOUSE | Deep & Tribal House Grooves • Ancient Mesoamerican Night",
+   "Obsidian House Society | 1 | 14d | AZTEC HOUSE | Jungle Rituals & Psychedelic Mexican House • Ancient Mesoamerican Night"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "atmospheric & philosophical",
+  "n_channels": 3,
+  "channels": [
+   "Sub-Level",
+   "Yerai Salguero",
+   "Deep Hypno House"
+  ],
+  "examples": [
+   "Sub-Level | 14301 | 10d | Deep House Mix 2026 | The Architecture of Silence & Deep Shadows | Atmospheric & Philosoph",
+   "Yerai Salguero | 1346 | 5d | Deep House Mix 2026 | The Architecture of Silence & Deep Shadows | Atmospheric & Philosoph",
+   "Yerai Salguero | 238 | 1d | Deep House Mix 2026 | The Architecture of Silence & Deep Shadows | Atmospheric & Philosoph",
+   "Sub-Level | 7298 | 9d | Deep House Mix 2026 | Echoes of the Unseen Mind & Quiet Thoughts | Atmospheric & Philosoph",
+   "Yerai Salguero | 1704 | 3d | Deep House Mix 2026 | Echoes of the Unseen Mind & Quiet Thoughts | Atmospheric & Philosoph"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "best reggae blues pop timeless groove",
+  "n_channels": 3,
+  "channels": [
+   "Reggae Soul Pop",
+   "Moonlit Reggae Noir",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "Reggae Soul Pop | 202 | 1d | Amy Winehouse & Damian Marley - Moonlit Confession 🎶 | Best Reggae Blues Pop Timeless Groo",
+   "Moonlit Reggae Noir | 435 | 7d | Amy Winehouse & Damian Marley - Moonlit Confession 🎶| Best Reggae Blues Pop Timeless Groov",
+   "Moonlit Reggae Noir | 693 | 9d | Amy Winehouse & Damian Marley - Moonlit Confession 🎶| Best Reggae Blues Pop Timeless Groov",
+   "Reggae Blues Fusion | 18 | 4d | Amy Winehouse & Damian Marley - Moonlit Confession 🎶| Best Reggae Blues Pop Timeless Groov",
+   "Reggae Blues Fusion | 55 | 14d | Amy Winehouse & Damian Marley - Moonlit Confession 🎶| Best Reggae Blues Pop Timeless Groov"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "city ghosts",
+  "n_channels": 3,
+  "channels": [
+   "Mafia Bass",
+   "DONVORA",
+   "NOIRVEX"
+  ],
+  "examples": [
+   "Mafia Bass | 611 | 3d | Mafia Style • CITY GHOSTS • Gangster Trap • Deep Bass",
+   "DONVORA | 9 | 2d | Mafia Style • CITY GHOSTS • Gangster Trap • Deep Bass",
+   "NOIRVEX | 368 | 14d | Mafia Style • CITY GHOSTS • Gangster Trap • Deep Bass",
+   "DONVORA | 434 | 12d | Mafia Style • CITY GHOSTS • Gangster Trap • Deep Bass",
+   "Mafia Bass | 728 | 10d | Mafia Style • CITY GHOSTS • Gangster Trap • Deep Bass"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "criminal vibes",
+  "n_channels": 3,
+  "channels": [
+   "NEROX",
+   "MAFIVOLT",
+   "BLACK SYNDICATE"
+  ],
+  "examples": [
+   "NEROX | 1016 | 3d | FIRST STRIKE ☠️ | Minimal Techno · Mafia Music • Deep Bass · Criminal Vibes",
+   "MAFIVOLT | 654 | 3d | FIRST STRIKE ☠️ | Minimal Techno · Mafia Music • Deep Bass · Criminal Vibes",
+   "BLACK SYNDICATE | 148 | 3d | BAD BLOOD — Dark Gangster Trap • Heavy Bass • Criminal Vibes"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "dark techno",
+  "n_channels": 3,
+  "channels": [
+   "DONVORA",
+   "Black Throne Music",
+   "NOIRVEX"
+  ],
+  "examples": [
+   "DONVORA | 22 | 3d | MAFIA MUSIC ♠️ THE RETURN | Dark Techno • Criminal Energy • Deep Bass",
+   "Black Throne Music | 155 | 12d | MAFIA MUSIC ♠️ KING OF NO MAN’S LAND | Dark Techno • Criminal Energy • Deep Bass",
+   "Black Throne Music | 69 | 3d | GANGSTER MUSIC ♠️ WHO WANTS TROUBLE? | Dark Techno • Deep House • Gangster Trap • Deep Bas",
+   "NOIRVEX | 421 | 15d | MAFIA MUSIC ♠️ THE SHADOW KING | Dark Techno • Deep Bass • Criminal Energy"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "deep & tribal house grooves",
+  "n_channels": 3,
+  "channels": [
+   "CASA MAGUEY",
+   "Calavera Groove",
+   "Obsidian House Society"
+  ],
+  "examples": [
+   "CASA MAGUEY | 1130 | 26d | AZTEC HOUSE | Deep & Tribal House Grooves • Ancient Mesoamerican Night",
+   "Calavera Groove | 156 | 11d | JALISCO HOUSE | Deep & Tribal House Grooves • Ancient Mesoamerican Night",
+   "Obsidian House Society | 2 | 9d | CHIAPAS HOUSE | Deep & Tribal House Grooves • Guitars, Trumpets & Desert Nights"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "deep mystical chillout music",
+  "n_channels": 3,
+  "channels": [
+   "VELYTHARA ENIGMA",
+   "ENIGMA ELORIA",
+   "Enigma Orlena"
+  ],
+  "examples": [
+   "VELYTHARA ENIGMA | 340 | 5d | ENIGMA Inspired Music 2026 🐆 Silent Instinct | Deep Mystical Chillout Music",
+   "ENIGMA ELORIA | 107 | 16d | ENIGMA Inspired Music 2026 🐺 Silent Instinct | Deep Mystical Chillout Music",
+   "Enigma Orlena | 29 | 14d | ENIGMA Inspired Music 2026 🖤 Silent Instinct | Deep Mystical Chillout Music"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "emotional deep house mix",
+  "n_channels": 3,
+  "channels": [
+   "Sub-Level",
+   "Yerai Salguero",
+   "Mindrift Sessions"
+  ],
+  "examples": [
+   "Sub-Level | 17420 | 14d | Emotional Deep House Mix 2026 | Healing in Silence | Philosophical & Hypnotic Late Night H",
+   "Yerai Salguero | 3989 | 9d | Emotional Deep House Mix 2026 | Healing in Silence | Philosophical & Hypnotic Late Night H",
+   "Yerai Salguero | 3950 | 11d | Emotional Deep House Mix 2026 | Healing in Silence | Philosophical & Hypnotic Late Night H",
+   "Yerai Salguero | 1219 | 6d | Emotional Deep House Mix 2026 | Healing in Silence | Philosophical & Hypnotic Late Night H",
+   "Mindrift Sessions | 615 | 7d | Everything We Never Said | Emotional Deep House Mix 2026"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "enigma inspired music ancient memory",
+  "n_channels": 3,
+  "channels": [
+   "VELYTHARA ENIGMA",
+   "Enigma Orlena",
+   "ENIGMA ELORIA"
+  ],
+  "examples": [
+   "VELYTHARA ENIGMA | 539 | 10d | ENIGMA Inspired Music 2026 🐶 Ancient Memory | Deep Mystical New Age Chillout",
+   "VELYTHARA ENIGMA | 1 | 1d | ENIGMA Inspired Music 2026 🦚 Ancient Memory | Deep Mystical New Age Chillout",
+   "Enigma Orlena | 97 | 10d | ENIGMA Inspired Music 2026 🖤 Ancient Memory | Deep Mystical New Age Chillout",
+   "ENIGMA ELORIA | 313 | 10d | ENIGMA Inspired Music 2026 🐘 Ancient Memory | Deep Mystical New Age Chillout"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "enigma inspired music crown of the night",
+  "n_channels": 3,
+  "channels": [
+   "ENIGMA ELORIA",
+   "VELYTHARA ENIGMA",
+   "Enigma Orlena"
+  ],
+  "examples": [
+   "ENIGMA ELORIA | 1183 | 18d | ENIGMA Inspired Music 2026 🦁 Crown of the Night | Deep Mystical New Age Chillout",
+   "VELYTHARA ENIGMA | 198 | 8d | ENIGMA Inspired Music 2026 🦁 Crown of the Night | Deep Mystical New Age Chillout🦅",
+   "Enigma Orlena | 55 | 12d | ENIGMA Inspired Music 2026 🖤 Crown of the Night | Deep Mystical New Age Chillout"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "enigma inspired music eyes of the ancient night",
+  "n_channels": 3,
+  "channels": [
+   "VELYTHARA ENIGMA",
+   "ENIGMA ELORIA",
+   "Enigma Orlena"
+  ],
+  "examples": [
+   "VELYTHARA ENIGMA | 22 | 1d | ENIGMA Inspired Music 2026 🦅 Eyes of the Ancient Night | Deep Mystical New Age Music",
+   "ENIGMA ELORIA | 1042 | 11d | ENIGMA Inspired Music 2026 🐆 Eyes of the Ancient Night | Deep Mystical New Age Music",
+   "VELYTHARA ENIGMA | 920 | 11d | ENIGMA Inspired Music 2026 🐆 Eyes of the Ancient Night | Deep Mystical New Age Music",
+   "Enigma Orlena | 487 | 9d | ENIGMA Inspired Music 2026 🖤 Eyes of the Ancient Night | Deep Mystical New Age Music"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "enigma inspired music one gaze two worlds",
+  "n_channels": 3,
+  "channels": [
+   "ENIGMA ELORIA",
+   "VELYTHARA ENIGMA",
+   "Enigma Orlena"
+  ],
+  "examples": [
+   "ENIGMA ELORIA | 10167 | 13d | ENIGMA Inspired Music 2026 🦅 One Gaze, Two Worlds | Deep Mystical New Age Music",
+   "VELYTHARA ENIGMA | 37 | 3d | ENIGMA Inspired Music 2026 🐱 One Gaze, Two Worlds | Deep Mystical New Age Music",
+   "VELYTHARA ENIGMA | 190 | 13d | ENIGMA Inspired Music 2026 🐺 One Gaze, Two Worlds | Deep Mystical New Age Music",
+   "Enigma Orlena | 175 | 7d | ENIGMA Inspired Music 2026 🖤 One Gaze, Two Worlds | Deep Mystical New Age Music"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "enigma inspired music silent instinct",
+  "n_channels": 3,
+  "channels": [
+   "VELYTHARA ENIGMA",
+   "ENIGMA ELORIA",
+   "Enigma Orlena"
+  ],
+  "examples": [
+   "VELYTHARA ENIGMA | 340 | 5d | ENIGMA Inspired Music 2026 🐆 Silent Instinct | Deep Mystical Chillout Music",
+   "ENIGMA ELORIA | 107 | 16d | ENIGMA Inspired Music 2026 🐺 Silent Instinct | Deep Mystical Chillout Music",
+   "Enigma Orlena | 29 | 14d | ENIGMA Inspired Music 2026 🖤 Silent Instinct | Deep Mystical Chillout Music"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "enigma inspired music the stillness within",
+  "n_channels": 3,
+  "channels": [
+   "VELYTHARA ENIGMA",
+   "Enigma Orlena",
+   "ENIGMA ELORIA"
+  ],
+  "examples": [
+   "VELYTHARA ENIGMA | 295 | 4d | ENIGMA Inspired Music 2026 ❄️ The Stillness Within | Deep Mystical New Age Music",
+   "Enigma Orlena | 2 | 1d | ENIGMA Inspired Music 2026 🖤 The Stillness Within | Deep Mystical New Age Music",
+   "ENIGMA ELORIA | 207 | 15d | ENIGMA Inspired Music 2026 ❄️ The Stillness Within | Deep Mystical New Age Music",
+   "VELYTHARA ENIGMA | 39 | 14d | ENIGMA Inspired Music 2026 ❄️ The Stillness Within | Deep Mystical New Age Music"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "enigma inspired music wild grace",
+  "n_channels": 3,
+  "channels": [
+   "Enigma Orlena",
+   "VELYTHARA ENIGMA",
+   "ENIGMA ELORIA"
+  ],
+  "examples": [
+   "Enigma Orlena | 3381 | 13d | ENIGMA Inspired Music 2026 🖤 Wild Grace | Deep Mystical New Age Chillout",
+   "VELYTHARA ENIGMA | 372 | 7d | ENIGMA Inspired Music 2026 🌙 Wild Grace | Deep Mystical New Age Chillout",
+   "ENIGMA ELORIA | 362 | 17d | ENIGMA Inspired Music 2026 🌙 Wild Grace | Deep Mystical New Age Chillout"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "enigma inspired music wings of silence",
+  "n_channels": 3,
+  "channels": [
+   "VELYTHARA ENIGMA",
+   "ENIGMA ELORIA",
+   "Enigma Orlena"
+  ],
+  "examples": [
+   "VELYTHARA ENIGMA | 182 | 12d | ENIGMA Inspired Music 2026 🐱 Wings of Silence | Mystical New Age Chillout",
+   "ENIGMA ELORIA | 865 | 9d | ENIGMA Inspired Music 2026 🕊️ Wings of Silence | Mystical New Age Chillout",
+   "VELYTHARA ENIGMA | 216 | 9d | ENIGMA Inspired Music 2026 🐱 Wings of Silence | Mystical New Age Chillout",
+   "Enigma Orlena | 287 | 11d | ENIGMA Inspired Music 2026 🖤 Wings of Silence | Mystical New Age Chillout"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "guitars trumpets & desert nights",
+  "n_channels": 3,
+  "channels": [
+   "Calavera Groove",
+   "THE AGAVE ARCHIVE",
+   "Obsidian House Society"
+  ],
+  "examples": [
+   "Calavera Groove | 146 | 3d | OAXACA HOUSE 🇲🇽 Deep Mexican Grooves • Guitars, Trumpets & Desert Nights",
+   "THE AGAVE ARCHIVE | 6 | 13d | MARIACHI HOUSE 🇲🇽 Deep Mexican Grooves • Guitars, Trumpets & Desert Nights",
+   "Calavera Groove | 81 | 14d | oaxaca HOUSE 🇲🇽 Deep Mexican Grooves • Guitars, Trumpets & Desert Nights",
+   "Obsidian House Society | 2 | 9d | CHIAPAS HOUSE | Deep & Tribal House Grooves • Guitars, Trumpets & Desert Nights"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "inspired by damian marley & amy winehouse",
+  "n_channels": 3,
+  "channels": [
+   "Reggae Blues Fusion",
+   "REGGAE SOUL MEMORIES",
+   "Moonlit Reggae Noir"
+  ],
+  "examples": [
+   "Reggae Blues Fusion | 14 | 6d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy ",
+   "REGGAE SOUL MEMORIES | 229 | 14d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy ",
+   "Reggae Blues Fusion | 21 | 10d | Midnight Soul Reggae Mix 🌙 Deep Chill Vibes | Inspired by Damian Marley & Amy Winehouse",
+   "Reggae Blues Fusion | 20 | 16d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy ",
+   "Moonlit Reggae Noir | 109 | 10d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy "
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "latin psychedelia & desert house",
+  "n_channels": 3,
+  "channels": [
+   "Calavera Groove",
+   "CASA MAGUEY",
+   "AGAVE SOUND SOCIETY"
+  ],
+  "examples": [
+   "Calavera Groove | 9 | 1d | MARIACHI HOUSE | Latin Psychedelia & Desert House",
+   "CASA MAGUEY | 413 | 22d | TEQUILA CLUB | Latin Psychedelia & Desert House",
+   "AGAVE SOUND SOCIETY | 179 | 24d | TEQUILA CLUB - Latin Psychedelia & Desert House",
+   "Calavera Groove | 20 | 10d | MARIACHI HOUSE | Latin Psychedelia & Desert House"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "mafia music one way to vegas",
+  "n_channels": 3,
+  "channels": [
+   "NOXVARO",
+   "MAFIVOLT",
+   "Mafia Bass"
+  ],
+  "examples": [
+   "NOXVARO | 3355 | 10d | Mafia Music 🚘 ONE WAY TO VEGAS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "NOXVARO | 4306 | 11d | Mafia Music 🚘 ONE WAY TO VEGAS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "MAFIVOLT | 1456 | 8d | Mafia Music 🚘 ONE WAY TO VEGAS | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Mafia Bass | 730 | 9d | Mafia Music 🚘 ONE WAY TO VEGAS | Dark Minimal Techno • Deep Bass • Criminal Energy"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "mafia music two of a kind",
+  "n_channels": 3,
+  "channels": [
+   "Devil Mafifa",
+   "Velvora Syndicate",
+   "MAFIVOLT"
+  ],
+  "examples": [
+   "Devil Mafifa | 2532 | 5d | Mafia Music 🎩 TWO OF A KIND | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "Velvora Syndicate | 652 | 4d | Mafia Music 🎩 TWO OF A KIND | Dark Minimal Techno • Deep Bass • Criminal Energy",
+   "MAFIVOLT | 330 | 4d | Mafia Music 🎩 TWO OF A KIND | Dark Minimal Techno • Deep Bass • Criminal Energy"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "moonlit confession",
+  "n_channels": 3,
+  "channels": [
+   "Reggae Soul Pop",
+   "Moonlit Reggae Noir",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "Reggae Soul Pop | 202 | 1d | Amy Winehouse & Damian Marley - Moonlit Confession 🎶 | Best Reggae Blues Pop Timeless Groo",
+   "Moonlit Reggae Noir | 435 | 7d | Amy Winehouse & Damian Marley - Moonlit Confession 🎶| Best Reggae Blues Pop Timeless Groov",
+   "Moonlit Reggae Noir | 693 | 9d | Amy Winehouse & Damian Marley - Moonlit Confession 🎶| Best Reggae Blues Pop Timeless Groov",
+   "Reggae Blues Fusion | 18 | 4d | Amy Winehouse & Damian Marley - Moonlit Confession 🎶| Best Reggae Blues Pop Timeless Groov",
+   "Reggae Blues Fusion | 55 | 14d | Amy Winehouse & Damian Marley - Moonlit Confession 🎶| Best Reggae Blues Pop Timeless Groov"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "mystical ambient music",
+  "n_channels": 3,
+  "channels": [
+   "Sacred Sleep Worship",
+   "Enigma Zafira",
+   "Soul Sasmita"
+  ],
+  "examples": [
+   "Sacred Sleep Worship | 100260 | 15d | 🔴 LIVE – ENIGMA Inspired – Whispers of Eternity | Mystical Ambient Music",
+   "Enigma Zafira | 221 | 4d | ENIGMA Inspired Music 2026 🦅 One Vision, Infinite Worlds | Mystical Ambient Music",
+   "Soul Sasmita | 197 | 13d | ENIGMA Inspired Music 2026 | Return to the Wild – Mystical Ambient Music"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "mystical new age chillout",
+  "n_channels": 3,
+  "channels": [
+   "VELYTHARA ENIGMA",
+   "ENIGMA ELORIA",
+   "Enigma Orlena"
+  ],
+  "examples": [
+   "VELYTHARA ENIGMA | 182 | 12d | ENIGMA Inspired Music 2026 🐱 Wings of Silence | Mystical New Age Chillout",
+   "ENIGMA ELORIA | 865 | 9d | ENIGMA Inspired Music 2026 🕊️ Wings of Silence | Mystical New Age Chillout",
+   "VELYTHARA ENIGMA | 216 | 9d | ENIGMA Inspired Music 2026 🐱 Wings of Silence | Mystical New Age Chillout",
+   "Enigma Orlena | 287 | 11d | ENIGMA Inspired Music 2026 🖤 Wings of Silence | Mystical New Age Chillout"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "rainy night chill",
+  "n_channels": 3,
+  "channels": [
+   "Reggae Blues Fusion",
+   "REGGAE SOUL MEMORIES",
+   "Moonlit Reggae Noir"
+  ],
+  "examples": [
+   "Reggae Blues Fusion | 14 | 6d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy ",
+   "REGGAE SOUL MEMORIES | 229 | 14d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy ",
+   "Reggae Blues Fusion | 20 | 16d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy ",
+   "Moonlit Reggae Noir | 109 | 10d | Reggae Blues Pop Timeless Groove | Rainy Night Chill 🌧️ | Inspired by Damian Marley & Amy "
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "reggae blues pop timeless groove",
+  "n_channels": 3,
+  "channels": [
+   "Moonlit Reggae Noir",
+   "REGGAE SOUL MEMORIES",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "Moonlit Reggae Noir | 453 | 2d | Amy Winehouse & Damian Marley - Lowdown Lion 🔊 | Reggae Blues Pop Timeless Groove 2026",
+   "REGGAE SOUL MEMORIES | 398 | 13d | Amy Winehouse & Damian Marley - Dub Regret 🔊 | Reggae Blues Pop Timeless Groove 2026",
+   "Moonlit Reggae Noir | 513 | 12d | Amy Winehouse & Damian Marley - Lowdown Lion 🔊 | Reggae Blues Pop Timeless Groove 2026",
+   "Reggae Blues Fusion | 13 | 2d | Amy Winehouse & Damian Marley - Lowdown Lion 🔊 | Reggae Blues Pop Timeless Groove 2026",
+   "REGGAE SOUL MEMORIES | 399 | 12d | Amy Winehouse & Damian Marley - Velvet Current 🔊 | Reggae Blues Pop Timeless Groove 2026"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "ritmos mexicanos que te harán bailar",
+  "n_channels": 3,
+  "channels": [
+   "MexiPulse",
+   "MexiTribe",
+   "Mexa Groove Club"
+  ],
+  "examples": [
+   "MexiPulse | 4541 | 9d | 🇲🇽 Mexican House 🔥 – Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiTribe | 1568 | 11d | 🇲🇽 Mexican House🔥– Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiTribe | 1471 | 5d | 🇲🇽 Mexican House🔥– Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiPulse | 682 | 3d | 🇲🇽 Mexican House 🔥 – Ritmos Mexicanos que Te Harán Bailar 🌴☀️",
+   "MexiPulse | 383 | 10d | 🇲🇽 Mexican House 🔥 – Ritmos Mexicanos que Te Harán Bailar 🌴☀️"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "smooth reggae blues pop chill music",
+  "n_channels": 3,
+  "channels": [
+   "Midnight Reggae Soul",
+   "Velvet Reggae",
+   "Reggae Soul Pop"
+  ],
+  "examples": [
+   "Midnight Reggae Soul | 31139 | 7d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music",
+   "Midnight Reggae Soul | 5198 | 6d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music",
+   "Midnight Reggae Soul | 800 | 1d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music",
+   "Midnight Reggae Soul | 4383 | 4d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music",
+   "Midnight Reggae Soul | 1073 | 2d | Amy Winehouse & Damian Marley - Midnight Confessions | Smooth Reggae Blues Pop Chill Music"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "velvet current",
+  "n_channels": 3,
+  "channels": [
+   "REGGAE SOUL MEMORIES",
+   "Moonlit Reggae Noir",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "REGGAE SOUL MEMORIES | 399 | 12d | Amy Winehouse & Damian Marley - Velvet Current 🔊 | Reggae Blues Pop Timeless Groove 2026",
+   "Moonlit Reggae Noir | 1012 | 8d | Amy Winehouse & Damian Marley - Velvet Current 🔊 | Reggae Blues Pop Timeless Groove 2026",
+   "Reggae Blues Fusion | 13 | 3d | Amy Winehouse & Damian Marley - Velvet Current 🔊 | Reggae Blues Pop Timeless Groove 2026",
+   "Reggae Blues Fusion | 49 | 13d | Amy Winehouse & Damian Marley - Velvet Current 🔊 | Reggae Blues Pop Timeless Groove 2026"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ },
+ {
+  "pattern": "whisper of the tide",
+  "n_channels": 3,
+  "channels": [
+   "Moonlit Reggae Noir",
+   "Velvet Reggae",
+   "Reggae Blues Fusion"
+  ],
+  "examples": [
+   "Moonlit Reggae Noir | 187 | 1d | Amy Winehouse & Damian Marley Style - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Gr",
+   "Moonlit Reggae Noir | 5636 | 15d | Amy Winehouse & Damian Marley Style - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Gr",
+   "Velvet Reggae | 267 | 9d | Adele & Gregory Isaacs - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Rhythms 2026",
+   "Moonlit Reggae Noir | 1250 | 11d | Amy Winehouse & Damian Marley Style - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Gr",
+   "Moonlit Reggae Noir | 118 | 5d | Amy Winehouse & Damian Marley Style - Whisper of the Tide 🔊 | Reggae Blues Pop Timeless Gr"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": true
+ }
+]
