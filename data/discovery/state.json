@@ -1,11 +1,11 @@
 {
  "rotation": {
-  "next_deck": 2,
+  "next_deck": 0,
   "cursor": {
    "activity": 12,
    "era": 12,
-   "format": 6,
-   "region": 6
+   "format": 12,
+   "region": 12
   },
   "history": [
    {
@@ -70,8 +70,29 @@
      "probe:era:medieval",
      "probe:era:baroque"
     ]
+   },
+   {
+    "date": "2026-12-13",
+    "decks": [
+     "format",
+     "region"
+    ],
+    "items": [
+     "probe:format:if you",
+     "probe:format:songs that",
+     "probe:format:playing in another room",
+     "probe:format:inspired",
+     "probe:format:core aesthetic",
+     "probe:format:this is what",
+     "probe:region:MX es",
+     "probe:region:ES es",
+     "probe:region:IT it",
+     "probe:region:ID id",
+     "probe:region:PH en",
+     "probe:region:NG en"
+    ]
    }
   ]
  },
- "last_429": "2026-12-12T08:48:11.523791+00:00"
+ "last_429": "2026-12-12T22:07:35.067895+00:00"
 }
