@@ -1,0 +1,31 @@
+{
+ "tool_slug": "APIFY_RUN_ACTOR_SYNC_GET_DATASET_ITEMS",
+ "seeds": [
+  "BUOACaLEvCE",
+  "YpS4JxxGS3c",
+  "1B3U11W3xdE",
+  "Tb0qsA7g41M",
+  "Yik-fSJzdVs",
+  "eaeqrjBuin0",
+  "O3biI7Tf9u4",
+  "4CiQYAyZo0g"
+ ],
+ "max_usd": 1.34,
+ "arguments": {
+  "actorId": "sian.agency/youtube-related-videos-crawler",
+  "maxTotalChargeUsd": 1.34,
+  "timeout": 280,
+  "waitForFinish": 280,
+  "fields": "videoId,videoTitle,channelId,channelTitle,discoveredVia,publishedTimeText,itemType,depth",
+  "input": {
+   "seedVideoIds": "BUOACaLEvCE,YpS4JxxGS3c,1B3U11W3xdE,Tb0qsA7g41M,Yik-fSJzdVs,eaeqrjBuin0,O3biI7Tf9u4,4CiQYAyZo0g",
+   "maxDepth": 1,
+   "maxBranchPerNode": 10,
+   "maxNodes": 88,
+   "includeShorts": false,
+   "includePlaylists": false,
+   "geo": "US",
+   "lang": "en"
+  }
+ }
+}

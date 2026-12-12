@@ -1,9 +1,9 @@
 {
  "rotation": {
-  "next_deck": 0,
+  "next_deck": 2,
   "cursor": {
-   "activity": 6,
-   "era": 6,
+   "activity": 12,
+   "era": 12,
    "format": 6,
    "region": 6
   },
@@ -49,8 +49,29 @@
      "probe:region:DE de",
      "probe:region:TR tr"
     ]
+   },
+   {
+    "date": "2026-12-12",
+    "decks": [
+     "activity",
+     "era"
+    ],
+    "items": [
+     "probe:activity:sleeping",
+     "probe:activity:cleaning",
+     "probe:activity:painting",
+     "probe:activity:coding",
+     "probe:activity:running",
+     "probe:activity:walking",
+     "probe:era:1980s",
+     "probe:era:1990s",
+     "probe:era:2000s",
+     "probe:era:y2k",
+     "probe:era:medieval",
+     "probe:era:baroque"
+    ]
    }
   ]
  },
- "last_429": "2026-12-10T17:22:18.146640+00:00"
+ "last_429": "2026-12-12T08:48:11.523791+00:00"
 }
