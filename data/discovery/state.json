@@ -1,9 +1,11 @@
 {
  "rotation": {
-  "next_deck": 2,
+  "next_deck": 0,
   "cursor": {
    "activity": 6,
-   "era": 6
+   "era": 6,
+   "format": 6,
+   "region": 6
   },
   "history": [
    {
@@ -26,8 +28,29 @@
      "probe:era:1960s",
      "probe:era:1970s"
     ]
+   },
+   {
+    "date": "2026-12-10",
+    "decks": [
+     "format",
+     "region"
+    ],
+    "items": [
+     "probe:format:pov",
+     "probe:format:songs for when",
+     "probe:format:a playlist for",
+     "probe:format:it's okay to",
+     "probe:format:you're the main character",
+     "probe:format:music to feel",
+     "probe:region:BR pt",
+     "probe:region:JP ja",
+     "probe:region:KR ko",
+     "probe:region:FR fr",
+     "probe:region:DE de",
+     "probe:region:TR tr"
+    ]
    }
   ]
  },
- "last_429": "2026-12-07T12:43:12.146419+00:00"
+ "last_429": "2026-12-10T17:22:18.146640+00:00"
 }

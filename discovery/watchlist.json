@@ -1341,6 +1341,34 @@
    "status": "closed",
    "date": "2026-12-07",
    "note": "rakip 314k save"
+  },
+  "holy-larp": {
+   "status": "opened",
+   "playlist": "4bB0xDFVlgeDbIVOrhhY3k",
+   "date": "2026-12-10",
+   "saves": {
+    "2026-12-10": 0
+   },
+   "note": "larp playlist kümesi: 25+ kanal, en iyi video 443k/1 ay; Spotify holy larp en iyi rakip 2.2k"
+  },
+  "sinister-larp": {
+   "status": "opened",
+   "playlist": "3e4CM3lKyECj7u5el0aEUh",
+   "date": "2026-12-10",
+   "saves": {
+    "2026-12-10": 0
+   },
+   "note": "Spotify sinister larp en iyi rakip 549"
+  },
+  "larp-generic": {
+   "status": "closed",
+   "date": "2026-12-10",
+   "note": "genel larp: LARP MIX 80.7k, Larping playlist 20k, Spotify Larping Mix"
+  },
+  "dark-triad-hardtekk": {
+   "status": "closed",
+   "date": "2026-12-10",
+   "note": "Dark Triad/BP Edit 148k, 136k"
   }
  }
 }
