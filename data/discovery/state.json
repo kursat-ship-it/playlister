@@ -1,9 +1,9 @@
 {
  "rotation": {
-  "next_deck": 0,
+  "next_deck": 2,
   "cursor": {
-   "activity": 12,
-   "era": 12,
+   "activity": 0,
+   "era": 2,
    "format": 12,
    "region": 12
   },
@@ -91,8 +91,29 @@
      "probe:region:PH en",
      "probe:region:NG en"
     ]
+   },
+   {
+    "date": "2026-12-19",
+    "decks": [
+     "activity",
+     "era"
+    ],
+    "items": [
+     "probe:activity:dinner party",
+     "probe:activity:getting ready",
+     "probe:activity:yoga",
+     "probe:activity:barber shop",
+     "probe:activity:shop / store",
+     "probe:activity:wedding",
+     "probe:era:victorian",
+     "probe:era:retro future",
+     "probe:era:soviet",
+     "probe:era:ancient",
+     "probe:era:1920s",
+     "probe:era:1930s"
+    ]
    }
   ]
  },
- "last_429": "2026-12-12T22:07:35.067895+00:00"
+ "last_429": "2026-12-19T08:24:02.520550+00:00"
 }
