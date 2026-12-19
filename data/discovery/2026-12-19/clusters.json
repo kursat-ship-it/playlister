@@ -1,0 +1,836 @@
+[
+ {
+  "pattern": "best romantic for your memories tonight",
+  "n_channels": 11,
+  "channels": [
+   "Romantic Meloria",
+   "Love Roses",
+   "Lovely Day",
+   "Romantic Rhythm",
+   "Love Songs Forever",
+   "Wonder Days",
+   "Passionate Rhythm",
+   "Jayu",
+   "Forever Afterglow",
+   "Soft Sunshine",
+   "Golden Melody "
+  ],
+  "examples": [
+   "Romantic Meloria | 2026-12-02 |  | The Most Beautiful Love Songs 💕 70s 80s 90s Greatest Hits | Best Romantic For Your Memorie",
+   "Romantic Meloria | 2026-12-02 |  | The Most Beautiful Love Songs 💕 70s 80s 90s Greatest Hits | Best Romantic For Your Memorie",
+   "Love Roses | 2026-12-05 |  | The Most Beautiful Love Songs 💕 70s 80s 90s Greatest Hits | Best Romantic For Your Memorie",
+   "Lovely Day | 2026-12-18 |  | The Most Beautiful Love Songs 🌻 70s 80s 90s Greatest Hits | Best Romantic For Your Memorie",
+   "Romantic Rhythm | 2026-12-05 |  | The Most Beautiful Love Songs 💕Ultimate Love Songs 80s 90s | Best Romantic For Your Memori"
+  ],
+  "independent_channels": 11,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "best romantic classics for your memories",
+  "n_channels": 10,
+  "channels": [
+   "Romantic Meloria",
+   "Love Songs Vintage",
+   "Vintage Romantic Classics",
+   "MELORIA ROMANTIC",
+   "Azure Chords",
+   "Soft Romantic Flower",
+   "Golden Romantic Memories",
+   "Lovely Melodies",
+   "Golden Love Songs",
+   "2AM Studio"
+  ],
+  "examples": [
+   "Romantic Meloria | 2026-12-09 |  | BEST 100 RELAXING LOVE SONGS ❤️ 70s 80s 90s GREATEST HITS | Best Romantic Classics For You",
+   "Romantic Meloria | 2026-12-09 |  | BEST 100 RELAXING LOVE SONGS ❤️ 70s 80s 90s GREATEST HITS | Best Romantic Classics For You",
+   "Love Songs Vintage | 2026-11-26 |  | BEST 100 RELAXING LOVE SONGS ❤️ 70s 80s 90s GREATEST HITS | Best Romantic Classics For You",
+   "Love Songs Vintage | 2026-12-10 |  | BEST 100 RELAXING LOVE SONGS ❤️ 70s 80s 90s GREATEST HITS | Best Romantic Classics For You",
+   "Love Songs Vintage | 2026-12-12 |  | BEST 100 RELAXING LOVE SONGS ❤️ 70s 80s 90s GREATEST HITS | Best Romantic Classics For You"
+  ],
+  "independent_channels": 10,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "deep grooves & broken beats space mix",
+  "n_channels": 6,
+  "channels": [
+   "Funky Galaxy",
+   "ORBITAL FUNK",
+   "Retro Vibe Odyssey",
+   "Retro Vibe Essence",
+   "Retro Soul Odyssey",
+   "Cosmic Groove"
+  ],
+  "examples": [
+   "Funky Galaxy | 2026-11-24 |  | ODYSSEY to Cosmic Funk  | Deep Grooves & Broken Beats Space Mix",
+   "ORBITAL FUNK | 2026-12-14 |  | ODYSSEY to Cosmic Funk  | Deep Grooves & Broken Beats Space Mix",
+   "Retro Vibe Odyssey | 2026-12-02 |  | ODYSSEY to Cosmic Funk | Deep Grooves & Broken Beats Space Mix",
+   "ORBITAL FUNK | 2026-12-04 |  | ODYSSEY to Cosmic Funk  | Deep Grooves & Broken Beats Space Mix",
+   "Retro Vibe Essence | 2026-12-06 |  | ODYSSEY to Cosmic Funk | Deep Grooves & Broken Beats Space Mix"
+  ],
+  "independent_channels": 5,
+  "ai_hint_channels": 0,
+  "risk": [
+   "benzer adlı kanallar (aynı operatör olabilir)"
+  ],
+  "theme_done": false
+ },
+ {
+  "pattern": "odyssey to cosmic funk",
+  "n_channels": 6,
+  "channels": [
+   "Funky Galaxy",
+   "ORBITAL FUNK",
+   "Retro Vibe Odyssey",
+   "Retro Vibe Essence",
+   "Retro Soul Odyssey",
+   "Cosmic Groove"
+  ],
+  "examples": [
+   "Funky Galaxy | 2026-11-24 |  | ODYSSEY to Cosmic Funk  | Deep Grooves & Broken Beats Space Mix",
+   "ORBITAL FUNK | 2026-12-14 |  | ODYSSEY to Cosmic Funk  | Deep Grooves & Broken Beats Space Mix",
+   "Retro Vibe Odyssey | 2026-12-02 |  | ODYSSEY to Cosmic Funk | Deep Grooves & Broken Beats Space Mix",
+   "ORBITAL FUNK | 2026-12-04 |  | ODYSSEY to Cosmic Funk  | Deep Grooves & Broken Beats Space Mix",
+   "Retro Vibe Essence | 2026-12-06 |  | ODYSSEY to Cosmic Funk | Deep Grooves & Broken Beats Space Mix"
+  ],
+  "independent_channels": 5,
+  "ai_hint_channels": 0,
+  "risk": [
+   "benzer adlı kanallar (aynı operatör olabilir)"
+  ],
+  "theme_done": false
+ },
+ {
+  "pattern": "bread lobo eagles & more",
+  "n_channels": 5,
+  "channels": [
+   "Isle X",
+   "Sweet Seventeen",
+   "BritRiff Empire",
+   "Spanish Music Dreams",
+   "NEXORA 168"
+  ],
+  "examples": [
+   "Isle X | 2026-12-04 |  | Mellow Rock Classics ❤️ Greatest Soft Rock Hits of the 70s | Bread, Lobo, Eagles & More",
+   "Sweet Seventeen | 2026-12-07 |  | Mellow Rock Classics ❤️ Greatest Soft Rock Hits of the 70s | Bread, Lobo, Eagles & More",
+   "BritRiff Empire | 2026-12-07 |  | Timeless Soft Rock Classics ❤️ Best 70s Mellow Rock Hits | Bread, Lobo, Eagles & More",
+   "Spanish Music Dreams | 2026-12-05 |  | Mellow Rock Classics ❤️ Greatest Soft Rock Hits of the 70s | Bread, Lobo, Eagles & More",
+   "NEXORA 168 | 2026-12-14 |  | Mellow Rock Classics ❤️ (No Ads) Greatest Soft Rock Hits of the 70s | Bread, Lobo, Eagles "
+  ],
+  "independent_channels": 5,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "relaxing love songs",
+  "n_channels": 5,
+  "channels": [
+   "Romantic Meloria",
+   "Love Roses",
+   "L.A love songs",
+   "Love Songs Forever",
+   "Love Song Memories"
+  ],
+  "examples": [
+   "Romantic Meloria | 2026-12-01 |  | 100 Timeless Love Songs ❤️ Greatest Romantic Love Songs 70s 80s 90s | Relaxing Love Songs",
+   "Love Roses | 2026-12-04 |  | 100 Timeless Love Songs ❤️ Greatest Romantic Love Songs 70s 80s 90s | Relaxing Love Songs",
+   "Romantic Meloria | 2026-12-01 |  | 100 Timeless Love Songs ❤️ Greatest Romantic Love Songs 70s 80s 90s | Relaxing Love Songs",
+   "L.A love songs | 2026-12-09 |  | RELAXING LOVE SONGS ❤️ | Best Old Love Songs 70s 80s 90s",
+   "Romantic Meloria | 2026-12-01 |  | 100 Timeless Love Songs ❤️ Greatest Romantic Love Songs 70s 80s 90s | Relaxing Love Songs"
+  ],
+  "independent_channels": 5,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "study sleep & chill",
+  "n_channels": 5,
+  "channels": [
+   "Afno Beats Official ",
+   "ABMusicofficial",
+   "Adhoora Ishq",
+   "HINDI HEARTBROKEN SONGS",
+   "Ultimate Romantic Songs "
+  ],
+  "examples": [
+   "Afno Beats Official  | 2469 | 1d | 🎶 2026 Ultimate Mind Relaxing Lofi Beats | Study,Sleep & Chill 🎧🎵",
+   "Afno Beats Official  | 2241 | 1d | 🎶 2026 Ultimate Mind Relaxing Lofi Beats | Study,Sleep & Chill 🎧🎵",
+   "ABMusicofficial | 2063 | 1d | 🎶2026Ultimate Mind Relaxing Lofi Beats | Study,  Sleep & Chill🎧",
+   "Adhoora Ishq | 1483 | 1d | 🎶2026Ultimate Mind Relaxing Lofi Beats | Study,  Sleep & Chill🎧",
+   "Afno Beats Official  | 1451 | 1d | 🎶 2026 Ultimate Mind Relaxing Lofi Beats | Study,Sleep & Chill 🎧🎵"
+  ],
+  "independent_channels": 5,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "the ultimate girl power playlist",
+  "n_channels": 5,
+  "channels": [
+   "𝒢𝓁𝑜𝓈𝓈𝓎",
+   "𝕋𝕠𝕠 ℙ𝕣𝕖𝕥𝕥𝕪",
+   "Baddie O’Clock",
+   "Female Force",
+   "Baddie At Nine"
+  ],
+  "examples": [
+   "𝒢𝓁𝑜𝓈𝓈𝓎 | 2026-12-05 |  | Getting Ready Playlist - The Ultimate Girl Power Playlist",
+   "𝕋𝕠𝕠 ℙ𝕣𝕖𝕥𝕥𝕪 | 2026-12-14 |  | Getting Ready Playlist - The Ultimate Girl Power Playlist 💅🏻  [playlist]",
+   "𝕋𝕠𝕠 ℙ𝕣𝕖𝕥𝕥𝕪 | 2026-12-11 |  | Getting Ready Playlist - The Ultimate Girl Power Playlist 💅🏻  [playlist]",
+   "Baddie O’Clock | 2026-12-06 |  | Getting Ready Playlist - The Ultimate Girl Power Playlist 💅🏻",
+   "𝒢𝓁𝑜𝓈𝓈𝓎 | 2026-12-14 |  | Getting Ready Playlist - The Ultimate Girl Power Playlist"
+  ],
+  "independent_channels": 5,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "best romantic oldies for your memories tonight",
+  "n_channels": 4,
+  "channels": [
+   "Romantic Meloria",
+   "Vintage Love Songs",
+   "Love Song Memories",
+   "Eternal Love Songs"
+  ],
+  "examples": [
+   "Romantic Meloria | 87569 | 12d | 100 BEST LOVE SONGS OF ALL TIME ❤️ 70s 80s 90s | Best Romantic Oldies For Your Memories To",
+   "Vintage Love Songs | 6199 | 6d | 100 GREATEST LOVE SONGS ❤️70s 80s 90s GREATEST HITS | Best Romantic Oldies For Your Memori",
+   "Love Song Memories | 5271 | 14d | 50 GREATEST LOVE SONGS ❤️70s 80s 90s GREATEST HITS | Best Romantic Oldies For Your Memorie",
+   "Vintage Love Songs | 1493 | 8d | 100 GREATEST LOVE SONGS ❤️70s 80s 90s GREATEST HITS | Best Romantic Oldies For Your Memori",
+   "Eternal Love Songs | 91 | 17d | 50 GREATEST LOVE SONGS ❤️70s 80s 90s GREATEST HITS | Best Romantic Oldies For Your Memorie"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "dark jazz & cinematic trip hop",
+  "n_channels": 4,
+  "channels": [
+   "General Mahardika",
+   "Jazz Haze",
+   "Garafa Jazz",
+   "Dark Jazz Society"
+  ],
+  "examples": [
+   "General Mahardika | 132 | 3d | Dark Jazz & Cinematic Trip-Hop // Atmospheric Sounds for the Last Night Drive",
+   "Jazz Haze | 1604 | 26d | Dark Jazz & Cinematic Trip-Hop // Music for Night Driving // GLASS RAIN FEVER",
+   "General Mahardika | 488 | 23d | Dark Jazz & Cinematic Trip-Hop // Moody Sounds for a City Lost in Shadows",
+   "Jazz Haze | 1673 | 30d | Dark Jazz & Cinematic Trip-Hop // Music for Night Driving // VELVET SHADOW RADIO",
+   "General Mahardika | 238 | 11d | Dark Jazz & Cinematic Trip-Hop // Atmospheric Music for Rainless Night Drives"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "galau lagu nostalgia 2000an indonesia",
+  "n_channels": 4,
+  "channels": [
+   "Aisyah Purba",
+   "SJ BYL",
+   "Teman_dengar",
+   "ANIMASI ANAK ANAK"
+  ],
+  "examples": [
+   "Aisyah Purba | 5695 | 11d | Galau Lagu Nostalgia 2000an Indonesia | Lagu Pop 2000an Indonesia Kenangan PT Mencari Cint",
+   "SJ BYL | 380 | 7d | Galau! Lagu Nostalgia 2000an Indonesia | Lagu Pop 2000an Indonesia Kenangan PT Mencari Cin",
+   "Teman_dengar | 13365 | 14d | Galau! Lagu Nostalgia 2000an Indonesia | Lagu Pop 2000an Indonesia Kenangan - TANPA IKLAN",
+   "ANIMASI ANAK ANAK | 1176 | 12d | Galau! Lagu Nostalgia 2000an Indonesia | Lagu Pop 2000an Indonesia Kenangan PT Mencari Cin"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "getting ready playlist",
+  "n_channels": 4,
+  "channels": [
+   "𝕋𝕠𝕠 ℙ𝕣𝕖𝕥𝕥𝕪",
+   "𝒢𝓁𝑜𝓈𝓈𝓎",
+   "Baddie O’Clock",
+   "Baddie At Nine"
+  ],
+  "examples": [
+   "𝕋𝕠𝕠 ℙ𝕣𝕖𝕥𝕥𝕪 | 2026-12-15 |  | GRWM Music - Getting Ready Playlist 💄  [playlist]",
+   "𝒢𝓁𝑜𝓈𝓈𝓎 | 2026-12-05 |  | Getting Ready Playlist - The Ultimate Girl Power Playlist",
+   "𝕋𝕠𝕠 ℙ𝕣𝕖𝕥𝕥𝕪 | 2026-12-14 |  | Getting Ready Playlist - The Ultimate Girl Power Playlist 💅🏻  [playlist]",
+   "𝕋𝕠𝕠 ℙ𝕣𝕖𝕥𝕥𝕪 | 2026-12-11 |  | Getting Ready Playlist - The Ultimate Girl Power Playlist 💅🏻  [playlist]",
+   "Baddie O’Clock | 2026-12-06 |  | Getting Ready Playlist - The Ultimate Girl Power Playlist 💅🏻"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "old is gold",
+  "n_channels": 4,
+  "channels": [
+   "Classic Rewind",
+   "Bollywood Dhamaka",
+   "Hasu Mia",
+   "BM RIDER01"
+  ],
+  "examples": [
+   "Classic Rewind | 172810 | 2d | Golden Hits –Nonstop Old songs | Old is Gold | Evergreen Old Hindi Songs | Classic Rewind",
+   "Classic Rewind | 4928275 | 23d | Golden Hits – Nonstop | Old is Gold | Evergreen Old Hindi Songs | Classic Rewind",
+   "Classic Rewind | 673794 | 30d | Aaja Piya Tohe Pyar Doon | Evergreen Romantic Song | Old Is Gold | Retro Cover | Classic R",
+   "Bollywood Dhamaka | 33906 | 3d | Evergreen Love Hits | 90s Bollywood Love Songs | 90s Hits Hindi Songs | Hindi Gane | Old I",
+   "Hasu Mia | 9324 | 1d | 90s Purane Gaane | 90s Bollywood Evergreen Songs | 90s Hindi Songs | Old Is Gold | Hindi G"
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "soviet retrofuturism",
+  "n_channels": 4,
+  "channels": [
+   "Red Star Radio",
+   "Red Star Odyssey",
+   "Kosmos Horizon",
+   "L-MEOW"
+  ],
+  "examples": [
+   "Red Star Radio | 2026-12-06 |  | Echoes of an Extinct Civilization | Soviet Retrofuturism | 2 Hours of Cosmic Mystery",
+   "Red Star Odyssey | 2026-11-23 |  | Inside a Giant Asteroid Mining Ship | Soviet Retrofuturism | Sci-Fi Ambient",
+   "Red Star Odyssey | 2026-11-21 |  | [LIVE ARCHIVE] Underwater Cities of the Interstellar Union 🌊 | Soviet Retrofuturism • Sci-",
+   "Kosmos Horizon | 2026-12-09 |  | Lunar Solar Array | Soviet Retrofuturism | Sci-Fi Ambient",
+   "Kosmos Horizon | 2026-11-27 |  | Lunar Power Grid | Soviet Retrofuturism | Sci-Fi Ambient"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [
+   "benzer adlı kanallar (aynı operatör olabilir)"
+  ],
+  "theme_done": false
+ },
+ {
+  "pattern": "wedding songs",
+  "n_channels": 4,
+  "channels": [
+   "SPARKZ BROTHERS",
+   "Tips Official",
+   "DJ PRKS SPARKZ",
+   "SVIP REMIX SONGS"
+  ],
+  "examples": [
+   "SPARKZ BROTHERS | 2026-12-05 |  | The Wedding Mashup 2026 Jukebox | SparkZ Brothers | Best Romantic Wedding Songs | Wedding ",
+   "Tips Official | 2026-12-12 |  | Non-Stop Wedding Dance Songs Jukebox | Shaadi Ke Gane | Bollywood Sangeet Ke Gane | Weddin",
+   "SPARKZ BROTHERS | 2026-12-05 |  | The Wedding Mashup 2026 Jukebox | SparkZ Brothers | Best Romantic Wedding Songs | Wedding ",
+   "DJ PRKS SPARKZ | 2026-11-28 |  | The Wedding Mashup 2026 | DJ Prks SparkZ | Best Romantic Wedding Songs | Wedding Songs 202",
+   "SVIP REMIX SONGS | 2026-12-12 |  | The Wedding Mashup 2026 Jukebox | SVIP REMIX SONGS | Best Romantic Wedding Song | Wedding "
+  ],
+  "independent_channels": 4,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "1 hour nonstop",
+  "n_channels": 3,
+  "channels": [
+   "Run Sounds Lab",
+   "Sub2 Running Music",
+   "Race Running Music"
+  ],
+  "examples": [
+   "Run Sounds Lab | 2026-12-02 |  | BEACH CITY RUN 🌇 160–170 BPM Running Music 2026 | 1 Hour Nonstop",
+   "Run Sounds Lab | 2026-11-24 |  | PEAK PACE 🏔️ 160–170 BPM Running Music 2026 | 1 Hour Nonstop",
+   "Run Sounds Lab | 2026-12-10 |  | TRACK DAY ⚡160–170 BPM Running Music 2026 | 1 Hour Nonstop",
+   "Sub2 Running Music | 2026-11-25 |  | STRONGER WITH EVERY MILE ⚡ 170 BPM Running Music 2026 | 1 Hour Nonstop",
+   "Sub2 Running Music | 2026-11-29 |  | BUILT FOR MORE ⚡ 170 BPM Running Music 2026 | 1 Hour Nonstop"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "160 bpm",
+  "n_channels": 3,
+  "channels": [
+   "Run With Music ",
+   "GOAT Music Running",
+   "Race Running Music"
+  ],
+  "examples": [
+   "Run With Music  | 6327 | 9d | Best Running Music 2026 🔥 | 130 - 160 BPM | Running & Jogging, Workout Playlist",
+   "Run With Music  | 1908 | 3d | Best Running Music 2026 🔥 | 130 - 160 BPM | Running & Jogging, Workout Playlist",
+   "Run With Music  | 7226 | 14d | Best Running Music 2026 🔥 | 130 - 160 BPM | Running & Jogging High-Energy Songs",
+   "GOAT Music Running | 146 | 1d | BREAK THE LIMIT ⚡ | Best Running Music 130–160 BPM | High Energy for Running, Jogging & En",
+   "Run With Music  | 6998 | 17d | Best Running Music 2026 🔥 | 130 - 160 BPM | Running & Jogging High-Energy Songs"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "170 bpm",
+  "n_channels": 3,
+  "channels": [
+   "Heartbeats EDM",
+   "Run Sounds Lab",
+   "GOAT Music Running"
+  ],
+  "examples": [
+   "Heartbeats EDM | 2026-12-09 |  | RUNNING MUSIC 2027 | 170 BPM | HIIT CARDIO WORKOUT MUSIC | POSITIVE VIBES | HIP HOP RAP ED",
+   "Run Sounds Lab | 1322 | 19d | Running Music 2026 | 160–170 BPM | Ocean Run Energy • Nonstop Workout Mix",
+   "Run Sounds Lab | 797 | 13d | Best Running Music 2026 | 160–170 BPM | Run Beyond Limits • Nonstop Workout Mix",
+   "GOAT Music Running | 129 | 8d | Running Music That Keeps You Going ⚡ High-Energy Songs for Every Mile | 130–170 BPM",
+   "GOAT Music Running | 165 | 10d | CHASE THE LIMIT ⚡ | 170 BPM | High Energy Running & Workout Music"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "2026ultimate mind relaxing lofi beats",
+  "n_channels": 3,
+  "channels": [
+   "ABMusicofficial",
+   "Adhoora Ishq",
+   "Ultimate Romantic Songs "
+  ],
+  "examples": [
+   "ABMusicofficial | 2063 | 1d | 🎶2026Ultimate Mind Relaxing Lofi Beats | Study,  Sleep & Chill🎧",
+   "Adhoora Ishq | 1483 | 1d | 🎶2026Ultimate Mind Relaxing Lofi Beats | Study,  Sleep & Chill🎧",
+   "Adhoora Ishq | 1251 | 1d | 🎶2026Ultimate Mind Relaxing Lofi Beats | Study,  Sleep & Chill🎧",
+   "ABMusicofficial | 1809 | 2d | 🎶2026Ultimate Mind Relaxing Lofi Beats | Study,  Sleep & Chill🎧",
+   "Adhoora Ishq | 879 | 1d | 🎶2026Ultimate Mind Relaxing Lofi Beats | Study,  Sleep & Chill🎧"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "90s wedding songs",
+  "n_channels": 3,
+  "channels": [
+   "Tips Official",
+   "90s Melodies Songs",
+   "Bollywood Dhamaka"
+  ],
+  "examples": [
+   "Tips Official | 2026-12-08 |  | 90s Wedding Songs |  90's Bollywood Songs | Shaadi Songs | Tujhko Hi Dulhan Banaonga | Hin",
+   "90s Melodies Songs | 2026-12-05 |  | 🌹90s  Wedding Songs❤️ | Evergreen Shaadi Special | Old Is Gold Romantic Hits💖",
+   "Bollywood Dhamaka | 2026-12-11 |  | Dulhan Hum Le Jayenge  Wedding Songs | 90s Wedding Songs | Shaadi Songs | Tujhko Hi Dulhan"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "alka yagnik",
+  "n_channels": 3,
+  "channels": [
+   "Bollywood Female Singers",
+   "Gaane Naye Purane",
+   "Bollywood Dhamaka"
+  ],
+  "examples": [
+   "Bollywood Female Singers | 2026-12-10 |  | BOLLYWOOD WEDDING SONGS 💖 | Evergreen 90s Shaadi Songs | Sajan Sajan | Alka Yagnik - Lata ",
+   "Gaane Naye Purane | 2026-12-15 |  | 90s Saajan Ki Deewani | NON - STOP DANCE HITS | Madhuri & Mamta Kulkarni & Urmila | Alka Y",
+   "Bollywood Dhamaka | 20715 | 1d | Kunwara Nahin Marna | Jaan | Ajay Devgn, Twinkle Khanna | Alka Yagnik | 90's Love Song | H"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "audio jukebox",
+  "n_channels": 3,
+  "channels": [
+   "SVF Music",
+   "YRF Music",
+   "Hasu Mia"
+  ],
+  "examples": [
+   "SVF Music | 2026-12-10 |  | Non-Stop বিয়ের গান | Bengali Wedding Hit Songs | Audio Jukebox | Biyer Gaan | SVF Music",
+   "YRF Music | 2026-12-10 |  | Romantic Couple Dance Songs | Audio Jukebox | Bollywood Wedding Hits | Love Hits",
+   "Hasu Mia | 362 | 1d | Jo Bhi Kasmein | 90s Love Songs | 90s Superhit Gaane | Hindi Songs | Old Hits Songs | Audi",
+   "Hasu Mia | 264 | 1d | Palki Mein Hoke | 90's Love Songs | 90s Superhit Gaane | Hit Hindi Songs | Old Songs | Aud"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "barbershop music",
+  "n_channels": 3,
+  "channels": [
+   "ExpertMusic: Beauty",
+   "anym4l AI",
+   "Rap Union Worldwide"
+  ],
+  "examples": [
+   "ExpertMusic: Beauty | 2026-12-11 |  | Barbershop Music | Pop Rock & Soul",
+   "anym4l AI | 2026-12-09 |  | 💈 Músicas para Barbearia | Barbershop Music — Chill Hip-Hop, R&B & Smooth Beats (3 Hours)",
+   "Rap Union Worldwide | 2026-11-26 |  | BARBERSHOP MUSIC 2026 | ENGLISH DRILL, HIP-HOP, RAP & URBAN BARBER VIBES",
+   "ExpertMusic: Beauty | 2026-12-04 |  | Barbershop Music | Winter Hip Hop",
+   "ExpertMusic: Beauty | 2026-11-27 |  | Barbershop Music | Pop-rock"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 1,
+  "risk": [
+   "1 kanalda AI ibaresi"
+  ],
+  "theme_done": false
+ },
+ {
+  "pattern": "best running music",
+  "n_channels": 3,
+  "channels": [
+   "GOAT Music Running",
+   "Run With Music ",
+   "Run Sounds Lab"
+  ],
+  "examples": [
+   "GOAT Music Running | 9804 | 25d | BEST RUNNING MUSIC 2027 ⚡ | High BPM Workout Mix for Running & Endurance",
+   "Run With Music  | 6327 | 9d | Best Running Music 2026 🔥 | 130 - 160 BPM | Running & Jogging, Workout Playlist",
+   "Run With Music  | 1908 | 3d | Best Running Music 2026 🔥 | 130 - 160 BPM | Running & Jogging, Workout Playlist",
+   "Run With Music  | 7226 | 14d | Best Running Music 2026 🔥 | 130 - 160 BPM | Running & Jogging High-Energy Songs",
+   "Run With Music  | 6998 | 17d | Best Running Music 2026 🔥 | 130 - 160 BPM | Running & Jogging High-Energy Songs"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "cozy fireplace ambience & medieval celtic fantasy music",
+  "n_channels": 3,
+  "channels": [
+   "Mythical Escape",
+   "The Celtic Grove",
+   "Hearthlight Highlands"
+  ],
+  "examples": [
+   "Mythical Escape | 2026-12-05 |  | Witch's Winter Cottage🕯️| Cozy Fireplace Ambience & Medieval Celtic Fantasy Music",
+   "The Celtic Grove | 2026-12-09 |  | [Celtic Music] Witch's Winter Cottage | Cozy Fireplace Ambience & Medieval Celtic Fantasy ",
+   "Hearthlight Highlands | 2026-12-18 |  | Witch's Winter Cottage🕯️| Cozy Fireplace Ambience & Medieval Celtic Fantasy Music",
+   "Mythical Escape | 48354 | 14d | Witch's Winter Cottage🕯️| Cozy Fireplace Ambience & Medieval Celtic Fantasy Music"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "dark jazz & smoky trip hop",
+  "n_channels": 3,
+  "channels": [
+   "Jazz Haze",
+   "General Mahardika",
+   "Garafa Jazz"
+  ],
+  "examples": [
+   "Jazz Haze | 1420 | 24d | Dark Jazz & Smoky Trip-Hop // Music for Rainy Midnight Drives",
+   "General Mahardika | 477 | 21d | Dark Jazz & Smoky Trip-Hop // Cinematic Music for Late-Night City Streets",
+   "General Mahardika | 170 | 15d | Dark Jazz & Smoky Trip-Hop // Atmospheric Music for the Final Hours of Night",
+   "General Mahardika | 137 | 9d | Dark Jazz & Smoky Trip-Hop // Atmospheric Sounds for Empty Highways",
+   "Garafa Jazz | 53 | 22d | GJ - Dark Jazz & Smoky Trip-Hop // Music for Silent Lovers | Black Orchid | Playlist 2027 "
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "dark jazz & trip hop",
+  "n_channels": 3,
+  "channels": [
+   "Copper Rain Radio",
+   "Sepia Signal",
+   "Garafa Jazz"
+  ],
+  "examples": [
+   "Copper Rain Radio | 487 | 5d | Dark Jazz & Trip-Hop | Honey Overdrive | Playlist",
+   "Copper Rain Radio | 511 | 7d | Dark Jazz & Trip-Hop | Half a Spark | Playlist",
+   "Copper Rain Radio | 1416 | 11d | Dark Jazz & Trip-Hop | Fever Poster | Playlist",
+   "Copper Rain Radio | 762 | 3d | Dark Jazz & Trip-Hop | Midnight Fader | Playlist",
+   "Sepia Signal | 277 | 5d | Dark Jazz & Trip Hop | Midnight Riff | Playlist"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "dark jazz noir jazz & downtempo trip hop",
+  "n_channels": 3,
+  "channels": [
+   "Mavelle Smooth Jazz",
+   "Dark Jazz Society",
+   "Enola Holmes"
+  ],
+  "examples": [
+   "Mavelle Smooth Jazz | 2517 | 4d | Dark Jazz, Noir Jazz & Downtempo Trip-Hop // Music for Sleepless Nights and Roads Without ",
+   "Mavelle Smooth Jazz | 1157 | 2d | Dark Jazz, Noir Jazz & Downtempo Trip-Hop // Music for Neon Nights and the Weight of Being",
+   "Mavelle Smooth Jazz | 1224 | 3d | Dark Jazz, Noir Jazz & Downtempo Trip-Hop // Music for Empty Streets, Heavy Rain and Lonel",
+   "Mavelle Smooth Jazz | 287 | 1d | \"I Thought You Were Coming Back\" — Dark Jazz, Noir Jazz & Downtempo Trip-Hop",
+   "Mavelle Smooth Jazz | 1378 | 6d | Dark Jazz, Noir Jazz & Downtempo Trip-Hop // Music for Thunderstorms and Empty Cafés"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "harlem swing",
+  "n_channels": 3,
+  "channels": [
+   "Golden Harlem Swing",
+   "Harlem Golden Jazz",
+   "HARLEM SWING"
+  ],
+  "examples": [
+   "Golden Harlem Swing | 52 | 10d | HARLEM SWING – Vintage 1940s Big Band Jazz (No Vocals)",
+   "Harlem Golden Jazz | 2 | 3d | HARLEM SWING – Vintage 1940s Big Band Jazz (No Vocals)",
+   "Harlem Golden Jazz | 13 | 9d | HARLEM SWING – Vintage 1940s Big Band Jazz (No Vocals)",
+   "Golden Harlem Swing | 1 | 4d | HARLEM SWING – Vintage 1940s Big Band Jazz (No Vocals)",
+   "HARLEM SWING | 47 | 15d | HARLEM SWING – Vintage 1940s Big Band Jazz (No Vocals)"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "heavy rain and thunder sounds for sleeping",
+  "n_channels": 3,
+  "channels": [
+   "Stormy Black Screen",
+   "Healing Rain - ASMR",
+   "Deep Sleep Rain"
+  ],
+  "examples": [
+   "Stormy Black Screen | 17182 | 3d | 🔴 Heavy Rain and Thunder Sounds for Sleeping - Black Screen | Calm Your Mind and Drift to ",
+   "Stormy Black Screen | 35785 | 9d | 🔴 Heavy Rain and Thunder Sounds for Sleeping - Black Screen Live Stream | Thunderstorm Sle",
+   "Healing Rain - ASMR | 8510 | 5d | 🔴 Heavy Rain and Thunder Sounds for Sleeping - Black Screen | Relax Your Mind and Sleep So",
+   "Healing Rain - ASMR | 9205 | 7d | 🔴 Heavy Rain and Thunder Sounds for Sleeping - Black Screen | Fall Asleep Fast & Enjoy Dee",
+   "Deep Sleep Rain | 4396 | 3d | Heavy Rain and Thunder Sounds for Sleeping - Black Screen ☁ Defeat Insomnia in 5 Minutes -"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "lagu pop 2000an indonesia kenangan pt mencari cinta sejati",
+  "n_channels": 3,
+  "channels": [
+   "Aisyah Purba",
+   "SJ BYL",
+   "ANIMASI ANAK ANAK"
+  ],
+  "examples": [
+   "Aisyah Purba | 5695 | 11d | Galau Lagu Nostalgia 2000an Indonesia | Lagu Pop 2000an Indonesia Kenangan PT Mencari Cint",
+   "SJ BYL | 380 | 7d | Galau! Lagu Nostalgia 2000an Indonesia | Lagu Pop 2000an Indonesia Kenangan PT Mencari Cin",
+   "ANIMASI ANAK ANAK | 1176 | 12d | Galau! Lagu Nostalgia 2000an Indonesia | Lagu Pop 2000an Indonesia Kenangan PT Mencari Cin"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "louis jazz cafe",
+  "n_channels": 3,
+  "channels": [
+   "Timeless Jazz Café",
+   "New Orleans Jazz Lounge",
+   "LouisJazzCafe"
+  ],
+  "examples": [
+   "Timeless Jazz Café | 2026-12-05 |  | 1920s Dixieland Jazz 🎺 Saturday Night Stomp | Lively New Orleans Jazz | Louis Jazz Cafe Vo",
+   "New Orleans Jazz Lounge | 2026-11-20 |  | [playlist] Old Jazz / 1920s New Orleans Jazz | Louis Jazz Cafe Vol. 22",
+   "Timeless Jazz Café | 266 | 2d | 1920s Dixieland Jazz 🎺 Saturday Night Stomp | Lively New Orleans Jazz | Louis Jazz Cafe Vo",
+   "New Orleans Jazz Lounge | 218 | 3d | Sunday Morning on Royal Street | 1920s New Orleans Jazz & Dixieland | Louis Jazz Cafe Vol.",
+   "New Orleans Jazz Lounge | 183 | 5d | [playlist] Old Jazz / 1920s New Orleans Jazz | Louis Jazz Cafe Vol. 37"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "running music",
+  "n_channels": 3,
+  "channels": [
+   "GoCanGo",
+   "Heartbeats EDM",
+   "Run Sounds Lab"
+  ],
+  "examples": [
+   "GoCanGo | 2026-11-20 |  | 🏃 뛰기 싫은 날에도 끝까지 달리게 만드는 음악🔥 170BPM 러닝 플레이리스트 | Running Music",
+   "Heartbeats EDM | 2026-12-09 |  | RUNNING MUSIC 2027 | 170 BPM | HIIT CARDIO WORKOUT MUSIC | POSITIVE VIBES | HIP HOP RAP ED",
+   "Run Sounds Lab | 1322 | 19d | Running Music 2026 | 160–170 BPM | Ocean Run Energy • Nonstop Workout Mix"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "sci fi ambient",
+  "n_channels": 3,
+  "channels": [
+   "Red Star Odyssey",
+   "Kosmos Horizon",
+   "Red Star Radio"
+  ],
+  "examples": [
+   "Red Star Odyssey | 2026-11-23 |  | Inside a Giant Asteroid Mining Ship | Soviet Retrofuturism | Sci-Fi Ambient",
+   "Red Star Odyssey | 2026-11-21 |  | [LIVE ARCHIVE] Underwater Cities of the Interstellar Union 🌊 | Soviet Retrofuturism • Sci-",
+   "Kosmos Horizon | 2026-12-09 |  | Lunar Solar Array | Soviet Retrofuturism | Sci-Fi Ambient",
+   "Kosmos Horizon | 2026-11-27 |  | Lunar Power Grid | Soviet Retrofuturism | Sci-Fi Ambient",
+   "Red Star Radio | 2026-11-30 |  | TEMPEST: Saturn's Eternal Storm | Sci-Fi Ambient | Soviet Retrofuturism | 2-Hour Backgroun"
+  ],
+  "independent_channels": 2,
+  "ai_hint_channels": 0,
+  "risk": [
+   "benzer adlı kanallar (aynı operatör olabilir)"
+  ],
+  "theme_done": false
+ },
+ {
+  "pattern": "timeless songs to touch your heart",
+  "n_channels": 3,
+  "channels": [
+   "Vintage Love Songs",
+   "Romantic Meloria",
+   "Eternal Love Songs"
+  ],
+  "examples": [
+   "Vintage Love Songs | 13394 | 5d | 100 NOSTALGIC LOVE SONGS ❤️ 70s 80s 90s GREATEST HITS | Timeless Songs To Touch Your Heart",
+   "Romantic Meloria | 14810 | 8d | BEST 100 RELAXING LOVE SONGS ❤️ 70s 80s 90s GREATEST HITS | Timeless Songs To Touch Your H",
+   "Vintage Love Songs | 1606 | 1d | 100 NOSTALGIC LOVE SONGS ❤️ 70s 80s 90s GREATEST HITS | Timeless Songs To Touch Your Heart",
+   "Vintage Love Songs | 23362 | 13d | 100 NOSTALGIC LOVE SONGS ❤️ 70s 80s 90s GREATEST HITS | Timeless Songs To Touch Your Heart",
+   "Vintage Love Songs | 3416 | 3d | 100 NOSTALGIC LOVE SONGS ❤️ 70s 80s 90s GREATEST HITS | Timeless Songs To Touch Your Heart"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "ultimate mind relaxing lofi beats",
+  "n_channels": 3,
+  "channels": [
+   "Bp Lofi",
+   "Afno Beats Official ",
+   "HINDI HEARTBROKEN SONGS"
+  ],
+  "examples": [
+   "Bp Lofi | 22195 | 7d | 2026 Ultimate Mind Relaxing Lofi Beats | Study Sleep & Chill lofi | #lofimusic #trendingso",
+   "Afno Beats Official  | 2469 | 1d | 🎶 2026 Ultimate Mind Relaxing Lofi Beats | Study,Sleep & Chill 🎧🎵",
+   "Afno Beats Official  | 2241 | 1d | 🎶 2026 Ultimate Mind Relaxing Lofi Beats | Study,Sleep & Chill 🎧🎵",
+   "Bp Lofi | 370617 | 28d | 2026 Ultimate Mind Relaxing Lofi Beats | Study Sleep & Chill lofi | #lofimusic #trendingso",
+   "Afno Beats Official  | 1451 | 1d | 🎶 2026 Ultimate Mind Relaxing Lofi Beats | Study,Sleep & Chill 🎧🎵"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "vintage 1940s big band jazz no vocals",
+  "n_channels": 3,
+  "channels": [
+   "Golden Harlem Swing",
+   "Harlem Golden Jazz",
+   "HARLEM SWING"
+  ],
+  "examples": [
+   "Golden Harlem Swing | 52 | 10d | HARLEM SWING – Vintage 1940s Big Band Jazz (No Vocals)",
+   "Harlem Golden Jazz | 2 | 3d | HARLEM SWING – Vintage 1940s Big Band Jazz (No Vocals)",
+   "Harlem Golden Jazz | 13 | 9d | HARLEM SWING – Vintage 1940s Big Band Jazz (No Vocals)",
+   "Golden Harlem Swing | 1 | 4d | HARLEM SWING – Vintage 1940s Big Band Jazz (No Vocals)",
+   "HARLEM SWING | 47 | 15d | HARLEM SWING – Vintage 1940s Big Band Jazz (No Vocals)"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "vintage dixieland jazz",
+  "n_channels": 3,
+  "channels": [
+   "Louis & Bourbon Jazz",
+   "Timeless Jazz Café",
+   "French Quarter Jazz"
+  ],
+  "examples": [
+   "Louis & Bourbon Jazz | 2026-12-06 |  | The Little Jazz Club on Royal Street 🎺 1920s New Orleans Jazz | Vintage Dixieland Jazz",
+   "Timeless Jazz Café | 2026-12-06 |  | When New Orleans Starts to Swing 🎺 1920s New Orleans Jazz | Vintage Dixieland Jazz",
+   "Timeless Jazz Café | 2026-12-08 |  | The Little Jazz Club on Royal Street 🎺 1920s New Orleans Jazz | Vintage Dixieland Jazz",
+   "Louis & Bourbon Jazz | 2026-12-06 |  | The Little Jazz Club on Royal Street 🎺 1920s New Orleans Jazz | Vintage Dixieland Jazz",
+   "Timeless Jazz Café | 2026-12-02 |  | The Little Jazz Club on Royal Street 🎺 1920s New Orleans Jazz | Vintage Dixieland Jazz"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "vintage traditional jazz",
+  "n_channels": 3,
+  "channels": [
+   "Louis & Bourbon Jazz",
+   "Timeless Jazz Café",
+   "Crescent Jazz Cafe"
+  ],
+  "examples": [
+   "Louis & Bourbon Jazz | 2026-12-17 |  | 1920s New Orleans Jazz ☕ An Easy Afternoon in New Orleans | Vintage Traditional Jazz Vol.0",
+   "Timeless Jazz Café | 189 | 4d | 1920s New Orleans Jazz ☕ An Easy Afternoon in New Orleans | Vintage Traditional Jazz Vol.0",
+   "Crescent Jazz Cafe | 14 | 1d | Velvet Nigh Groove ☔ 1920s New Orleans Jazz | Vintage Traditional Jazz",
+   "Crescent Jazz Cafe | 115 | 13d | Starlight Serenade☔ 1920s New Orleans Jazz | Vintage Traditional Jazz",
+   "Crescent Jazz Cafe | 45 | 7d | Moonlight in Harlem ☔ 1920s New Orleans Jazz | Vintage Traditional Jazz"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ },
+ {
+  "pattern": "witch's winter cottage",
+  "n_channels": 3,
+  "channels": [
+   "Mythical Escape",
+   "The Celtic Grove",
+   "Hearthlight Highlands"
+  ],
+  "examples": [
+   "Mythical Escape | 2026-12-05 |  | Witch's Winter Cottage🕯️| Cozy Fireplace Ambience & Medieval Celtic Fantasy Music",
+   "The Celtic Grove | 2026-12-09 |  | [Celtic Music] Witch's Winter Cottage | Cozy Fireplace Ambience & Medieval Celtic Fantasy ",
+   "Hearthlight Highlands | 2026-12-18 |  | Witch's Winter Cottage🕯️| Cozy Fireplace Ambience & Medieval Celtic Fantasy Music",
+   "Mythical Escape | 48354 | 14d | Witch's Winter Cottage🕯️| Cozy Fireplace Ambience & Medieval Celtic Fantasy Music"
+  ],
+  "independent_channels": 3,
+  "ai_hint_channels": 0,
+  "risk": [],
+  "theme_done": false
+ }
+]

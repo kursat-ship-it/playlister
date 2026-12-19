@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-19",
  "channels": {
   "UCEHt70MH7JoRtu2ooNca88Q": {
    "name": "Crimson Rose Soul",
@@ -1283,7 +1283,9 @@
    "theme": "bluesy-hip-hop",
    "added": "2026-12-12",
    "source": "auto:refresh (bluesy hip hop)",
-   "active": true
+   "active": false,
+   "retired": "2026-12-19",
+   "reason": "30 gündür yükleme yok"
   },
   "UCtclZykRFgnVNMMx28bjPKg": {
    "name": "Love Roses",
@@ -1508,6 +1510,286 @@
    "added": "2026-12-12",
    "source": "auto:refresh (lagu pop 2000an indonesia kenangan pt me)",
    "active": true
+  },
+  "UCdUT-dJ6WMsa-XyOwbjPB7A": {
+   "name": "Forever Afterglow",
+   "theme": "best-romantic-for-your-memories-tonight",
+   "added": "2026-12-19",
+   "source": "auto:refresh (best romantic for your memories tonight)",
+   "active": true
+  },
+  "UCdVjbDg3RWd59KTA0hlAkhw": {
+   "name": "2AM Studio",
+   "theme": "best-romantic-classics-for-your-memories",
+   "added": "2026-12-19",
+   "source": "auto:refresh (best romantic classics for your memories)",
+   "active": true
+  },
+  "UCjAqSnCXhaB4cVhj_psxT-g": {
+   "name": "Cosmic Groove",
+   "theme": "deep-grooves-broken-beats-space-mix",
+   "added": "2026-12-19",
+   "source": "auto:refresh (deep grooves & broken beats space mix)",
+   "active": true
+  },
+  "UCsxpb7BKosOZlPQDoiaXByA": {
+   "name": "Baddie At Nine",
+   "theme": "the-ultimate-girl-power-playlist",
+   "added": "2026-12-19",
+   "source": "auto:refresh (the ultimate girl power playlist)",
+   "active": true
+  },
+  "UCUGONFNrAOQhjYqyrnbYjeg": {
+   "name": "BritRiff Empire",
+   "theme": "bread-lobo-eagles-more",
+   "added": "2026-12-19",
+   "source": "auto:refresh (bread lobo eagles & more)",
+   "active": true
+  },
+  "UC5_ruCDUKy71E5-icYE1NOQ": {
+   "name": "L.A love songs",
+   "theme": "relaxing-love-songs",
+   "added": "2026-12-19",
+   "source": "auto:refresh (relaxing love songs)",
+   "active": true
+  },
+  "UCVibdCNmLrPfZjUdjjDhdCA": {
+   "name": "DJ PRKS SPARKZ",
+   "theme": "wedding-songs",
+   "added": "2026-12-19",
+   "source": "auto:refresh (wedding songs)",
+   "active": true
+  },
+  "UCMVmPgmTV0EQxHvITi73pXw": {
+   "name": "Kosmos Horizon",
+   "theme": "soviet-retrofuturism",
+   "added": "2026-12-19",
+   "source": "auto:refresh (soviet retrofuturism)",
+   "active": true
+  },
+  "UCH-dAAsGTRCHx6SzSHvFwKg": {
+   "name": "90s Melodies Songs",
+   "theme": "90s-wedding-songs",
+   "added": "2026-12-19",
+   "source": "auto:refresh (90s wedding songs)",
+   "active": true
+  },
+  "UCQLfUaMib0FOQNrOaRcqzDQ": {
+   "name": "Bollywood Female Singers",
+   "theme": "alka-yagnik",
+   "added": "2026-12-19",
+   "source": "auto:refresh (alka yagnik)",
+   "active": true
+  },
+  "UC5NJJRsPd4KhSapdlzi4_Fg": {
+   "name": "ExpertMusic: Beauty",
+   "theme": "barbershop-music",
+   "added": "2026-12-19",
+   "source": "auto:refresh (barbershop music)",
+   "active": true
+  },
+  "UC6QjKewsYOzQmirf2JyOU-w": {
+   "name": "French Quarter Jazz",
+   "theme": "vintage-dixieland-jazz",
+   "added": "2026-12-19",
+   "source": "auto:refresh (vintage dixieland jazz)",
+   "active": true
+  },
+  "UCS4aDBL_teQIVEFDrl5XPfQ": {
+   "name": "GoCanGo",
+   "theme": "running-music",
+   "added": "2026-12-19",
+   "source": "auto:refresh (running music)",
+   "active": true
+  },
+  "UCBOe1F48n6fAynKn6HBl4mw": {
+   "name": "Heartbeats EDM",
+   "theme": "170-bpm",
+   "added": "2026-12-19",
+   "source": "auto:refresh (170 bpm)",
+   "active": true
+  },
+  "UCm3MkScJ_0rPUUWEEIqYZfA": {
+   "name": "Hearthlight Highlands",
+   "theme": "cozy-fireplace-ambience-medieval-celtic-fantasy-",
+   "added": "2026-12-19",
+   "source": "auto:refresh (cozy fireplace ambience & medieval celti)",
+   "active": true
+  },
+  "UCCPPUrQOQ12l9Xr-B7A351Q": {
+   "name": "SVF Music",
+   "theme": "audio-jukebox",
+   "added": "2026-12-19",
+   "source": "auto:refresh (audio jukebox)",
+   "active": true
+  },
+  "UCYnuJqvbvog5ey3qmkYYIjw": {
+   "name": "Sub2 Running Music",
+   "theme": "1-hour-nonstop",
+   "added": "2026-12-19",
+   "source": "auto:refresh (1 hour nonstop)",
+   "active": true
+  },
+  "UCKHxMZNrMIvXhg27dYYlXww": {
+   "name": "Golden Melody ",
+   "theme": "best-romantic-for-your-memories-tonight",
+   "added": "2026-12-19",
+   "source": "auto:refresh (best romantic for your memories tonight)",
+   "active": true
+  },
+  "UChfiYmpCi5FZFgS0DefAmAw": {
+   "name": "Azure Chords",
+   "theme": "best-romantic-classics-for-your-memories",
+   "added": "2026-12-19",
+   "source": "auto:refresh (best romantic classics for your memories)",
+   "active": true
+  },
+  "UCpniGfFneRpFbJAZQZaEpxQ": {
+   "name": "Funky Galaxy",
+   "theme": "deep-grooves-broken-beats-space-mix",
+   "added": "2026-12-19",
+   "source": "auto:refresh (deep grooves & broken beats space mix)",
+   "active": true
+  },
+  "UCX8I2PKNG8GYqVH4e2IauBw": {
+   "name": "Baddie O’Clock",
+   "theme": "the-ultimate-girl-power-playlist",
+   "added": "2026-12-19",
+   "source": "auto:refresh (the ultimate girl power playlist)",
+   "active": true
+  },
+  "UCUUR2Nrt93lk59phoBJ6bLw": {
+   "name": "NEXORA 168",
+   "theme": "bread-lobo-eagles-more",
+   "added": "2026-12-19",
+   "source": "auto:refresh (bread lobo eagles & more)",
+   "active": true
+  },
+  "UCPv_7rKTX5Rm2tZuKcMyDxw": {
+   "name": "SPARKZ BROTHERS",
+   "theme": "wedding-songs",
+   "added": "2026-12-19",
+   "source": "auto:refresh (wedding songs)",
+   "active": true
+  },
+  "UCS8k0rjFsM2a9NozQoCJ6rQ": {
+   "name": "L-MEOW",
+   "theme": "soviet-retrofuturism",
+   "added": "2026-12-19",
+   "source": "auto:refresh (soviet retrofuturism)",
+   "active": true
+  },
+  "UCZdugX2AUbCBe_qs5OScKAQ": {
+   "name": "Gaane Naye Purane",
+   "theme": "alka-yagnik",
+   "added": "2026-12-19",
+   "source": "auto:refresh (alka yagnik)",
+   "active": true
+  },
+  "UC2HkWDoySN3-Y0d-eu2k6og": {
+   "name": "Rap Union Worldwide",
+   "theme": "barbershop-music",
+   "added": "2026-12-19",
+   "source": "auto:refresh (barbershop music)",
+   "active": true
+  },
+  "UCZ7GNzTe9Lp4rcBU8kYGejg": {
+   "name": "Louis & Bourbon Jazz",
+   "theme": "vintage-dixieland-jazz",
+   "added": "2026-12-19",
+   "source": "auto:refresh (vintage dixieland jazz)",
+   "active": true
+  },
+  "UCOiJlZQgp4zRcdsdI-cBukg": {
+   "name": "The Celtic Grove",
+   "theme": "cozy-fireplace-ambience-medieval-celtic-fantasy-",
+   "added": "2026-12-19",
+   "source": "auto:refresh (cozy fireplace ambience & medieval celti)",
+   "active": true
+  },
+  "UCjeD2I8jwXg2l_nvXb_6Hzw": {
+   "name": "YRF Music",
+   "theme": "audio-jukebox",
+   "added": "2026-12-19",
+   "source": "auto:refresh (audio jukebox)",
+   "active": true
+  },
+  "UCplIyIYUNwP39vp_ZJ3I4dQ": {
+   "name": "Jayu",
+   "theme": "best-romantic-for-your-memories-tonight",
+   "added": "2026-12-19",
+   "source": "auto:refresh (best romantic for your memories tonight)",
+   "active": true
+  },
+  "UCF-2Pe6MyZTReI_Fb2LjZlw": {
+   "name": "Golden Love Songs",
+   "theme": "best-romantic-classics-for-your-memories",
+   "added": "2026-12-19",
+   "source": "auto:refresh (best romantic classics for your memories)",
+   "active": true
+  },
+  "UCkds55KcO0Ta4KTzE1StLOw": {
+   "name": "ORBITAL FUNK",
+   "theme": "deep-grooves-broken-beats-space-mix",
+   "added": "2026-12-19",
+   "source": "auto:refresh (deep grooves & broken beats space mix)",
+   "active": true
+  },
+  "UCZDKrCFyxQGyMYcsXUETMRQ": {
+   "name": "Female Force",
+   "theme": "the-ultimate-girl-power-playlist",
+   "added": "2026-12-19",
+   "source": "auto:refresh (the ultimate girl power playlist)",
+   "active": true
+  },
+  "UCR8GAjwyLz1KSkAKrnbkXPA": {
+   "name": "Spanish Music Dreams",
+   "theme": "bread-lobo-eagles-more",
+   "added": "2026-12-19",
+   "source": "auto:refresh (bread lobo eagles & more)",
+   "active": true
+  },
+  "UCxcpB-LHP1OvKURp_3Ae3gA": {
+   "name": "SVIP REMIX SONGS",
+   "theme": "wedding-songs",
+   "added": "2026-12-19",
+   "source": "auto:refresh (wedding songs)",
+   "active": true
+  },
+  "UCak_fnOdHR__0i520jE0aZw": {
+   "name": "Red Star Odyssey",
+   "theme": "soviet-retrofuturism",
+   "added": "2026-12-19",
+   "source": "auto:refresh (soviet retrofuturism)",
+   "active": true
+  },
+  "UCN5NVUslQbWFo9RiHAuRC1g": {
+   "name": "anym4l AI",
+   "theme": "barbershop-music",
+   "added": "2026-12-19",
+   "source": "auto:refresh (barbershop music)",
+   "active": true
+  },
+  "UCY_u17Jkgu2qyfYJSsdEUdg": {
+   "name": "Lovely Day",
+   "theme": "best-romantic-for-your-memories-tonight",
+   "added": "2026-12-19",
+   "source": "auto:refresh (best romantic for your memories tonight)",
+   "active": true
+  },
+  "UCnDMPG54aLpznxGsdczFovg": {
+   "name": "Golden Romantic Memories",
+   "theme": "best-romantic-classics-for-your-memories",
+   "added": "2026-12-19",
+   "source": "auto:refresh (best romantic classics for your memories)",
+   "active": true
+  },
+  "UCrC8uD2dDaC1THnrw2ViOFw": {
+   "name": "Retro Soul Odyssey",
+   "theme": "deep-grooves-broken-beats-space-mix",
+   "added": "2026-12-19",
+   "source": "auto:refresh (deep grooves & broken beats space mix)",
+   "active": true
   }
  },
  "theme_status": {
@@ -1724,6 +2006,48 @@
    "status": "closed",
    "date": "2026-12-13",
    "note": "Bollywood mashups, generic"
+  },
+  "midnight-hammond-b3-organ-jazz": {
+   "status": "opened",
+   "date": "2026-12-19",
+   "playlist": "3FQhsHq4SrcZ771x9pSqFV"
+  },
+  "luxury-boutique-store-music": {
+   "status": "opened",
+   "date": "2026-12-19",
+   "playlist": "6L9zcjyzQimb4BErhtYVq4"
+  },
+  "hypnotic-tiki-lounge-exotica": {
+   "status": "opened",
+   "date": "2026-12-19",
+   "playlist": "4N9b3nUz9WMoBPkSvhwXOs",
+   "note": "early bet, recheck ~2027-01-05"
+  },
+  "spartan-warrior-trap-workout": {
+   "status": "opened",
+   "date": "2026-12-19",
+   "playlist": "6ivJHf0Fyv6tsi6ylEqwkx",
+   "note": "early bet, recheck ~2027-01-05"
+  },
+  "soviet-retrofuturism": {
+   "status": "closed",
+   "date": "2026-12-19",
+   "note": "SP 83k, 8.8k"
+  },
+  "1920s-new-orleans-jazz": {
+   "status": "closed",
+   "date": "2026-12-19",
+   "note": "SP 45k, 70k dixieland"
+  },
+  "getting-ready-playlist": {
+   "status": "closed",
+   "date": "2026-12-19",
+   "note": "SP 144k+"
+  },
+  "victorian-london": {
+   "status": "closed",
+   "date": "2026-12-19",
+   "note": "dark academia crowded"
   }
  }
 }
