@@ -8,7 +8,7 @@ Bu turda adlar bilinçli olarak 2-4 kelime: 24 Aralık denetimi uzun adlarımız
 
 | Liste | YouTube | Spotify ve talep | Parça |
 |---|---|---|---|
-| [Reggae Techno](https://open.spotify.com/playlist/2etQe52b2AYp2b0wWuBbAM) | YouTube'da 10 ayrı kanal aynı başlığı kullanıyor, en iyisi 21 günde 39,9 bin izlenme; dört kanalda en iyi video kanal medyanının 6 ila 29 katı. | Adanmış tek ciddi liste 3.090 save (hızlı ragga/tekno ağırlıklı). Spotify'ın otomatik "Reggae Techno Mix" listesi var. YouTube tamamlamasında "reggae techno" ve türevleri dolu. | 26 |
+| [Reggae Techno](https://open.spotify.com/playlist/2etQe52b2AYp2b0wWuBbAM) | YouTube'da 10 ayrı kanal aynı başlığı kullanıyor, en iyisi 20 günde 39,9 bin izlenme; dört kanalda en iyi video kanal medyanının 6 ila 29 katı. | Adanmış tek ciddi liste 3.090 save (hızlı ragga/tekno ağırlıklı). Spotify'ın otomatik "Reggae Techno Mix" listesi var. YouTube tamamlamasında "reggae techno" ve türevleri dolu. | 26 |
 | [Outlaw Biker Rock](https://open.spotify.com/playlist/4QSlnqa0PO9ib7qhZgZqzq) | 8'den fazla kanal; en iyi videolar 26,8 bin (kanal medyanı 354) ve 25,5 bin (medyan 151). | Aynı adlı listeler 456, 168 ve 74 save ve içleri büyük ölçüde AI müzik. YouTube tamamlamasında "outlaw biker rock playlist" dahil 8 öneri var. Bizde gerçek gruplar var. | 27 |
 | [Fireplace Blues](https://open.spotify.com/playlist/3b1Kjf3LUO3bgRRNtVUPBK) | Soulful Blue Hours 39,3 bin ve 21 bin (medyanın 11 ve 6 katı), Smoky Cellar Blues 23,7 bin (58 kat). | "Fireplace Blues" adlı tek liste 10 save. YouTube tamamlamasında "fireplace blues", "whiskey blues fireplace", "smooth blues fireplace" var. Mevsimlik etkisi olabilir (kış). | 25 |
 | [Lock In Outsider House](https://open.spotify.com/playlist/6ntQ0Aya2ZNgzl2Luo9kTR) | 7 kanal; "playlist so good you actually lock in (outsider house)" 58,7 bin, kanal medyanının 9 katı. | Genel "outsider house" kalabalık (242.745 ve 70.494 save), "lock in" alt başlığı boş (31 ile 522 save arası). "Lock in outsider house" ifadesinin kendisi tamamlamada çıkmıyor, "outsider house playlist" çıkıyor. | 28 |
@@ -16,7 +16,7 @@ Bu turda adlar bilinçli olarak 2-4 kelime: 24 Aralık denetimi uzun adlarımız
 | [Matcha Jazz](https://open.spotify.com/playlist/0ZHY34lu4vOKgx5vyf8Dnf) | Erken bahis. Yawaraka Jazz "Matcha Tea House Jazz Vinyl Set" ilk gününde 12 bin. Kanal zaten büyük (medyan 85 bin), yani bu video henüz ortalamanın üstünde değil. | Rakipler 70, 46 ve 2 save; en büyüğü tek bir üretim müziği adıyla dolu. YouTube tamamlamasında "matcha jazz playlist" ve "matcha jazz cafe" var. | 25 |
 | [Rap com Samba](https://open.spotify.com/playlist/3FLLc9Vz9p8p95lDOqjNgp) | Erken bahis. DJ Victor Lopes rap + samba plak seti 5 günde 29,5 bin, kanal medyanının 11,5 katı. Tek kanal. | "Rap com Samba" listeleri 563, 268 ve 12 save. YouTube tamamlamasında "rap com samba" ve "samba rap" var. Portekizce arama yapan Brezilya dinleyicisine yönelik. | 26 |
 
-Parça sayısı ve sırası herkese açık embed sayfasından doğrulandı. Embed'de çalınamaz görünen 7 parçadan 5'i başka sürümle ya da parçayla değiştirildi, 1'i çıkarıldı. "Pode Acreditar" (Rap com Samba) ABD'den bakınca çalınamaz görünüyor; Spotify araması ABD ve Türkiye için çalınabilir dediği için bırakıldı.
+Parça sayısı ve sırası herkese açık embed sayfasından doğrulandı. Embed'de çalınamaz görünen 7 parçadan 5'i başka sürümle ya da parçayla değiştirildi, 1'i çıkarıldı, 1'i bırakıldı. "Pode Acreditar" (Rap com Samba) ABD'den bakınca çalınamaz görünüyor; Spotify araması ABD ve Türkiye için çalınabilir dediği için bırakıldı.
 
 ## Açılmayanlar
 
@@ -48,7 +48,7 @@ Açıklama (Spotify'a eklendi): Reggae techno: roots vocals, dub bass and hypnot
 9. Frenk Dublin, Digid - Militant Dub - Digid Remix (rakip listede)
 10. Rhauder, Paul St. Hilaire - No News (kendi bilgim)
 11. Alpha Steppa, Tanganyika - Outta Babylon (rakip listede)
-12. Massive Attack, Mad Professor - Radiation Ruling The Nation (Protection) (kendi bilgim)
+12. Massive Attack, Mad Professor - Radiation Ruling The Nation (Protection) (kendi bilgim; emin değilim, dinleyip karar ver)
 13. Rhythm & Sound - We Been Troddin (rakip listede)
 14. Jimi Jah, Dub Troubles - Jah Know - Remix (rakip listede)
 15. Leftfield - Inspection (Check One) - Remastered (kendi bilgim)
@@ -58,7 +58,7 @@ Açıklama (Spotify'a eklendi): Reggae techno: roots vocals, dub bass and hypnot
 19. Dublicator, Pulshar - Burning Echoes - Pulshar Remake (rakip listede)
 20. George Palmer, Jimmie Dub - You Don't Know Me - Original Mix (rakip listede)
 21. Van Bonn, Upwellings - King Cry Cry (rakip listede)
-22. Henrique Camacho, Vibration - Ragga-Tech (rakip listede)
+22. Henrique Camacho, Vibration - Ragga-Tech (rakip listede; emin değilim, dinleyip karar ver)
 23. Deadbeat - Ain't no More Flowers (rakip listede)
 24. Babe Roots, Mike Schommer - Bless Me - mike schommer rmx (rakip listede)
 25. Rhythm & Sound - Jah Rule (rakip listede)
@@ -225,13 +225,13 @@ Açıklama (Spotify'a eklendi): Matcha jazz: calm Japanese jazz and modal vinyl 
 13. Ahmad Jamal - Poinciana (kendi bilgim)
 14. Toshiko Akiyoshi - Long Yellow Road (kendi bilgim)
 15. Ryo Fukui - Scenery (kendi bilgim)
-16. Duke Ellington - Ad Lib on Nippon (kendi bilgim)
+16. Duke Ellington - Ad Lib on Nippon (kendi bilgim; emin değilim, dinleyip karar ver)
 17. The Dave Brubeck Quartet - Koto Song (kendi bilgim)
 18. Cal Tjader - Cherry Blossoms (kendi bilgim)
 19. Wes Montgomery - In Your Own Sweet Way (kendi bilgim)
 20. Paul Desmond - Alone Together (kendi bilgim)
 21. Tsuyoshi Yamamoto Trio - Misty (kendi bilgim)
-22. Kenny Burrell - Saturday Night Blues (kendi bilgim)
+22. Kenny Burrell - Saturday Night Blues (kendi bilgim; emin değilim, dinleyip karar ver)
 23. Yusef Lateef - Love Theme from Spartacus (kendi bilgim)
 24. Chet Baker - Alone Together (kendi bilgim)
 25. Red Garland, Paul Chambers, Art Taylor - Almost Like Being In Love (kendi bilgim)
