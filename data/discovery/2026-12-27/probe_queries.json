@@ -1,0 +1,170 @@
+[
+ {
+  "key": "probe:format:for people who",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"for people who\" playlist -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-12-13T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:format:romanticize",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "romanticize playlist -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-12-13T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:format:lock in",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"lock in\" playlist -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-12-13T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:format:era",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"era\" playlist -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-12-13T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:format:pov",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"pov\" playlist -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-12-13T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:format:songs for when",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "\"songs for when\" -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-12-13T00:00:00Z",
+   "maxResults": 25
+  }
+ },
+ {
+  "key": "probe:region:ZA en",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "mix -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-12-13T00:00:00Z",
+   "maxResults": 25,
+   "regionCode": "ZA",
+   "relevanceLanguage": "en"
+  }
+ },
+ {
+  "key": "probe:region:GB en",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "playlist -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-12-13T00:00:00Z",
+   "maxResults": 25,
+   "regionCode": "GB",
+   "relevanceLanguage": "en"
+  }
+ },
+ {
+  "key": "probe:region:IN hi",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "playlist -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-12-13T00:00:00Z",
+   "maxResults": 25,
+   "regionCode": "IN",
+   "relevanceLanguage": "hi"
+  }
+ },
+ {
+  "key": "probe:region:TH th",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "playlist -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-12-13T00:00:00Z",
+   "maxResults": 25,
+   "regionCode": "TH",
+   "relevanceLanguage": "th"
+  }
+ },
+ {
+  "key": "probe:region:VN vi",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "playlist -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-12-13T00:00:00Z",
+   "maxResults": 25,
+   "regionCode": "VN",
+   "relevanceLanguage": "vi"
+  }
+ },
+ {
+  "key": "probe:region:PL pl",
+  "tool_slug": "YOUTUBE_SEARCH_YOU_TUBE",
+  "arguments": {
+   "q": "playlist -christmas -xmas -navidad -natal -noel",
+   "type": "video",
+   "order": "viewCount",
+   "videoDuration": "long",
+   "videoCategoryId": "10",
+   "publishedAfter": "2026-12-13T00:00:00Z",
+   "maxResults": 25,
+   "regionCode": "PL",
+   "relevanceLanguage": "pl"
+  }
+ }
+]
