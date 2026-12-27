@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-27",
  "channels": {
   "UCEHt70MH7JoRtu2ooNca88Q": {
    "name": "Crimson Rose Soul",
@@ -1136,7 +1136,9 @@
    "theme": "開車-工作-通勤",
    "added": "2026-12-07",
    "source": "auto:refresh (開車 工作 通勤)",
-   "active": true
+   "active": false,
+   "retired": "2026-12-27",
+   "reason": "30 gündür yükleme yok"
   },
   "UCDGOV3pG0aIXo6c6sr8Vm3Q": {
    "name": "General Mahardika",
@@ -1220,7 +1222,9 @@
    "theme": "開車-工作-通勤",
    "added": "2026-12-07",
    "source": "auto:refresh (開車 工作 通勤)",
-   "active": true
+   "active": false,
+   "retired": "2026-12-27",
+   "reason": "30 gündür yükleme yok"
   },
   "UCG0E76vskx-g-yVqaWkVMtQ": {
    "name": "Jazz Haze",
@@ -1283,9 +1287,7 @@
    "theme": "bluesy-hip-hop",
    "added": "2026-12-12",
    "source": "auto:refresh (bluesy hip hop)",
-   "active": false,
-   "retired": "2026-12-19",
-   "reason": "30 gündür yükleme yok"
+   "active": true
   },
   "UCtclZykRFgnVNMMx28bjPKg": {
    "name": "Love Roses",
@@ -1565,7 +1567,9 @@
    "theme": "soviet-retrofuturism",
    "added": "2026-12-19",
    "source": "auto:refresh (soviet retrofuturism)",
-   "active": true
+   "active": false,
+   "retired": "2026-12-27",
+   "reason": "tema açıldı/kapandı"
   },
   "UCH-dAAsGTRCHx6SzSHvFwKg": {
    "name": "90s Melodies Songs",
@@ -1677,7 +1681,9 @@
    "theme": "soviet-retrofuturism",
    "added": "2026-12-19",
    "source": "auto:refresh (soviet retrofuturism)",
-   "active": true
+   "active": false,
+   "retired": "2026-12-27",
+   "reason": "tema açıldı/kapandı"
   },
   "UCZdugX2AUbCBe_qs5OScKAQ": {
    "name": "Gaane Naye Purane",
@@ -1740,7 +1746,9 @@
    "theme": "the-ultimate-girl-power-playlist",
    "added": "2026-12-19",
    "source": "auto:refresh (the ultimate girl power playlist)",
-   "active": true
+   "active": false,
+   "retired": "2026-12-27",
+   "reason": "30 gündür yükleme yok"
   },
   "UCR8GAjwyLz1KSkAKrnbkXPA": {
    "name": "Spanish Music Dreams",
@@ -1761,7 +1769,9 @@
    "theme": "soviet-retrofuturism",
    "added": "2026-12-19",
    "source": "auto:refresh (soviet retrofuturism)",
-   "active": true
+   "active": false,
+   "retired": "2026-12-27",
+   "reason": "tema açıldı/kapandı"
   },
   "UCN5NVUslQbWFo9RiHAuRC1g": {
    "name": "anym4l AI",
@@ -1789,6 +1799,272 @@
    "theme": "deep-grooves-broken-beats-space-mix",
    "added": "2026-12-19",
    "source": "auto:refresh (deep grooves & broken beats space mix)",
+   "active": true
+  },
+  "UCjZ0NjcMseGu6MpUZpbWaXw": {
+   "name": "Amir Music Official",
+   "theme": "study-sleep-chill",
+   "added": "2026-12-27",
+   "source": "auto:refresh (study sleep & chill)",
+   "active": true
+  },
+  "UCEVkBjEmo0Vs8kqYor6N_9g": {
+   "name": "Aadidev Films Deoghar",
+   "theme": "old-is-gold",
+   "added": "2026-12-27",
+   "source": "auto:refresh (old is gold)",
+   "active": true
+  },
+  "UCyB_acSUG3qE9b_UHf_bt-g": {
+   "name": "SIWOL BUSAN",
+   "theme": "neo-soul",
+   "added": "2026-12-27",
+   "source": "auto:refresh (neo soul)",
+   "active": true
+  },
+  "UCLO_pkK1vIUusm5sJSghnRA": {
+   "name": "Analog Nights",
+   "theme": "vinyl-listening-session",
+   "added": "2026-12-27",
+   "source": "auto:refresh (vinyl listening session)",
+   "active": true
+  },
+  "UCD1DkoXrmwqaS3adg-Hy-MQ": {
+   "name": "CINDER & CROW Dark Country",
+   "theme": "dark-country-songs",
+   "added": "2026-12-27",
+   "source": "auto:refresh (dark country songs)",
+   "active": true
+  },
+  "UCJwZ8r7G5f1Jf2VkFEim4Rg": {
+   "name": "CROWBONE CHAPEL",
+   "theme": "dark-country-playlist",
+   "added": "2026-12-27",
+   "source": "auto:refresh (dark country playlist)",
+   "active": true
+  },
+  "UCfOzDlkPIRvKs3TP7dNv8NQ": {
+   "name": "Deep Flow Hours",
+   "theme": "deep-work-music",
+   "added": "2026-12-27",
+   "source": "auto:refresh (deep work music)",
+   "active": true
+  },
+  "UCIRLvcDrzeN53Wfr5ewNq7A": {
+   "name": "80s FM Vibe Night Drive",
+   "theme": "80s-love-songs",
+   "added": "2026-12-27",
+   "source": "auto:refresh (80s love songs)",
+   "active": true
+  },
+  "UCdSdoB3_DpunmylwRDgSJHA": {
+   "name": "Blend Coffee & Vinyl",
+   "theme": "vinyl-only",
+   "added": "2026-12-27",
+   "source": "auto:refresh (vinyl only)",
+   "active": true
+  },
+  "UCI6nGFmT0Ul6z6TBOuU9lUg": {
+   "name": "EmoSoul by Aamir Hassan",
+   "theme": "pov-bhojpuri-playlist",
+   "added": "2026-12-27",
+   "source": "auto:refresh (pov bhojpuri playlist)",
+   "active": true
+  },
+  "UCjP5mBUcRdbK-kBi7EenIBw": {
+   "name": "Love After Midnight",
+   "theme": "80s-love-songs-for-quiet-nights",
+   "added": "2026-12-27",
+   "source": "auto:refresh (80s love songs for quiet nights)",
+   "active": true
+  },
+  "UCvq7oC3mht6QuJXcgKMJCtg": {
+   "name": "Maham Kaish",
+   "theme": "arijit-singh",
+   "added": "2026-12-27",
+   "source": "auto:refresh (arijit singh)",
+   "active": true
+  },
+  "UC47MVgzJlNTdm41hPyLLz0w": {
+   "name": "Midnight Skyline R&B",
+   "theme": "snowy-night-cozy-fireplace-late-night-vibes",
+   "added": "2026-12-27",
+   "source": "auto:refresh (snowy night cozy fireplace & late night )",
+   "active": true
+  },
+  "UCu2XyLGrEgdG5pVRZ-0jIXQ": {
+   "name": "Monolith Focus Lab",
+   "theme": "monk-mode",
+   "added": "2026-12-27",
+   "source": "auto:refresh (monk mode)",
+   "active": true
+  },
+  "UCOHTql4EdUw7dsUid-bofKQ": {
+   "name": "salamatkhan",
+   "theme": "study-sleep-chill",
+   "added": "2026-12-27",
+   "source": "auto:refresh (study sleep & chill)",
+   "active": true
+  },
+  "UCNtJUKR1P3vH6CDx1caWpTg": {
+   "name": "CINE MUSIC",
+   "theme": "old-is-gold",
+   "added": "2026-12-27",
+   "source": "auto:refresh (old is gold)",
+   "active": true
+  },
+  "UC_Kbf_fYgy60HIcnSr4CmJA": {
+   "name": "Two Blocks From Home",
+   "theme": "neo-soul",
+   "added": "2026-12-27",
+   "source": "auto:refresh (neo soul)",
+   "active": true
+  },
+  "UCxTuIpSXevoFVCbCeu57a6w": {
+   "name": "Modern Grain - Vinyl Listening Sessions",
+   "theme": "vinyl-listening-session",
+   "added": "2026-12-27",
+   "source": "auto:refresh (vinyl listening session)",
+   "active": true
+  },
+  "UCBUCGVbnO7X75kUeaXIZUXA": {
+   "name": "Dark Country Moon",
+   "theme": "dark-country-playlist",
+   "added": "2026-12-27",
+   "source": "auto:refresh (dark country playlist)",
+   "active": true
+  },
+  "UC01WLDFD-TMKJ5jRSJFt8KQ": {
+   "name": "MOONLIT HAVEN",
+   "theme": "deep-work-music",
+   "added": "2026-12-27",
+   "source": "auto:refresh (deep work music)",
+   "active": true
+  },
+  "UCGIofhI1mEnjHGbQk7rt_nQ": {
+   "name": "Midnight Vintage",
+   "theme": "80s-love-songs",
+   "added": "2026-12-27",
+   "source": "auto:refresh (80s love songs)",
+   "active": true
+  },
+  "UCnjxoujFGv66EIEGDxeDYjQ": {
+   "name": "Dat Vibe ",
+   "theme": "vinyl-only",
+   "added": "2026-12-27",
+   "source": "auto:refresh (vinyl only)",
+   "active": true
+  },
+  "UC9lAssmlHhb0LEWvU-C7bTg": {
+   "name": "MoonVibes 🌙",
+   "theme": "pov-bhojpuri-playlist",
+   "added": "2026-12-27",
+   "source": "auto:refresh (pov bhojpuri playlist)",
+   "active": true
+  },
+  "UCxSaFsvkGd2EZjUPGE7kelg": {
+   "name": "Midnight Romance",
+   "theme": "80s-love-songs-for-quiet-nights",
+   "added": "2026-12-27",
+   "source": "auto:refresh (80s love songs for quiet nights)",
+   "active": true
+  },
+  "UC2URUeFDJFkDJnGdbA07taw": {
+   "name": "Velvet Night Lounge",
+   "theme": "snowy-night-cozy-fireplace-late-night-vibes",
+   "added": "2026-12-27",
+   "source": "auto:refresh (snowy night cozy fireplace & late night )",
+   "active": true
+  },
+  "UChRC3JaaFeodaAonOleZ1Tw": {
+   "name": "Neural Flow Lab",
+   "theme": "monk-mode",
+   "added": "2026-12-27",
+   "source": "auto:refresh (monk mode)",
+   "active": true
+  },
+  "UCJrDMFOdv1I2k8n9oK_V21w": {
+   "name": "Tips Official",
+   "theme": "old-is-gold",
+   "added": "2026-12-27",
+   "source": "auto:refresh (old is gold)",
+   "active": true
+  },
+  "UCk3gbfnNF7NIhPqZ3uzpYzw": {
+   "name": "brewmood",
+   "theme": "neo-soul",
+   "added": "2026-12-27",
+   "source": "auto:refresh (neo soul)",
+   "active": true
+  },
+  "UCxw7ZrBCvAs66CgLcWGqp6A": {
+   "name": "THE TRAVEL JUNKIE",
+   "theme": "vinyl-listening-session",
+   "added": "2026-12-27",
+   "source": "auto:refresh (vinyl listening session)",
+   "active": true
+  },
+  "UCtiy8bR3-3UxpKEMy4Q0-nw": {
+   "name": "Dark Country Stories",
+   "theme": "dark-country-playlist",
+   "added": "2026-12-27",
+   "source": "auto:refresh (dark country playlist)",
+   "active": true
+  },
+  "UCfOY79a9gVUAQtVVag9-qUg": {
+   "name": "Retrograde Waves",
+   "theme": "80s-love-songs",
+   "added": "2026-12-27",
+   "source": "auto:refresh (80s love songs)",
+   "active": true
+  },
+  "UCOvMyDuydknwVJMhAhdjwhg": {
+   "name": "Jazzman Deep Inspiration Show",
+   "theme": "vinyl-only",
+   "added": "2026-12-27",
+   "source": "auto:refresh (vinyl only)",
+   "active": true
+  },
+  "UCF1XZy6cDjCGpk76t2qXfJA": {
+   "name": "Pooja Singh bhakti Sagar  and comedy ",
+   "theme": "pov-bhojpuri-playlist",
+   "added": "2026-12-27",
+   "source": "auto:refresh (pov bhojpuri playlist)",
+   "active": true
+  },
+  "UCep1C1G5ye__rxBmy9r_1Ww": {
+   "name": "Moonlit Echoes",
+   "theme": "80s-love-songs-for-quiet-nights",
+   "added": "2026-12-27",
+   "source": "auto:refresh (80s love songs for quiet nights)",
+   "active": true
+  },
+  "UCO4AN_DO4Fl1ZPx4Ld2zBng": {
+   "name": "calm Soulful RnB",
+   "theme": "snowy-night-cozy-fireplace-late-night-vibes",
+   "added": "2026-12-27",
+   "source": "auto:refresh (snowy night cozy fireplace & late night )",
+   "active": true
+  },
+  "UCMQL-0vmxaqhDgbaz1UfUxg": {
+   "name": "Set in Stone Focus",
+   "theme": "monk-mode",
+   "added": "2026-12-27",
+   "source": "auto:refresh (monk mode)",
+   "active": true
+  },
+  "UCY-H4ngi082hcO0DYEbjamQ": {
+   "name": "VINYL PE",
+   "theme": "vinyl-listening-session",
+   "added": "2026-12-27",
+   "source": "auto:refresh (vinyl listening session)",
+   "active": true
+  },
+  "UC4CFFJEORwJIYZ7ImdbwmdA": {
+   "name": "GALLOWS MERIDIAN",
+   "theme": "dark-country-playlist",
+   "added": "2026-12-27",
+   "source": "auto:refresh (dark country playlist)",
    "active": true
   }
  },
@@ -2048,6 +2324,63 @@
    "status": "closed",
    "date": "2026-12-19",
    "note": "dark academia crowded"
+  },
+  "reggae-techno": {
+   "status": "opened",
+   "date": "2026-12-27",
+   "playlist": "2etQe52b2AYp2b0wWuBbAM",
+   "note": "short 2-4 word title"
+  },
+  "outlaw-biker-rock": {
+   "status": "opened",
+   "date": "2026-12-27",
+   "playlist": "4QSlnqa0PO9ib7qhZgZqzq",
+   "note": "short 2-4 word title"
+  },
+  "fireplace-blues": {
+   "status": "opened",
+   "date": "2026-12-27",
+   "playlist": "3b1Kjf3LUO3bgRRNtVUPBK",
+   "note": "short 2-4 word title"
+  },
+  "lock-in-outsider-house": {
+   "status": "opened",
+   "date": "2026-12-27",
+   "playlist": "6ntQ0Aya2ZNgzl2Luo9kTR",
+   "note": "short 2-4 word title"
+  },
+  "female-roots-reggae": {
+   "status": "opened",
+   "date": "2026-12-27",
+   "playlist": "4X1q7jm9xwoMIiyejhCCTF",
+   "note": "early bet, recheck ~2027-01-17; short 2-4 word title"
+  },
+  "matcha-jazz": {
+   "status": "opened",
+   "date": "2026-12-27",
+   "playlist": "0ZHY34lu4vOKgx5vyf8Dnf",
+   "note": "early bet, recheck ~2027-01-17; short 2-4 word title"
+  },
+  "rap-com-samba": {
+   "status": "opened",
+   "date": "2026-12-27",
+   "playlist": "3FLLc9Vz9p8p95lDOqjNgp",
+   "note": "early bet, recheck ~2027-01-17; short 2-4 word title"
+  },
+  "candombe": {
+   "status": "closed",
+   "date": "2026-12-27",
+   "note": "Spotify Puro Candombe + 4k list"
+  },
+  "dramatic-cello": {
+   "status": "closed",
+   "date": "2026-12-27",
+   "note": "rivals 9.5k and 227k"
+  },
+  "supermodel-era": {
+   "status": "closed",
+   "date": "2026-12-27",
+   "note": "rivals 4k-19k"
   }
  }
 }

@@ -1,11 +1,11 @@
 {
  "rotation": {
-  "next_deck": 2,
+  "next_deck": 0,
   "cursor": {
    "activity": 0,
    "era": 2,
-   "format": 12,
-   "region": 12
+   "format": 2,
+   "region": 18
   },
   "history": [
    {
@@ -112,8 +112,29 @@
      "probe:era:1920s",
      "probe:era:1930s"
     ]
+   },
+   {
+    "date": "2026-12-27",
+    "decks": [
+     "format",
+     "region"
+    ],
+    "items": [
+     "probe:format:for people who",
+     "probe:format:romanticize",
+     "probe:format:lock in",
+     "probe:format:era",
+     "probe:format:pov",
+     "probe:format:songs for when",
+     "probe:region:ZA en",
+     "probe:region:GB en",
+     "probe:region:IN hi",
+     "probe:region:TH th",
+     "probe:region:VN vi",
+     "probe:region:PL pl"
+    ]
    }
   ]
  },
- "last_429": "2026-12-19T08:24:02.520550+00:00"
+ "last_429": "2026-12-27T11:52:57.191879+00:00"
 }
